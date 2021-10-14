@@ -1,2 +1,2 @@
-## # Welcome to OMLOX as a PC-Service wiki!
+## Welcome to OMLOX as a PC-Service wiki!
 

@@ -1,18 +1,18 @@
-## Welcome to OMLOX as a PC-Service wiki!
+# Welcome to OMLOX as a PC-Service wiki!
 
-# About OMLOX 
+## About OMLOX 
 Omlox is a standard open localization system
 ...
 ...
 ...
 
-# Goals
+## Goals
 The general goal of this project is to
 ...
 ...
 ...
 
-# Design an Software development by
+## Design an Software development by
 TINF20C DHBW Stuttgart:
 - Samir Ahmetovic
 - Julia Bai
@@ -22,4 +22,3 @@ TINF20C DHBW Stuttgart:
 - Marcel König
 - Aaron Weis
  
-

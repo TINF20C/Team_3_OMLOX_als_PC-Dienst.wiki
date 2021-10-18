@@ -37,10 +37,14 @@ This is a sub paragraph, formatted in heading 3 style
 ### 2.4 <UC.004> "title" <a name="uc4"></a>
 This is a sub paragraph, formatted in heading 3 style
 
-
-
 ## 3. Non-Functional Requirements <a name="nfr"></a>
 Some introduction text, formatted in heading 2 style
+
+### 2.4 <UC.004> "title" <a name="uc4"></a>
+This is a sub paragraph, formatted in heading 3 style
+
+### 2.4 <UC.004> "title" <a name="uc4"></a>
+This is a sub paragraph, formatted in heading 3 style
 
 ## 4. Functional Requirements <a name="fr"></a>
 Some introduction text, formatted in heading 2 style

@@ -6,15 +6,15 @@
 >    - [2.3 <UC.003> "title"](#uc3)
 >    - [2.4 <UC.004> "title"](#uc4)
 >  - [3. Non-functional Requirements](#nfr)
->    - [3.1 </NF10/title](#nfr1)
->    - [3.2 </NF10/title](#nfr1)
->    - [3.3 </NF10/title](#nfr1)
->    - [3.4 </NF10/title](#nfr1)
+>    - [3.1 /NF10/title](#nfr1)
+>    - [3.2 /NF10/title](#nfr1)
+>    - [3.3 /NF10/title](#nfr1)
+>    - [3.4 /NF10/title](#nfr1)
 >  - [4. Functional Requirements](#fr)
->    - [4.1 </F10/title](#fr1)
->    - [4.1 </F20/title](#fr2)
->    - [4.1 </F30/title](#fr3)
->    - [4.1 </F40/title](#fr4)
+>    - [4.1 /F10/title](#fr1)
+>    - [4.1 /F20/title](#fr2)
+>    - [4.1 /F30/title](#fr3)
+>    - [4.1 /F40/title](#fr4)
 >  - [5. Bug Fixes](#bugfixes)
 >  - [6. Enhancements](#enhancements)
 >  - [7. References](#references)
@@ -40,14 +40,32 @@ This is a sub paragraph, formatted in heading 3 style
 ## 3. Non-Functional Requirements <a name="nfr"></a>
 Some introduction text, formatted in heading 2 style
 
-### 2.4 <UC.004> "title" <a name="uc4"></a>
+### 3.1 /NF10/title <a name="nf1"></a>
 This is a sub paragraph, formatted in heading 3 style
 
-### 2.4 <UC.004> "title" <a name="uc4"></a>
+### 3.2 /NF20/title <a name="nf2"></a>
+This is a sub paragraph, formatted in heading 3 style
+
+### 3.3 /NF30/title <a name="nf3"></a>
+This is a sub paragraph, formatted in heading 3 style
+
+### 3.4 /NF40/title <a name="nf4"></a>
 This is a sub paragraph, formatted in heading 3 style
 
 ## 4. Functional Requirements <a name="fr"></a>
 Some introduction text, formatted in heading 2 style
+
+### 4.1 /F10/title <a name="fr1"></a>
+This is a sub paragraph, formatted in heading 3 style
+
+### 4.2 /F20/title <a name="fr2"></a>
+This is a sub paragraph, formatted in heading 3 style
+
+### 4.3 /F30/title <a name="fr3"></a>
+This is a sub paragraph, formatted in heading 3 style
+
+### 4.4 /F40/title <a name="fr4"></a>
+This is a sub paragraph, formatted in heading 3 style
 
 ## 5. Bug Fixes <a name="bugfixes"></a>
 Some introduction text, formatted in heading 2 style

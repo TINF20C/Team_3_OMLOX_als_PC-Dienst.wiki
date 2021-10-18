@@ -75,11 +75,3 @@ Some introduction text, formatted in heading 2 style
 
 ## 7. References <a name="references"></a>
 Some introduction text, formatted in heading 2 style
-
-
-
-### Sub paragraph <a name="subparagraph1"></a>
-This is a sub paragraph, formatted in heading 3 style
-
-## Another paragraph <a name="paragraph2"></a>
-The second paragraph text

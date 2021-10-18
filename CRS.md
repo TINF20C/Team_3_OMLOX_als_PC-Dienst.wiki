@@ -4,7 +4,7 @@
      1. [Sub paragraph](#subparagraph1)
    3. [Another paragraph](#paragraph2)
 
-## This is the introduction <a name="1. introduction"></a>
+## This is the introduction <a name="introduction"></a>
 Some introduction text, formatted in heading 2 style
 
 ## Some paragraph <a name="paragraph1"></a>

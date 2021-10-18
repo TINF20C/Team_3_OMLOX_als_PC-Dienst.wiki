@@ -40,16 +40,16 @@ This is a sub paragraph, formatted in heading 3 style
 ## 3. Non-Functional Requirements <a name="nfr"></a>
 Some introduction text, formatted in heading 2 style
 
-### 3.1 /NF10/title <a name="nf1"></a>
+### 3.1 /NF10/title <a name="nfr1"></a>
 This is a sub paragraph, formatted in heading 3 style
 
-### 3.2 /NF20/title <a name="nf2"></a>
+### 3.2 /NF20/title <a name="nfr2"></a>
 This is a sub paragraph, formatted in heading 3 style
 
-### 3.3 /NF30/title <a name="nf3"></a>
+### 3.3 /NF30/title <a name="nfr3"></a>
 This is a sub paragraph, formatted in heading 3 style
 
-### 3.4 /NF40/title <a name="nf4"></a>
+### 3.4 /NF40/title <a name="nfr4"></a>
 This is a sub paragraph, formatted in heading 3 style
 
 ## 4. Functional Requirements <a name="fr"></a>

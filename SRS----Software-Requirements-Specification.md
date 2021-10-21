@@ -22,7 +22,7 @@
 ## Changelog
 V D A C
 | Version | Date | Author | Comment |
-| ------------- | ------------- |
+| ------- | ---- | ------ | ------- |
 | V0.1  | 19.10.2021 | Julia Bai | created |
 | V0.1  | 19.10.2021 | Julia Bai | created |
 | V0.1  | 19.10.2021 | Julia Bai | created |

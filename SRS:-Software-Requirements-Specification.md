@@ -30,7 +30,7 @@
 
 ## 1. Goal <a name="goal"></a>
 The goal of this project is to develop an Omlox-Service for windows based PC-devices [REF] with which you can determine the current geographical as well as the current postal position of the used PC-device when given. 
-Furthermore, the service should be implemented on the host-system in a user friendly manner and it should provide a sufficient amount of (online-)userdocumentation. 
+Furthermore, the service should run on the host-system in a user friendly manner and it should provide a sufficient amount of (online-)userdocumentation. 
 
 ## 2. Use Cases <a name="uc"></a>
 

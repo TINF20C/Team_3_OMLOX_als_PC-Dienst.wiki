@@ -29,10 +29,17 @@
 | V0.1  | 19.10.2021 | Julia Bai | created |
 
 ## 1. Goal <a name="goal"></a>
-Some introduction text, formatted in heading 2 style
+The goal of this project is to develop an Omlox-Service for windows based PC-devices [REF] with which you can determine the current geographical as well as the current postal position of the used PC-device as long as it's given. 
+Furthermore, the Service should be implemented on the Host-system in a user friendly manner and it should provide a sufficient amount of (online-)userdocumentation. 
 
 ## 2. Use Cases <a name="uc"></a>
-Some introduction text, formatted in heading 2 style
+| Version | Date |
+| ------- | ---- |
+| Use Case's Objective | ---- | 
+| System Boundary | --- |
+| Precondition | --- | 
+| Precondition on success | --- | 
+| Triggering Event | ---|
 
 ### 2.1 <UC.001> "title" <a name="uc1"></a>
 This is a sub paragraph, formatted in heading 3 style
@@ -47,7 +54,10 @@ This is a sub paragraph, formatted in heading 3 style
 This is a sub paragraph, formatted in heading 3 style
 
 ## 3. Non-Functional Requirements <a name="nfr"></a>
-Some introduction text, formatted in heading 2 style
+“Any Requirement That Specifies How The System Performs A Certain Function.”
+In other words, a non-functional requirement will describe how a system should behave and what limits there are on its functionality.
+They specify criteria that judge the operation of a system, rather than specific behaviours, for example: “Modified data in a database should be updated for all users accessing it within 2 seconds.”
+For example: “Modified data in a database should be updated for all users accessing it within 2 seconds.”
 
 ### 3.1 /NF10/title <a name="nfr1"></a>
 This is a sub paragraph, formatted in heading 3 style
@@ -62,7 +72,8 @@ This is a sub paragraph, formatted in heading 3 style
 This is a sub paragraph, formatted in heading 3 style
 
 ## 4. Functional Requirements <a name="fr"></a>
-Some introduction text, formatted in heading 2 style
+“Any Requirement Which Specifies What The System Should Do.”
+In other words, a functional requirement will describe a particular behavior of function of the system when certain conditions are met, for example: “Send email when a new customer signs up” or “Open a new account”.
 
 ### 4.1 /F10/title <a name="fr1"></a>
 This is a sub paragraph, formatted in heading 3 style

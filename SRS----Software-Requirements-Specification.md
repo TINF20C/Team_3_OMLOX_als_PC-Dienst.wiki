@@ -33,7 +33,7 @@ The goal of this project is to develop an Omlox-Service for windows based PC-dev
 Furthermore, the Service should be implemented on the Host-system in a user friendly manner and it should provide a sufficient amount of (online-)userdocumentation. 
 
 ## 2. Use Cases <a name="uc"></a>
-
+| head | head|
 |---|---|
 | Use Case's Objective | --- | 
 | System Boundary | --- |

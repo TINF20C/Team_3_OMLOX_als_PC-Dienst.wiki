@@ -33,25 +33,40 @@ The goal of this project is to develop an Omlox-Service for windows based PC-dev
 Furthermore, the Service should be implemented on the Host-system in a user friendly manner and it should provide a sufficient amount of (online-)userdocumentation. 
 
 ## 2. Use Cases <a name="uc"></a>
+| **System Boundary** | *-* |
+| :--- | :--- |
+| **Precondition** | *-* |
+| **Precondition on success** | *-* |
+| **Triggering Event** | *-* |
 
-
-| --- | --- |
-| System Boundary | --- |
-| Precondition | --- | 
-| Precondition on success | --- | 
-| Triggering Event | ---|
 
 ### 2.1 <UC.001> "title" <a name="uc1"></a>
-This is a sub paragraph, formatted in heading 3 style
+| **System Boundary** | *-* |
+| :--- | :--- |
+| **Precondition** | *-* |
+| **Precondition on success** | *-* |
+| **Triggering Event** | *-* |
 
 ### 2.2 <UC.002> "title" <a name="uc2"></a>
-This is a sub paragraph, formatted in heading 3 style
+| **System Boundary** | *-* |
+| :--- | :--- |
+| **Precondition** | *-* |
+| **Precondition on success** | *-* |
+| **Triggering Event** | *-* |
 
 ### 2.3 <UC.003> "title" <a name="uc3"></a>
-This is a sub paragraph, formatted in heading 3 style
+| **System Boundary** | *-* |
+| :--- | :--- |
+| **Precondition** | *-* |
+| **Precondition on success** | *-* |
+| **Triggering Event** | *-* |
 
 ### 2.4 <UC.004> "title" <a name="uc4"></a>
-This is a sub paragraph, formatted in heading 3 style
+| **System Boundary** | *-* |
+| :--- | :--- |
+| **Precondition** | *-* |
+| **Precondition on success** | *-* |
+| **Triggering Event** | *-* |
 
 ## 3. Non-Functional Requirements <a name="nfr"></a>
 “Any Requirement That Specifies How The System Performs A Certain Function.”

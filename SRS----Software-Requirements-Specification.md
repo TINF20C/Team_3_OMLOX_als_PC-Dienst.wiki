@@ -34,7 +34,7 @@ Furthermore, the Service should be implemented on the Host-system in a user frie
 
 ## 2. Use Cases <a name="uc"></a>
 
--------
+|---|---|
 | Use Case's Objective | --- | 
 | System Boundary | --- |
 | Precondition | --- | 

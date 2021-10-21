@@ -33,11 +33,8 @@ The goal of this project is to develop an Omlox-Service for windows based PC-dev
 Furthermore, the Service should be implemented on the Host-system in a user friendly manner and it should provide a sufficient amount of (online-)userdocumentation. 
 
 ## 2. Use Cases <a name="uc"></a>
-| **System Boundary** | *-* |
-| :--- | :--- |
-| **Precondition** | *-* |
-| **Precondition on success** | *-* |
-| **Triggering Event** | *-* |
+
+INSERT TABLE
 
 
 ### 2.1 <UC.001> "title" <a name="uc1"></a>

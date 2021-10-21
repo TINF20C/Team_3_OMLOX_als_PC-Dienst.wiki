@@ -38,19 +38,19 @@ INSERT TABLE
 
 
 ### 2.1 <UC.001> "title" <a name="uc1"></a>
-| **Use Case's Objective** | *-* |
+| **Use Case's Objective** | *what happens and how (objectivel)* |
 | :--- | :--- |
-| **System Boundary** | *-* |
-| **Precondition** | *-* |
-| **Precondition on success** | *-* |
-| **Triggering Event** | *-* |
+| **System Boundary** | *Omlox for PC / Omlox as a PC-Service* |
+| **Precondition** | *User needs/wants/does...* |
+| **Postcondition on success** | *Precodition satisfied* |
+| **Triggering Event** | *When user has the need to see data eg* |
 
 ### 2.2 <UC.002> "title" <a name="uc2"></a>
 | **Use Case's Objective** | *-* |
 | :--- | :--- |
 | **System Boundary** | *-* |
 | **Precondition** | *-* |
-| **Precondition on success** | *-* |
+| **Postcondition on success** | * * |
 | **Triggering Event** | *-* |
 
 ### 2.3 <UC.003> "title" <a name="uc3"></a>
@@ -58,7 +58,7 @@ INSERT TABLE
 | :--- | :--- |
 | **System Boundary** | *-* |
 | **Precondition** | *-* |
-| **Precondition on success** | *-* |
+| **Postcondition on success** | * * |
 | **Triggering Event** | *-* |
 
 ### 2.4 <UC.004> "title" <a name="uc4"></a>
@@ -66,7 +66,7 @@ INSERT TABLE
 | :--- | :--- |
 | **System Boundary** | *-* |
 | **Precondition** | *-* |
-| **Precondition on success** | *-* |
+| **Postcondition on success** | * * |
 | **Triggering Event** | *-* |
 
 ## 3. Non-Functional Requirements <a name="nfr"></a>

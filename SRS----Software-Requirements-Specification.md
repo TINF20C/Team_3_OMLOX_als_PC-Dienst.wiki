@@ -1,4 +1,4 @@
-# Table of contents
+## Table of contents
 > - [1. Goal](#goal)
 > - [2. Use Cases](#uc)
 >    - [2.1 <UC.001> "title"](#uc1)

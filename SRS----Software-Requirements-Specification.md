@@ -41,29 +41,33 @@ Furthermore, the Service should be implemented on the Host-system in a user frie
 
 
 ### 2.1 <UC.001> "title" <a name="uc1"></a>
-| **System Boundary** | *-* |
+| **Use Case's Objective** | *-* |
 | :--- | :--- |
+| **System Boundary** | *-* |
 | **Precondition** | *-* |
 | **Precondition on success** | *-* |
 | **Triggering Event** | *-* |
 
 ### 2.2 <UC.002> "title" <a name="uc2"></a>
-| **System Boundary** | *-* |
+| **Use Case's Objective** | *-* |
 | :--- | :--- |
+| **System Boundary** | *-* |
 | **Precondition** | *-* |
 | **Precondition on success** | *-* |
 | **Triggering Event** | *-* |
 
 ### 2.3 <UC.003> "title" <a name="uc3"></a>
-| **System Boundary** | *-* |
+| **Use Case's Objective** | *-* |
 | :--- | :--- |
+| **System Boundary** | *-* |
 | **Precondition** | *-* |
 | **Precondition on success** | *-* |
 | **Triggering Event** | *-* |
 
 ### 2.4 <UC.004> "title" <a name="uc4"></a>
-| **System Boundary** | *-* |
+| **Use Case's Objective** | *-* |
 | :--- | :--- |
+| **System Boundary** | *-* |
 | **Precondition** | *-* |
 | **Precondition on success** | *-* |
 | **Triggering Event** | *-* |

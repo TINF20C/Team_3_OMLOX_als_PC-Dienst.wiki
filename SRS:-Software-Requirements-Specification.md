@@ -33,7 +33,7 @@ The goal of this project is to develop an Omlox-Service for windows based PC-dev
 
 ## 2. Use Cases <a name="uc"></a>
 
-INSERT TABLE
+
 
 
 ### 2.1 <UC.001> "title" <a name="uc1"></a>

@@ -32,7 +32,7 @@
 The goal of this project is to develop an Omlox-Service for windows based PC-devices [REF] with which you can determine the current geographical as well as the current postal position of the used PC-device or of other devices from the Omlox-Hub. Additionally, the desired result is easy to assist and provides a sufficient amount of (online-)userdocumentation. 
 
 ## 2. Use Cases <a name="uc"></a>
-<img width="500" alt="Figure 1 Use Case Diagram" src="https://user-images.githubusercontent.com/75852544/138436282-26da952c-6803-401b-af67-05612768101f.png">
+<img width="800" alt="UCD" src="https://user-images.githubusercontent.com/75852544/138436282-26da952c-6803-401b-af67-05612768101f.png">
 
 ### 2.1 <UC.001> "title" <a name="uc1"></a>
 | **Use Case's Objective** | **what happens and how (objectivel)** |

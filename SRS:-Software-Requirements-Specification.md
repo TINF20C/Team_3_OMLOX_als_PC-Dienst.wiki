@@ -1,10 +1,10 @@
 # Table of contents
 > - [1. Goal](#goal)
 > - [2. Use Cases](#uc)
->    - [2.1 <UC.001> "title"](#uc1)
->    - [2.2 <UC.002> "title"](#uc2)
->    - [2.3 <UC.003> "title"](#uc3)
->    - [2.4 <UC.004> "title"](#uc4)
+>    - [2.1 <UC.001> "Get location of current PC-Device"](#uc1)
+>    - [2.2 <UC.002> "Get location of other devices"](#uc2)
+>    - [2.3 <UC.003> "View userdocumentation"](#uc3)
+>    - [2.3 <UC.004> "Title"](#uc4)
 >  - [3. Non-functional Requirements](#nfr)
 >    - [3.1 /NF10/title](#nfr1)
 >    - [3.2 /NF20/title](#nfr1)
@@ -39,26 +39,26 @@ _Figure 1 Use Case Diagram_
 
 
 
-### 2.1 <UC.001> "title" <a name="uc1"></a>
+### 2.1 <UC.001> "Get location of current PC-Device" <a name="uc1"></a>
 | **Use Case's Objective** | **what happens and how (objectivel)** |
 | :--- | :--- |
-| **System Boundary** | **Omlox for PC / Omlox as a PC-Service** |
+| **System Boundary** | **Omlox PC-Service** |
 | **Precondition** | **User needs/wants/does...** |
 | **Postcondition on success** | **Precodition satisfied** |
 | **Triggering Event** | **When user has the need to see data eg** |
 
-### 2.2 <UC.002> "title" <a name="uc2"></a>
+### 2.2 <UC.002> "Get location of other devices" <a name="uc2"></a>
 | **Use Case's Objective** | **-** |
 | :--- | :--- |
-| **System Boundary** | **-** |
+| **System Boundary** | **Omlox PC-Service** |
 | **Precondition** | **-** |
 | **Postcondition on success** | **-** |
 | **Triggering Event** | **-** |
 
-### 2.3 <UC.003> "title" <a name="uc3"></a>
+### 2.3 <UC.003> "View userdocumentation" <a name="uc3"></a>
 | **Use Case's Objective** | **-** |
 | :--- | :--- |
-| **System Boundary** | **-** |
+| **System Boundary** | **Omlox PC-Service** |
 | **Precondition** | **-** |
 | **Postcondition on success** | **-** |
 | **Triggering Event** | **-** |
@@ -66,7 +66,7 @@ _Figure 1 Use Case Diagram_
 ### 2.4 <UC.004> "title" <a name="uc4"></a>
 | **Use Case's Objective** | **-** |
 | :--- | :--- |
-| **System Boundary** | **-** |
+| **System Boundary** | **Omlox PC-Service** |
 | **Precondition** | **-** |
 | **Postcondition on success** | **-** |
 | **Triggering Event** | **-** |

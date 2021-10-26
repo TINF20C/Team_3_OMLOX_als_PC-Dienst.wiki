@@ -48,13 +48,13 @@ _Figure 1 Use Case Diagram_
 | **Triggering Event** | **When user has the need to get the location data of their current used PC-device** |
 
 ### 2.2 <UC.002> "Get location of other devices" <a name="uc2"></a>
-| **Use Case's Objective** | **Getting the data of the location of a device by (how?)XXXXX** |
+| **Use Case's Objective** | **Getting the data of the location of a device from the Omlox Hub by (how?)XXXXX** |
 | :--- | :--- |
 | **System Boundary** | **Omlox PC-Service** |
-| **Precondition** | **User needs to see the current location of other devices** |
+| **Precondition** | **User needs to see the current location of other devices registered in the Omlox Hub** |
 | **Postcondition on success** | **The relevant data is displayed completely and correctly** |
 | **Involved Users** | **Each user of Omlox Hub that uses the PC-Service** |
-| **Triggering Event** | **When user has the need to see the location data of another device** |
+| **Triggering Event** | **When user has the need to see the location data of another device in the Omlox Hub** |
 
 ### 2.3 <UC.003> "View userdocumentation" <a name="uc3"></a>
 | **Use Case's Objective** | **After getting the Omlox PC-Service users have access to userdocumentation for using the Omlox PC-Service** |

@@ -40,36 +40,39 @@ _Figure 1 Use Case Diagram_
 
 
 ### 2.1 <UC.001> "Get location of current PC-Device" <a name="uc1"></a>
-| **Use Case's Objective** | **what happens and how (objectivel)** |
+| **Use Case's Objective** | **Getting the data of the location of the current used PC-device by (how?)XXXXX** |
 | :--- | :--- |
 | **System Boundary** | **Omlox PC-Service** |
-| **Precondition** | **User needs/wants/does...** |
-| **Postcondition on success** | **Precodition satisfied** |
-| **Triggering Event** | **When user has the need to see data eg** |
+| **Precondition** | **User needs to see the current location of their PC-device** |
+| **Postcondition on success** | **The relevant data is displayed completely and correctly** |
+| **Triggering Event** | **When user has the need to get the location data of their current used PC-device** |
 
 ### 2.2 <UC.002> "Get location of other devices" <a name="uc2"></a>
-| **Use Case's Objective** | **-** |
+| **Use Case's Objective** | **Getting the data of the location of a device by (how?)XXXXX** |
 | :--- | :--- |
 | **System Boundary** | **Omlox PC-Service** |
-| **Precondition** | **-** |
-| **Postcondition on success** | **-** |
-| **Triggering Event** | **-** |
+| **Precondition** | **User needs to see the current location of other devices** |
+| **Postcondition on success** | **The relevant data is displayed completely and correctly** |
+| **Involved Users** | **Each user of Omlox Hub that uses the PC-Service** |
+| **Triggering Event** | **When user has the need to see the location data of another device** |
 
 ### 2.3 <UC.003> "View userdocumentation" <a name="uc3"></a>
-| **Use Case's Objective** | **-** |
+| **Use Case's Objective** | **After getting the Omlox PC-Service users have access to userdocumentation for using the Omlox PC-Service** |
 | :--- | :--- |
 | **System Boundary** | **Omlox PC-Service** |
-| **Precondition** | **-** |
-| **Postcondition on success** | **-** |
-| **Triggering Event** | **-** |
+| **Precondition** | **User wants to see how a specific function works** |
+| **Postcondition on success** | **The choosed userdocumentation is displayed completely and correctly** |
+| **Involved Users** | **Each user of Omlox Hub that uses the PC-Service** |
+| **Triggering Event** | **When the user has the need to view userdocumentation for specific functions or for all available functions** |
 
 ### 2.4 <UC.004> "title" <a name="uc4"></a>
 | **Use Case's Objective** | **-** |
 | :--- | :--- |
 | **System Boundary** | **Omlox PC-Service** |
-| **Precondition** | **-** |
-| **Postcondition on success** | **-** |
-| **Triggering Event** | **-** |
+| **Precondition** | **User needs/wants/does...** |
+| **Postcondition on success** | **Precodition satisfied** |
+| **Involved Users** | **Each user of Omlox Hub that uses the PC-Service** |
+| **Triggering Event** | **When user has the need to see data eg** |
 
 ## 3. Non-Functional Requirements <a name="nfr"></a>
 !!! FOR User Experience

@@ -39,8 +39,14 @@
 The goal of this project is to develop an Omlox-Service for windows based PC-devices [REF] with which you can determine the current geographical as well as the current postal position of the used PC-device or of other devices from the Omlox-Hub. Additionally, the desired result is easy to assist and provides a sufficient amount of (online-)userdocumentation. 
 
 ## 1.2 Scope <a name="scope"></a>
+The purpose of the Omlox PC-Service is to ease tracking technology on PC-devices and to create a convenient and easy-to-use Omlox extension for the PC. The system is based on the Omlox-Hub. It allows for seamless tracking across different positioning technologies and facilitates all location-aware use cases in smart production and smart logistics.
 
 ## 1.3 Explanation of terms and/or abbreviations<a name="expl"></a>
+| Term | Meaning |
+| :--- | :--- |
+| Omlox | Open standard for precise real-time indoor localization system |
+| Omlox Hub | Connection point that allows easy interaction across deifferent omlox complementary zones |
+
 
 ## 2. General description of the software product<a name="generaldes"></a>
 ## 2.1 Use Cases <a name="uc"></a>
@@ -85,7 +91,8 @@ _Figure 1 Use Case Diagram_
 | **Triggering Event** | **When user has the need to see data eg** |
 
 ## 2.2 User features <a name="userfeat"></a>
-
+The target audience of the project consists of people who need an unified interface for different geographic localization systems. 
+These are especially companies that want to take advantage from industry 4.0.
 
 ## 3. Specific Requirements <a name="specificreq"></a>
 ## 3.1 Non-Functional Requirements <a name="nfr"></a>

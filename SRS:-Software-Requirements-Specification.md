@@ -45,7 +45,7 @@ The purpose of the Omlox PC-Service is to ease tracking technology on PC-devices
 | Term | Meaning |
 | :--- | :--- |
 | Omlox | Open standard for precise real-time indoor localization system |
-| Omlox Hub | Connection point that allows easy interaction across deifferent omlox complementary zones |
+| Omlox Hub | Hub that allows an easy interaction across drifferent omlox complementary zones |
 
 
 ## 2. General description of the software product<a name="generaldes"></a>

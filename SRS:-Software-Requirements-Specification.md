@@ -12,15 +12,21 @@
 >    - [2.2 User features](#userfeat)
 > - [3. Specific requirements](#specificreq)
 >    - [3.1 Non-functional Requirements](#nfr)
->       - [3.1.1 /NF10/title](#nfr1)
->       - [3.1.2 /NF20/title](#nfr1)
->       - [3.1.3 /NF30/title](#nfr1)
->       - [3.1.4 /NF40/title](#nfr1)
+>       - [3.1.1 /NF10/Display Location Data](#nfr1)
+>       - [3.1.2 /NF20/View Userdocumentation](#nfr2)
+>       - [3.1.3 /NF30/Link to the Omlox Hub](#nfr3)
+>       - [3.1.4 /NF40/Navigation through buttons](#nfr4)
+>       - [3.1.5 /NF50/Back button](#nfr5)
+>       - [3.1.6 /NF60/Forward Button](#nfr6)
 >     - [3.2 Functional Requirements](#fr)
 >       - [3.2.1 /F10/title](#fr1)
 >       - [3.2.2 /F20/title](#fr2)
 >       - [3.2.3 /F30/title](#fr3)
 >       - [3.2.4 /F40/title](#fr4)
+>       - [3.2.5 /F50/title](#fr5)
+>       - [3.2.6 /F60/title](#fr6)
+>       - [3.2.7 /F70/title](#fr7)
+>       - [3.2.8 /F80/title](#fr8)
 >  - [4. Bug Fixes](#bugfixes)
 >  - [5. Enhancements](#enhancements)
 >  - [6. References](#references)
@@ -98,14 +104,14 @@ Companies would also benefit from the Omlox Hub PC-Service by the simplicity of 
 ## 3.1 Non-Functional Requirements <a name="nfr"></a>
 Non-Functional Requirements are any Requirement thast specifies how the system performs a certain function.
 
-### 3.1.1 /NF10/Display Location data <a name="nfr1"></a>
+### 3.1.1 /NF10/Display Location Data <a name="nfr1"></a>
 When the service gets the location data of the current PC-device or another device, the location data should be displayed in an uneditable textfield on the same page.
 
 ### 3.1.2 /NF20/View Userdocumentation <a name="nfr2"></a>
 The layout shall allow users to reach the (user-)documantation from any page.
 
 ### 3.1.3 /NF30/Link to the Omlox Hub <a name="nfr3"></a>
-The layout shall allow users to go to the Omlox-Hub from the get location data page.
+The layout shall allow users to go to the Omlox-Hub from any page.
 
 ### 3.1.4 /NF40/Navigation through buttons <a name="nfr4"></a>
 The layout shall allow users to navigate through different pages by clicking buttons.
@@ -113,7 +119,7 @@ The layout shall allow users to navigate through different pages by clicking but
 ### 3.1.5 /NF50/Back button <a name="nfr5"></a>
 The layout shall allow users to go back in every page except for the home page.
 
-### 3.1.5 /NF50/Forward button <a name="nfr6"></a>
+### 3.1.5 /NF60/Forward button <a name="nfr6"></a>
 The layout shall allow users to go forward in every page if they've already been there.
 
 ## 3.2 Functional Requirements <a name="fr"></a>
@@ -150,7 +156,11 @@ from which the user can choose to get the postal location from.
 ### 3.2.7 /F70/Get geographical location of another device <a name="fr7"></a>
 The user clicks on the button "Get geographical location "of currentt device" and a list of trackable devices will be displayed,
 from which the user can choose to get the geographical from.
+
+### 3.2.8 /F80/View userdocumentation <a name="fr8"></a>
+If the user clicks "View (user-)documentation" a new window will be opened that displays the userdocumentation.
  
+
 ## 5. Bug Fixes <a name="bugfixes"></a>
 Some introduction text, formatted in heading 2 style
 

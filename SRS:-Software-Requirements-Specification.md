@@ -155,7 +155,7 @@ from which the user can choose to get the postal location from.
  
 ### 3.2.7 /F70/Get geographical location of another device <a name="fr7"></a>
 The user clicks on the button "Get geographical location "of currentt device" and a list of trackable devices will be displayed,
-from which the user can choose to get the geographical from.
+from which the user can choose to get the geographical location from.
 
 ### 3.2.8 /F80/View userdocumentation <a name="fr8"></a>
 If the user clicks "View (user-)documentation" a new window will be opened that displays the userdocumentation.

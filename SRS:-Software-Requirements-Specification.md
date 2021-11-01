@@ -30,7 +30,7 @@
 | ------- | ---- | ------ | ------------- |
 | V0.1  | 19.10.2021 | Julia Bai | created |
 | V0.2  | 22.10.2021 | Julia Bai | Use-Case-Diagram added |
-| V0.3  | 01.11.2021 | Julia Bai | table of content updated |
+| V0.3  | 01.11.2021 | Julia Bai | table of contents updated |
 | V0.1  | 19.10.2021 | Julia Bai | created |
 | V0.1  | 19.10.2021 | Julia Bai | created |
 

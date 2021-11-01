@@ -36,7 +36,7 @@
 
 ## 1. Introduction <a name="intro"></a>
 ## 1.1 Goal <a name="goal"></a>
-The goal of this project is to develop an Omlox-Service for windows based PC-devices with which you can determine the current geographical as well as the current postal position of the used PC-device or of other devices from the Omlox-Hub. Additionally, the desired result is easy to assist and provides a sufficient amount of (online-)userdocumentation. 
+The goal of this project is to develop an Omlox-Service for windows based PC-devices with which you can determine the current geographical as well as the current postal position of the used PC-device or of other devices by using the OMLOX-REST-API and sending it to the Omlox-Hub. Additionally, the desired result is easy to assist and provides a sufficient amount of (online-)userdocumentation. 
 
 ## 1.2 Scope <a name="scope"></a>
 The purpose of the Omlox PC-Service is to ease tracking technology on PC-devices and to create a convenient and easy-to-use Omlox extension for the PC. The system is based on the Omlox-Hub. It allows for seamless tracking across different positioning technologies and facilitates all location-aware use cases in smart production and smart logistics.
@@ -96,39 +96,54 @@ Companies would also benefit from the Omlox Hub PC-Service by the simplicity of 
 
 ## 3. Specific Requirements <a name="specificreq"></a>
 ## 3.1 Non-Functional Requirements <a name="nfr"></a>
-!!! FOR User Experience
-“Any Requirement That Specifies How The System Performs A Certain Function.”
-In other words, a non-functional requirement will describe how a system should behave and what limits there are on its functionality.
-They specify criteria that judge the operation of a system, rather than specific behaviours, for example: “Modified data in a database should be updated for all users accessing it within 2 seconds.”
-For example: “Modified data in a database should be updated for all users accessing it within 2 seconds.”
+Non-Functional Requirements are any Requirement thast specifies how the system performs a certain function.
 
-### 3.1.1 /NF10/title <a name="nfr1"></a>
-This is a sub paragraph, formatted in heading 3 style
+### 3.1.1 /NF10/Display Location data <a name="nfr1"></a>
+When the service gets the location data of the current PC-device or another device, the location data should be displayed in an uneditable textfield on the same page.
 
-### 3.1.2 /NF20/title <a name="nfr2"></a>
-This is a sub paragraph, formatted in heading 3 style
+### 3.1.2 /NF20/View Userdocumentation <a name="nfr2"></a>
+The layout shall allow users to reach the (user-)documantation from any page.
 
-### 3.1.3 /NF30/title <a name="nfr3"></a>
-This is a sub paragraph, formatted in heading 3 style
+### 3.1.3 /NF30/Link to the Omlox Hub <a name="nfr3"></a>
+The layout shall allow users to go to the Omlox-Hub from the get location data page.
 
-### 3.1.4 /NF40/title <a name="nfr4"></a>
-This is a sub paragraph, formatted in heading 3 style
+### 3.1.4 /NF40/Navigation through buttons <a name="nfr4"></a>
+The layout shall allow users to navigate through different pages by clicking buttons.
 
 ## 3.2 Functional Requirements <a name="fr"></a>
-“Any Requirement Which Specifies What The System Should Do.”
-In other words, a functional requirement will describe a particular behavior of function of the system when certain conditions are met, for example: “Send email when a new customer signs up” or “Open a new account”.
+A functional requirement will describe a particular behavior of function of the system when certain conditions are met.
 
-### 3.2.1 /F10/title <a name="fr1"></a>
-This is a sub paragraph, formatted in heading 3 style
+### 3.2.1 /F10/Load Application Home <a name="fr1"></a>
+When you open the application for the first time 3 different selectable options should be displayed:
+1) Get Location of current device
+2) Get Location of other devices
+3) View (user-)doocumentation
 
-### 3.2.2 /F20/title <a name="fr2"></a>
-This is a sub paragraph, formatted in heading 3 style
+### 3.2.2 /F20/Get Location of current device <a name="fr2"></a>
+If user chose to get the location of the current device they can next choose from 3 options:
+1) Get geographical location
+2) Get postal location
+3) View (user-)documentation
 
-### 3.2.3 /F30/title <a name="fr3"></a>
-This is a sub paragraph, formatted in heading 3 style
+### 3.2.3 /F30/Get postal location of current device <a name="fr3"></a>
+The user clicks on the button "Get postal location" of current device and the postal location will be shown.
 
-### 3.2.4 /F40/title <a name="fr4"></a>
-This is a sub paragraph, formatted in heading 3 style
+### 3.2.4 /F40/Get geographical location of current device <a name="fr4"></a>
+The user clicks on the button "Get geographical location" of current device and the geographical location will be shown.
+
+### 3.2.5 /F50/Get location of another device <a name="fr5"></a>
+If user chose to get the location of another device they can next choose from 3 options:
+1) Get geographical location
+2) Get postal location
+3) View (user-)documentation
+
+### 3.2.6 /F60/Get postal location of another device <a name="fr6"></a>
+The user clicks on the button "Get postal location" of another device and  
+a
+ 
+
+### 3.2.7 /F70/Get geographical location of another device <a name="fr7"></a>
+The user clicks on the button "Get geographical location "of currentt device"a nd the geographical location will be shown.
 
 ## 5. Bug Fixes <a name="bugfixes"></a>
 Some introduction text, formatted in heading 2 style

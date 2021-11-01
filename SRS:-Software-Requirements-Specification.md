@@ -1,7 +1,7 @@
 # Table of contents
 > - [1. Introduction](#intro)
 >    - [1.1 Goal](#goal)
->    - [1.2 Scope of the softwareproduct](#scope)
+>    - [1.2 Scope of the Software Product](#scope)
 >    - [1.3 Explanation of terms and/or abbreviations](#expl)
 > - [2. General description of the software product](#generaldes)
 >    - [2.1 Use Cases](#uc)

@@ -91,8 +91,8 @@ _Figure 1 Use Case Diagram_
 | **Triggering Event** | **When user has the need to see data eg** |
 
 ## 2.2 User features <a name="userfeat"></a>
-The target audience of the project consists of people who need an unified interface for different geographic localization systems. 
-These are especially companies that want to take advantage from industry 4.0.
+The target audience of the project consists of people who need an unified interface for different geographic localization systems. Especially companies are interested in that.
+Companies would also benefit from the Omlox Hub PC-Service by the simplicity of networking applications, such as production control systems, asset tracking or navigation across different locating zones.
 
 ## 3. Specific Requirements <a name="specificreq"></a>
 ## 3.1 Non-Functional Requirements <a name="nfr"></a>

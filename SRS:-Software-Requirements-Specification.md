@@ -63,7 +63,7 @@ The purpose of the Omlox PC-Service is to ease tracking technology on PC-devices
 _Figure 1 Use Case Diagram_
 
 ### 2.1.1 <UC.001> "Add current PC-device to the OMLOX Hub" <a name="uc1"></a>
-| **Use Case's Objective** | **User creates a new trackable in the OMLOX Hub which is their current used device** |
+| **Use Case's Objective** | **User creates a new trackable in the OMLOX Hub. The new trackable is their current used device** |
 | :--- | :--- |
 | **System Boundary** | **Omlox PC-Service** |
 | **Precondition** | **User wants to add their current PC-device to the OMLOX-Hub** |

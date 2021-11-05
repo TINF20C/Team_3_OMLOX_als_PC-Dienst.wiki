@@ -5,10 +5,11 @@
 >    - [1.3 Explanation of terms and/or abbreviations](#expl)
 > - [2. General description of the software product](#generaldes)
 >    - [2.1 Use Cases](#uc)
->       - [2.1.1 <UC.001> "Get location of current PC-Device"](#uc1)
->       - [2.1.2 <UC.002> "Get location of other devices"](#uc2)
->       - [2.1.3 <UC.003> "View userdocumentation"](#uc3)
->       - [2.1.4 <UC.004> "Title"](#uc4)
+>       - [2.1.1 <UC.001> "Add current PC-device to the OMLOX Hub"](#uc1)
+>       - [2.1.2 <UC.002> "Remove current PC-device from the OMLOX Hub"](#uc2)
+>       - [2.1.3 <UC.003> "Get location of current PC-Device"](#uc3)
+>       - [2.1.4 <UC.004> "Get location of other devices"](#uc4)
+>       - [2.1.5 <UC.005> "View userdocumentation"](#uc5)
 >    - [2.2 User features](#userfeat)
 > - [3. Specific requirements](#specificreq)
 >    - [3.1 Non-functional Requirements](#nfr)
@@ -60,8 +61,25 @@ The purpose of the Omlox PC-Service is to ease tracking technology on PC-devices
 
 _Figure 1 Use Case Diagram_
 
+### 2.1.1 <UC.001> "Add current PC-device to the OMLOX Hub" <a name="uc1"></a>
+| **Use Case's Objective** | **User creates a new trackable in the OMLOX Hub which is their current used device** |
+| :--- | :--- |
+| **System Boundary** | **Omlox PC-Service** |
+| **Precondition** | **User wants to add their current PC-device to the OMLOX-Hub** |
+| **Postcondition on success** | **A new trackable gets added to the OMLOX Hub. The new trackable is the currently used PC-device** |
+| **Involved Users** | **Each user of Omlox Hub that uses the PC-Service** |
+| **Triggering Event** | **When user has not added their PC-device to the OMLOX Hub yet* |
 
-### 2.1.1 <UC.001> "Get location of current PC-Device" <a name="uc1"></a>
+### 2.1.2 <UC.002> "Remove current PC-device to the OMLOX Hub" <a name="uc2"></a>
+| **Use Case's Objective** | **A trackable gets deleted from the OMLOX Hub. The deleted trackable is the used PC-device** |
+| :--- | :--- |
+| **System Boundary** | **Omlox PC-Service** |
+| **Precondition** | **User wants to remove their current PC-device from the OMLOX Hub** |
+| **Postcondition on success** | **A trackable gets deleted from the OMLOX Hub** |
+| **Involved Users** | **Each user of Omlox Hub that uses the PC-Service** |
+| **Triggering Event** | **When user has the need to remove their PC-device from the OMLOX Hub** |
+
+### 2.1.3 <UC.003> "Get location of current PC-Device" <a name="uc3"></a>
 | **Use Case's Objective** | **Getting the data of the location of the current used PC-device by (how?)XXXXX** |
 | :--- | :--- |
 | **System Boundary** | **Omlox PC-Service** |
@@ -69,7 +87,7 @@ _Figure 1 Use Case Diagram_
 | **Postcondition on success** | **The relevant data is displayed completely and correctly** |
 | **Triggering Event** | **When user has the need to get the location data of their current used PC-device** |
 
-### 2.1.2 <UC.002> "Get location of other devices" <a name="uc2"></a>
+### 2.1.4 <UC.004> "Get location of other devices" <a name="uc4"></a>
 | **Use Case's Objective** | **Getting the data of the location of a device from the Omlox Hub by (how?)XXXXX** |
 | :--- | :--- |
 | **System Boundary** | **Omlox PC-Service** |
@@ -78,7 +96,7 @@ _Figure 1 Use Case Diagram_
 | **Involved Users** | **Each user of Omlox Hub that uses the PC-Service** |
 | **Triggering Event** | **When user has the need to see the location data of another device in the Omlox Hub** |
 
-### 2.1.3 <UC.003> "View userdocumentation" <a name="uc3"></a>
+### 2.1.5 <UC.005> "View userdocumentation" <a name="uc5"></a>
 | **Use Case's Objective** | **After getting the Omlox PC-Service, users have access to userdocumentation for the Omlox PC-Service** |
 | :--- | :--- |
 | **System Boundary** | **Omlox PC-Service** |
@@ -87,14 +105,7 @@ _Figure 1 Use Case Diagram_
 | **Involved Users** | **Each user of Omlox Hub that uses the PC-Service** |
 | **Triggering Event** | **When the user has the need to view userdocumentation for specific functions or for all available functions** |
 
-### 2.1.4 <UC.004> "title" <a name="uc4"></a>
-| **Use Case's Objective** | **-** |
-| :--- | :--- |
-| **System Boundary** | **Omlox PC-Service** |
-| **Precondition** | **User needs/wants/does...** |
-| **Postcondition on success** | **Precodition satisfied** |
-| **Involved Users** | **Each user of Omlox Hub that uses the PC-Service** |
-| **Triggering Event** | **When user has the need to see data eg** |
+
 
 ## 2.2 User features <a name="userfeat"></a>
 The target audience of the project consists of people who need an unified interface for different geographic localization systems. Especially companies are interested in that.

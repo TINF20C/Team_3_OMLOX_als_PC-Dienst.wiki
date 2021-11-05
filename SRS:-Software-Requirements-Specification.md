@@ -65,16 +65,16 @@ _Figure 1 Use Case Diagram_
 ### 2.1.1 <UC.001> "Add current PC-device to the OMLOX Hub" <a name="uc1"></a>
 | **Use Case's Objective** | **User creates a new trackable in the OMLOX Hub. The new trackable is their current used device** |
 | :--- | :--- |
-| **System Boundary** | **Omlox PC-Service** |
+| **System Boundary** | **Omlox PC-Service, [Omlox Hub](https://docs.deephub.io/deep_hub/api_reference/restApi/index.html)** |
 | **Precondition** | **User wants to add their current PC-device to the OMLOX-Hub** |
 | **Postcondition on success** | **A new trackable gets added to the OMLOX Hub. The new trackable is the currently used PC-device** |
 | **Involved Users** | **Each user of Omlox Hub that uses the PC-Service** |
-| **Triggering Event** | **When user has not added their PC-device to the OMLOX Hub yet* |
+| **Triggering Event** | **When user has not added their PC-device to the OMLOX Hub yet** |
 
 ### 2.1.2 <UC.002> "Remove current PC-device to the OMLOX Hub" <a name="uc2"></a>
 | **Use Case's Objective** | **A trackable gets deleted from the OMLOX Hub. The deleted trackable is the used PC-device** |
 | :--- | :--- |
-| **System Boundary** | **Omlox PC-Service** |
+| **System Boundary** | **Omlox PC-Service, [Omlox Hub](https://docs.deephub.io/deep_hub/api_reference/restApi/index.html)** |
 | **Precondition** | **User wants to remove their current PC-device from the OMLOX Hub** |
 | **Postcondition on success** | **A trackable gets deleted from the OMLOX Hub** |
 | **Involved Users** | **Each user of Omlox Hub that uses the PC-Service** |
@@ -83,7 +83,7 @@ _Figure 1 Use Case Diagram_
 ### 2.1.3 <UC.003> "Get location of current PC-Device" <a name="uc3"></a>
 | **Use Case's Objective** | **Getting the data of the location of the current used PC-device by (how?)XXXXX** |
 | :--- | :--- |
-| **System Boundary** | **Omlox PC-Service** |
+| **System Boundary** | **Omlox PC-Service, [Omlox Hub](https://docs.deephub.io/deep_hub/api_reference/restApi/index.html), [Google Maps](https://www.google.de/maps)** |
 | **Precondition** | **User needs to see the current location of their PC-device** |
 | **Postcondition on success** | **The relevant data is displayed completely and correctly** |
 | **Triggering Event** | **When user has the need to get the location data of their current used PC-device** |
@@ -91,7 +91,7 @@ _Figure 1 Use Case Diagram_
 ### 2.1.4 <UC.004> "Get location of other devices" <a name="uc4"></a>
 | **Use Case's Objective** | **Getting the data of the location of a device from the Omlox Hub by (how?)XXXXX** |
 | :--- | :--- |
-| **System Boundary** | **Omlox PC-Service** |
+| **System Boundary** | **Omlox PC-Service, [Omlox Hub](https://docs.deephub.io/deep_hub/api_reference/restApi/index.html), [Google Maps](https://www.google.de/maps)** |
 | **Precondition** | **User needs to see the current location of other devices registered in the Omlox Hub** |
 | **Postcondition on success** | **The relevant data is displayed completely and correctly** |
 | **Involved Users** | **Each user of Omlox Hub that uses the PC-Service** |
@@ -100,7 +100,7 @@ _Figure 1 Use Case Diagram_
 ### 2.1.5 <UC.005> "View userdocumentation" <a name="uc5"></a>
 | **Use Case's Objective** | **After getting the Omlox PC-Service, users have access to userdocumentation for the Omlox PC-Service** |
 | :--- | :--- |
-| **System Boundary** | **Omlox PC-Service** |
+| **System Boundary** | **Omlox PC-Service, [Omlox Hub](https://docs.deephub.io/index.html)** |
 | **Precondition** | **User wants to see how a specific function works** |
 | **Postcondition on success** | **The choosed userdocumentation is displayed completely and correctly** |
 | **Involved Users** | **Each user of Omlox Hub that uses the PC-Service** |

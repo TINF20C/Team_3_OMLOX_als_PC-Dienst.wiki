@@ -30,76 +30,129 @@
 
 ## Changelog
 | Version | Date | Author | Comment |
-| ------- | ---- | ------ | ------------- |
+| -- | -- | -- | -- |
 | V0.1  | 05.11.2021 | Eric Höfert | created |
-| v |  | Eric Höfert |  |
+| v0.2 | 05.11.2021 | Eric Höfert | first final draft |
 
 ## 1. Introduction <a name="intro"></a>
 ## 1.1 Goal <a name="goal"></a>
-The goal of this project is to develop an Omlox-Service for windows based PC-devices with which you can determine the current geographical as well as the current postal position of the used PC-device or of other devices by using the OMLOX-REST-API and sending it to the Omlox-Hub. Additionally, the desired result is easy to assist and provides a sufficient amount of (online-)userdocumentation. 
+The goal of this project is to develop an OMLOX-Service for windows based PC-devices with which you can determine the current geographical as well as the current postal position of the used PC-device or of other devices by using the OMLOX-REST-API and sending it to the OMLOX-Hub. Additionally, the desired result is easy to assist and provides a sufficient amount of (online-)userdocumentation. 
 
 ## 1.2 Scope <a name="scope"></a>
-The purpose of the Omlox PC-Service is to ease tracking technology on PC-devices and to create a convenient and easy-to-use Omlox extension for the PC. The system is based on the Omlox-Hub. It allows for seamless tracking across different positioning technologies and facilitates all location-aware use cases in smart production and smart logistics.
+The purpose of the OMLOX PC-Service is to ease tracking technology on PC-devices and to create a convenient and easy-to-use OMLOX extension for the PC. The system is based on the OMLOX-Hub. It allows for seamless tracking across different positioning technologies and facilitates all location-aware use cases in smart production and smart logistics.
 
 ## 1.3 Glossar<a name="glossar"></a>
-Some Explenations
+<b> .NET</b> The .NET Framwork is a software development and runtime environment for Microfsoft Windows
+
+<b> C#</b> High level programming language
+
+<b>GUI</b> Graphical User  Interface
+
 
 ## 2. System Overview<a name="sysOver"></a>
-Some introduction text, formatted in heading 2 style
 ## 2.1 System Environment <a name="sysEnv"></a>
-Some introduction text, formatted in heading 2 style
+The application comes as an  standalone application and you can use it with the executeable from git. For a good user experience we use a graphical interface.
 
 ## 2.2 Software Environment <a name="softEnv"></a>
-Some introduction text, formatted in heading 2 style
+The application uses the .NET Framework. For this Windows Vista a later is required to run the OMLOX-Service.
 
 ## 2.3 Quality Golas <a name="qualGoal"></a>
-Some introduction text, formatted in heading 2 style
+A application and it is codebase needs a good quality. To achieve that we consider to follow the different criteria you see in the next sections.
 
 ### 2.3.1 Usability <a name="usability"></a>
-Some introduction text, formatted in heading 2 style
+For the user the usability is very important. Cause of this we create a simple application with a simple intuitive GUI. A good simple design and easy control inside of the service is the key for a good usability. And the usability is important to integrate the service into a work process and simplify it.
 
 ### 2.3.2 Bug fixing <a name="bugfixing"></a>
-Some introduction text, formatted in heading 2 style
+Functions that are implemented working fine and got tested. Every bug should be fixed, so that no error appears. This is really important for a high quality code. To keep this it is important to fix bugs that cause erros in the behavior of the service. Also it is important to handle bugs or errors that are not caused by the service.
 
 ## 3. Quality Concept <a name="qualityConcept"></a>
+This part should save the quality of the system architecture. 
 ## 3.1 Non-Functional Requirements <a name="usabilityConcept"></a>
-Some introduction text, formatted in heading 2 style
+The criteria for good usability are:
+
+Color scheme: A good coloration can be created by an attractive choice of colors and their coordinated contrasts.
+
+Design: When designing the plugin, an appealing arrangement is important. It should be clearly recognizable which function is behind which visual elements and how the user can navigate through the plugin.
+
+Intuitiveness: Intuitiveness is a key component of good usability which means that the user understands the plugin without a long training period.
+
+Recognition value: This means that similar functions should be realized with the same sequences. This makes it easier for the user to find his way around the functions and increases user friendliness.
+
+Implementation guideline:
+
+After carrying out the usability test, guidelines were developed, based on which the GUI improvements are to be made. Therefore, the GUI must meet the following guidelines:
+
+- A consistent color palette should be used where elements with the same events have the same colors for recognition.
+
+- Contrasts and frames should be used to emphasize input or fields of interaction and empty areas should be avoided to create an attractive and tidy design. The layout of the GUI should also match the style of the AML editor.
+
+- The design and layout should be self-explanatory and reinforce the previous point in order to allow an intuitive use.
+
+- The controls should be as close as possible to those of the AML editor, so that the user of the AML editor can find his way around faster.
+
+Based on the criteria just defined and the developed guidelines the graphical interface is adapted and optimized. Functionality is very important but should not negatively influence the usability. Nevertheless, compromises must be made in terms of viability.
 
 ## 3.2 Code Concept <a name="codeQuality"></a>
-Some introduction text, formatted in heading 2 style
+Code quality is one of the most important aspects when it comes to software that is being developed further and possibly by different developers. For this reason, we have made it our mission to address the problem of code quality and improve it. In order to adhere to a certain standard, we have followed some methodologies and criteria of the book Clean Code by Robert Martin [1].
+This includes, for example, commenting on sections of code that are not clearly understandable, in order to explain to others the idea that was implemented. But also the implementation of programming paradigms and programming principles that make code easy to understand are part of code quality and therefore a point that must be considered.
+
+Therefore, in order to achieve a certain code quality, an attempt will be made to simplify and modularize existing functions so that they can be reused and do not have to be written twice, if it is possible. However, the main focus is on the documentation, which thought processes were implemented how, so that the already existing functions for future developments are ladder understandable.
 
 ## 4. Architectural Concept <a name="archConc"></a>
 ## 4.1 Architectural Model <a name="archModel"></a>
-Some introduction text, formatted in heading 2 style
+A standalone application is created which is divided into two parts. On the one hand the GUI for displaying and navigating the data. And on the other hand the communication to the server which takes place with REST. These parts should be developed as separately as possible. 
+
+The GUI is responsible for displaying all data correctly and providing navigation. It fetches the data from the underlying software.
+
+The part responsible for the communication to the server uses REST to get the data from the OMLOX API.
 
 ## 5. System Design <a name="sysDesign"></a>
-Some introduction text, formatted in heading 2 style
+The service use multiple classes. This helps to keep the code structured and to be able to apply functions and solve bugs faster.
+
+The visible part of the application consists of three classes. One class is responsible for the creation of the GUI. Behind this class is another class that forms the interface between the GUI and the data. This class fetches data and brings them into the GUI. Before they can be displayed in the GUI, the data must first be converted into the correct format. For this the third class is used.
+
+The data for the application is processed in the background in the second software part. For this purpose, a class is used that fetches all data from the OMLOX API via REST. 
+- hier war noch was?! die Daten sollen auch irgentwo hin gesendet werden
 
 ## 6. Subsystem specification <a name="subSysSpec"></a>
-Some introduction text, formatted in heading 2 style
+| MOD.01 | Graphical User Interface |
+| -- | -- |
+| System requirements coverd: | /NF10/,  /NF40/,  /NF50/, /NF60/ |
+| Services: | The graphical user interface, is designed to recognize input from the user and send it to the service by calling event functions. |
+| Storage location: | later |
+| Modul documentation: | later |
+
+| MOD.02 | Backgound procceses |
+| -- | -- |
+| System requirements coverd: | /F10/, /F20/, /F30/, /F40/, /F50/, /F60/, /F70/ |
+| Services: | Is the locig part behind the GUI. It  react to events triggered by the GUI and create output from the input. |
+| Storage location: | later |
+| Modul documentation: | later |
 
 ## 7. Technical Concepts <a name="techConc"></a>
-Some introduction text, formatted in heading 2 style
 ## 7.1. User Interface <a name="ui"></a>
-Some introduction text, formatted in heading 2 style
+The graphical user interface is the interface between the user and the logical part of the system. The GUI allows to show all devices which are connected through OMLOX and show where they are.
 
 ## 7.2. Ergonomics <a name="er"></a>
-Some introduction text, formatted in heading 2 style
+For an ergonmic GUI it is important to be intuitive. To make the interface so good and simple, it is enough to follow one rule. The user should understand what to do without much effort.
 
 ## 7.3. Deployment <a name="de"></a>
-Some introduction text, formatted in heading 2 style
+The service is used as a standalone application. And can be started simply as an executable file in windows.
 
 ## 7.4. Data Validation <a name="dv"></a>
-Some introduction text, formatted in heading 2 style
+The data validation runs in the background of the service. Every communication with the OMLOX-API get checked for example for missing ID's or locations.
 
 ## 7.5. Exception Handling <a name="eh"></a>
-Some introduction text, formatted in heading 2 style
+The exception handling must be done to prevent errors caused by the user through the GUI. 
 
 ## 7.6. Internationalization <a name="int"></a>
-Some introduction text, formatted in heading 2 style
+Since the language of the service is english, the tool can be used internationally. But the language is also a requirement. There is no way to change it, but the GUI makes it easy to understand it anyways.
 
 ## 7.7. Availability <a name="av"></a>
-Some introduction text, formatted in heading 2 style
+The application is distributed on GitHub.
 
 ## 8. References <a name="ref"></a>
-Some introduction text, formatted in heading 2 style
+| Source |
+| -- |
+| <a href="https://books.google.de/books?id=7pVbAgAAQBAJ&lpg=PA1&ots=3l-6o0BDrw&dq=clean%20code%20robert%20martin&lr&hl=de&pg=PA1#v=onepage&q&f=false">Clean Code by Robert C. Martin</a>; 05.11.2021 |
+| SAS TINF19C, Jahr 2020 |

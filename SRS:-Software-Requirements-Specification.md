@@ -56,7 +56,7 @@ The purpose of the Omlox PC-Service is to ease tracking technology on PC-devices
 
 ## 2. General description of the software product<a name="generaldes"></a>
 ## 2.1 Use Cases <a name="uc"></a>
-<img width="700" alt="Usecasediagram1" src="https://user-images.githubusercontent.com/75852544/138436282-26da952c-6803-401b-af67-05612768101f.png">
+<img width="754" alt="Usecasediagram1" src="https://user-images.githubusercontent.com/75852544/140482970-8f2ad50d-915d-4b3f-90fd-0368049b36f4.png">
 
 _Figure 1 Use Case Diagram_
 

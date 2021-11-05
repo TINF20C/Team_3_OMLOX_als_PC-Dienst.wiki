@@ -119,11 +119,14 @@ The target audience of the project consists of people who need an unified interf
 Companies would also benefit from the Omlox Hub PC-Service by the simplicity of networking applications, such as production control systems, asset tracking or navigation across different locating zones.
 
 ## 3. Specific Requirements <a name="specificreq"></a>
+In this chapter, the specific requirements are described.
+Soon to be illustrated with figures.
+
 ## 3.1 Non-Functional Requirements <a name="nfr"></a>
-Non-Functional Requirements are any Requirement thast specifies how the system performs a certain function.
+Non-Functional Requirements are any Requirement that specifies how the system performs a certain function.
 
 ### 3.1.1 /NF10/Display Location Data <a name="nfr1"></a>
-When the service gets the location data of the current PC-device or another device, the location data should be displayed in an uneditable textfield on the same page.
+The geographical location data should be displayed in an uneditable textfield on the same page and the postal location data should be displayed in an uneditable textfield if given. 
 
 ### 3.1.2 /NF20/View Userdocumentation <a name="nfr2"></a>
 The layout shall allow users to reach the (user-)documantation from any page.
@@ -132,51 +135,38 @@ The layout shall allow users to reach the (user-)documantation from any page.
 The layout shall allow users to go to the Omlox-Hub from any page.
 
 ### 3.1.4 /NF40/Navigation through buttons <a name="nfr4"></a>
-The layout shall allow users to navigate through different pages by clicking buttons.
+The layout shall allow users to navigate through different pages by back and forward buttons.
 
-### 3.1.5 /NF50/Back button <a name="nfr5"></a>
-The layout shall allow users to go back in every page except for the home page.
-
-### 3.1.5 /NF60/Forward button <a name="nfr6"></a>
-The layout shall allow users to go forward in every page if they've already been there.
+### 3.1.5 /NF50/Displaying clickable links <a name="nfr5"></a>
+Links shall allow users to navigate to the respective page the link points to by clicking on it.
 
 ## 3.2 Functional Requirements <a name="fr"></a>
 A functional requirement will describe a particular behavior of function of the system when certain conditions are met.
 
-### 3.2.1 /F10/Load Application Home <a name="fr1"></a>
-When you open the application for the first time 3 different selectable options should be displayed:
-1) Get Location of current device
-2) Get Location of other devices
-3) View (user-)doocumentation
+### 3.2.1 /F10/Load Application Login <a name="fr1"></a>
+When you open the application the login page should be displayed. 
 
-### 3.2.2 /F20/Get Location of current device <a name="fr2"></a>
-If user chose to get the location of the current device they can next choose from 3 options:
-1) Get geographical location
-2) Get postal location
-3) View (user-)documentation
+### 3.2.2 /F20/Login with existing account <a name="fr2"></a>
+If you login with your current PC-device the Application Home loads. You can choose from 4 different options:
+<ol>
+<li>Get current location</li>
+<li>Get location of another device</li>
+<li>View userdocumentation</li>
+<li>Remove current device</li>
+</ol>
 
-### 3.2.3 /F30/Get postal location of current device <a name="fr3"></a>
-The user clicks on the button "Get postal location" of current device and the postal location will be shown.
-
-### 3.2.4 /F40/Get geographical location of current device <a name="fr4"></a>
-The user clicks on the button "Get geographical location" of current device and the geographical location will be shown.
-
-### 3.2.5 /F50/Get location of another device <a name="fr5"></a>
-If user chose to get the location of another device they can next choose from 3 options:
-1) Get geographical location
-2) Get postal location
-3) View (user-)documentation
-
-### 3.2.6 /F60/Get postal location of another device <a name="fr6"></a>
-The user clicks on the button "Get postal location" of another device and a list of trackable devices will be displayed,
-from which the user can choose to get the postal location from.
- 
-### 3.2.7 /F70/Get geographical location of another device <a name="fr7"></a>
-The user clicks on the button "Get geographical location "of currentt device" and a list of trackable devices will be displayed,
-from which the user can choose to get the geographical location from.
-
-### 3.2.8 /F80/View userdocumentation <a name="fr8"></a>
-If the user clicks "View (user-)documentation" a new window will be opened that displays the userdocumentation.
+### 3.2.3 /F30/Get current location <a name="fr3"></a>
+The user clicks on the button "Get current location " of the current PC-device and the geographical as well as the postal location will be shown.
+### 3.2.4 /F40/Get location of another device <a name="fr4"></a>
+The user clicks on the button "Get location of another device" and a list of available trackables will be shown from which the user can choose from. Depending on the chosen trackable, the respective geographical as well as postal location will be shown.
+### 3.2.5 /F50/View userdocumentation <a name="fr5"></a>
+The user clicks on "View userdocumentation" and a link to the Omlox userdocumentation will be shown.
+### 3.2.6 /F60/Remove current PC-device from the Omlox Hub<a name="fr6"></a>
+The user clicks on “Remove current PC-device from the Omlox Hub” and a window will be opened asking for a delete confirmation. The device will be removed from the Omlox Hub and the account will be deleted from the PC-Service, if the delete was confirmed.
+### 3.2.7 /F70/Create a new Trackable<a name="fr7"></a>
+Users clicks on “Add current PC-device to the Omlox Hub” and the registration page will be loaded, asking for a username and password as well as if the PC is location fixed or not. 
+### 3.2.8 /F80/Enter Postal Adress<a name="fr8"></a>
+The user registrates a new PC-device to the Omlox Hub and the PC-device is location fixed, then an input of the postal address is expected.
  
 
 ## 5. Bug Fixes <a name="bugfixes"></a>

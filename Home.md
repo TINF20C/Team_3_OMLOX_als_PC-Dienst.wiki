@@ -1,16 +1,8 @@
 # Welcome to OMLOX as a PC-Service wiki!
 
 ## About OMLOX 
-Omlox is a standard open localization system
-...
-...
-...
+Omlox is a standard open localization system. It provides a precise real-time localization technology that is interoperable and comes with an ability to easily integrate different application from different providers. 
 
-## Goals
-The general goal of this project is to
-...
-...
-...
 
 ## Design an Software development by
 TINF20C DHBW Stuttgart:
@@ -21,4 +13,8 @@ TINF20C DHBW Stuttgart:
 - Aaron Kupries
 - Marcel König
 - Aaron Weis
+
+## Access and support by
+- Dr. Matthias Jöst
+- Markus Rentschler
  

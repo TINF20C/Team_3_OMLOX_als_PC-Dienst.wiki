@@ -12,37 +12,14 @@ Supplier: 	Team 3 (Juliette Hild, Julia Bai, Samir Ahmetovic, Aaron Kupries, Aar
 		
 
 
-Version	Date	Author	Comment
-0.1	07.09.2021		Created
-0.1	18.10.2021	Marcel König	Goal
-0.1	25.10.2021	Marcel König	Goal & Product Environment
-0.1	30.10.2021	Marcel König	Use Cases, Other Product Characteristics
-0.2	01.11.2021	Marcel König	Product Data, Overall revision
-0.3	05.11.2021	Marcel König	Realize feedback
-0.4	06.11.2021	Marcel König	Realize last feedback
-			
-
-
-
-
-## CONTENTS
-> - 1.	Goal
-> - 2.	Product Environment
-> - 3.	Product Usage
-> - 3.1.	Use Cases
-> - 3.1.1.	<UC.001> “Add current PC-device to the OMLOX Hub”
-> - 3.1.2.	<UC.002> “Remove current PC-Device of the OMLOX Hub”
-> - 3.1.3.	<UC.003> “Get location of current PC-Device”
-> - 3.1.4.	<UC.004> “Get location of other devices”
-> - 3.1.5.	<UC.005> “View user documentation”
-> - 4.	Product Data
-> - 4.1.	/LD10/ “General data of a registered device”
-> - 4.2.	/LD10/ “Current position of a registered device”
-> - 4.3.	/LD10/ “Current position of the PC which is using the PC-Service”
-> - 5.	Other Product Characteristics
-> - 5.1.	System Environment
-> - 6.	Figures
-> - 7.	References	
+Version	   Date	         Author	         Comment
+0.1	   07.09.2021	 -	         Created
+0.1	   18.10.2021	 Marcel König    Goal
+0.1	   25.10.2021	 Marcel König	 Goal & Product Environment
+0.1	   30.10.2021	 Marcel König	 Use Cases, Other Product Characteristics
+0.2	   01.11.2021	 Marcel König	 Product Data, Overall revision
+0.3	   05.11.2021	 Marcel König	 Realize feedback
+0.4	   06.11.2021	 Marcel König	 Realize last feedback
  
 # 1.	Goal
 

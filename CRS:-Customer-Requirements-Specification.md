@@ -12,14 +12,14 @@ Supplier: 	Team 3 (Juliette Hild, Julia Bai, Samir Ahmetovic, Aaron Kupries, Aar
 		
 
 
-Version	   Date	         Author	         Comment
-0.1	   07.09.2021	 -	         Created
-0.1	   18.10.2021	 Marcel König    Goal
-0.1	   25.10.2021	 Marcel König	 Goal & Product Environment
-0.1	   30.10.2021	 Marcel König	 Use Cases, Other Product Characteristics
-0.2	   01.11.2021	 Marcel König	 Product Data, Overall revision
-0.3	   05.11.2021	 Marcel König	 Realize feedback
-0.4	   06.11.2021	 Marcel König	 Realize last feedback
+Version	 |  Date	| Author	| Comment
+0.1	 |  07.09.2021	| -	        | Created|
+0.1	 |  18.10.2021	| Marcel König |   Goal
+0.1	 |  25.10.2021	| Marcel König	| Goal & Product Environment
+0.1	 |  30.10.2021	| Marcel König	| Use Cases, Other Product Characteristics
+0.2	 |  01.11.2021	| Marcel König|	 Product Data, Overall revision
+0.3	 |  05.11.2021	| Marcel König	| Realize feedback
+0.4	 |  06.11.2021	| Marcel König	| Realize last feedback
  
 # 1.	Goal
 

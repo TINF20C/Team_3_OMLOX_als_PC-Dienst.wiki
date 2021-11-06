@@ -1,7 +1,3 @@
-#  Customer Requirements Specification
-
-## (Lastenheft)
-
 (TINF20C, SWE I Praxisprojekt 2021/2021)
 
 Project: 		OMLOX als PC-Dienst

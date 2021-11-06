@@ -44,13 +44,13 @@ Version	Date	Author	Comment
 6.	Figures	9
 7.	References	10
  
-## 1.	Goal
+# 1.	Goal
 
 The goal of the project is the development of an OMLOX-Service for the transmission of the geographical and possibly postal position of the PC to an OMLOX hub. The service shall communicate using the OMLOX REST API or Websockets and run on Windows. In addition, the service shall provide the function to query the position of other devices via the OMLOX hub.
 Setting up the service must be able in a user-friendly way.
 The target audience of the project is everyone who need a unified interface for diverse geographic localization systems.
 
-## 2.	Product Environment
+# 2.	Product Environment
 
 The project can be used within industrial factories. Different devices communicate using different technologies. Therefore, collaboration between devices must be enabled via a uniform interface. The application supports them in the management of smart factories and offers itself as a solution for intelligent networking – especially in Industry 4.0. A system-relevant process is the position tracking of other devices via the OMLOX-Hub, as well as the transmission of the own position data to the OMLOX-Hub.
 
@@ -63,7 +63,7 @@ Product Usage
 
 The OMLOX PC Service offers the possibility to access the geographical and possibly postal position of other Devices for management purposes over a central OMLOX Hub. The position of the managing PC is also transferred to the OMLOX Hub and if needed retrievable for other devices. The following use cases shall be supported by the product.
 
-### 2.1.	Use Cases
+## 2.1.	Use Cases
 
  
 Figure 2: Use Case Diagram
@@ -118,22 +118,22 @@ Postcondition on success	The chosen user documentation is displayed completely a
 Involved Users	Each user of Omlox Hub that uses the PC-Service
 Triggering Event	When the user has the need to view the user documentation for specific functions or for all available functions
 
-## 3.	Product Data 
+# 3.	Product Data 
 
-### 3.1.	/LD10/ “General data of a registered device”
+## 3.1.	/LD10/ “General data of a registered device”
 The service stores general information about the registered devices:
 -	Name
 -	ID
 
-### 3.2.	/LD10/ “Current position of a registered device”
+## 3.2.	/LD10/ “Current position of a registered device”
 The service is working with the geographical and if given postal position of the various registered devices. The data is transmitted by each device itself to the OMLOX-Hub.
 The data will be collected in form of coordinates, so in form of latitude and longitude.
 
-### 3.3.	/LD10/ “Current position of the PC which is using the PC-Service”
+## 3.3.	/LD10/ “Current position of the PC which is using the PC-Service”
 The service is working with the geographical and if given postal position of the PCs using the PC-Service. The data is transmitted by the PC itself to the OMLOX-Hub.
 The data will be collected in form of coordinates, so in form of latitude and longitude.
 
-## 4.	Other Product Characteristics
+# 4.	Other Product Characteristics
 
 This section describes the already known non-functional requirements for the product.
 The products shall be able to be set up by the user in a user-friendly way to make it also accessible for untrained target groups. There should also be an online user documentation to ensure smooth work with the product. The MIT license that comes with it allows a further development in the future. In addition, an experience report will provide information about the Omlox testbed.
@@ -144,11 +144,11 @@ The Condition for the development of the backend are a MS-Windows development en
 
 
 
-## 5.	Figures
+# 5.	Figures
 
 Figure 2: Use Case Diagram 	5
 
-## 6.	References
+# 6.	References
 
 [1] 	"Omlox," [Online]. Available: https://omlox.com/technology. [Accessed 24 10 2021].
 

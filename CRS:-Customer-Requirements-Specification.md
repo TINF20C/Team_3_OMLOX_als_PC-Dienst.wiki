@@ -44,9 +44,9 @@ The OMLOX PC Service offers the possibility to access the geographical and possi
 
 ## 2.1.	Use Cases
 
-
+<img width="950" alt="Usecasediagram1" src="https://user-images.githubusercontent.com/75852544/140608191-2a843c16-80c5-4263-ab71-ce3e59afa5b0.png">
  
-Figure 2: Use Case Diagram
+Figure 2: Use Case Diagramm
 
 
 

@@ -1,15 +1,16 @@
-(TINF20C, SWE I Praxisprojekt 2021/2021)
+# (TINF20C, SWE I Praxisprojekt 2021/2021)
 
-Project: 		OMLOX als PC-Dienst
+**Project:** OMLOX als PC-Dienst
 
 
-Customer: 	Rentschler & Holder 
-			Rotebühlplatz 41
-			70178 Stuttgart
+**Customer:** Rentschler & Holder, Rotebühlplatz 41, 70178 Stuttgart
 		
 
-Supplier: 	Team 3 (Juliette Hild, Julia Bai, Samir Ahmetovic, Aaron Kupries, Aaron Weiss, Eric Höfert, Marcel König)
+**Supplier:** Team 3 (Juliette Hild, Julia Bai, Samir Ahmetovic, Aaron Kupries, Aaron Weiss, Eric Höfert, Marcel König)
 		
+
+
+***
 
 
 Version | Date | Author | Comment
@@ -132,3 +133,5 @@ Figure 2: Use Case Diagram 	5
 
 
 
+
+***

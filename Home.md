@@ -1,7 +1,7 @@
 # Welcome to OMLOX as a PC-Service wiki!
 
 ## About OMLOX 
-Omlox is a standard open localization system. It provides a precise real-time localization technology that is interoperable and comes with an ability to easily integrate different application from different providers. 
+Omlox is a standard open localization system. It provides a precise real-time localization technology that is interoperable and comes with an ability to easily integrate different applications from different providers. 
 
 
 ## Design an Software development by

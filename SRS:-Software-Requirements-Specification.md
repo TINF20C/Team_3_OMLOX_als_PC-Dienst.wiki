@@ -103,7 +103,7 @@ _Figure 1 Use Case Diagram_
 | :--- | :--- |
 | **System Boundary** | **Omlox PC-Service, [Omlox Hub](https://docs.deephub.io/index.html)** |
 | **Precondition** | **User wants to see how a specific function works** |
-| **Postcondition on success** | **The choosed userdocumentation is displayed completely and correctly** |
+| **Postcondition on success** | **The chosen userdocumentation is displayed completely and correctly** |
 | **Involved Users** | **Each user of Omlox Hub that uses the PC-Service** |
 | **Triggering Event** | **When the user has the need to view userdocumentation for specific functions or for all available functions** |
 

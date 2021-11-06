@@ -11,7 +11,7 @@
 >       - [2.1.4 <UC.004> "Get location of other devices"](#uc4)
 >       - [2.1.5 <UC.005> "View userdocumentation"](#uc5)
 >    - [2.2 Case Distinction](#casedist)
->    - [2.3 User features](#userfeat)
+>    - [2.3 Target Audience](#targetA)
 > - [3. Specific requirements](#specificreq)
 >    - [3.1 Non-functional Requirements](#nfr)
 >       - [3.1.1 /NF10/Display Location Data](#nfr1)
@@ -114,7 +114,7 @@ _Figure 1 Use Case Diagram_
 | **Case 2: Used device is a laptop** | **No need to enter postal address** | **Shows the location in google maps** | **If postal location of the other device has been entered manually, show manually entered data. Otherwise show the location in google maps.** |
 
 
-## 2.3 User features <a name="userfeat"></a>
+## 2.3 Target Audience<a name="targetA"></a>
 The target audience of the project consists of people who need an unified interface for different geographic localization systems. Especially companies are interested in that.
 Companies would also benefit from the Omlox Hub PC-Service by the simplicity of networking applications, such as production control systems, asset tracking or navigation across different locating zones.
 

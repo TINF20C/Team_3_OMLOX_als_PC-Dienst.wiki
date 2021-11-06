@@ -46,7 +46,7 @@ The OMLOX PC Service offers the possibility to access the geographical and possi
 
 <img width="950" alt="Usecasediagram1" src="https://user-images.githubusercontent.com/75852544/140608191-2a843c16-80c5-4263-ab71-ce3e59afa5b0.png">
  
-Figure 2: Use Case Diagramm
+Figure 1: Use Case Diagram
 
 
 
@@ -126,7 +126,7 @@ The Condition for the development of the backend are a MS-Windows development en
 
 # 5.	Figures
 
-Figure 2: Use Case Diagram 	5
+Figure 1: Use Case Diagram
 
 # 6.	References
 

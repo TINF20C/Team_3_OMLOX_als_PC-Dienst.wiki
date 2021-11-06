@@ -99,7 +99,7 @@ _Figure 1 Use Case Diagram_
 | **Triggering Event** | **When user has the need to see the location data of another device in the Omlox Hub** |
 
 ### 2.1.5 <UC.005> "View userdocumentation" <a name="uc5"></a>
-| **Use Case's Objective** | **After getting the Omlox PC-Service, users have access to userdocumentation for the Omlox PC-Service** |
+| **Use Case's Objective** | **After getting the Omlox PC-Service, users have access to userdocumentation** |
 | :--- | :--- |
 | **System Boundary** | **Omlox PC-Service, [Omlox Hub](https://docs.deephub.io/index.html)** |
 | **Precondition** | **User wants to see how a specific function works** |

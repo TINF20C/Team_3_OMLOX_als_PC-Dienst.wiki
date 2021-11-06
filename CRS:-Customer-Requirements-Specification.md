@@ -26,23 +26,23 @@ Version	Date	Author	Comment
 
 
 ## CONTENTS
-1.	Goal	3
-2.	Product Environment	4
-3.	Product Usage	5
-3.1.	Use Cases	5
-3.1.1.	<UC.001> “Add current PC-device to the OMLOX Hub”	5
-3.1.2.	<UC.002> “Remove current PC-Device of the OMLOX Hub”	6
-3.1.3.	<UC.003> “Get location of current PC-Device”	6
-3.1.4.	<UC.004> “Get location of other devices”	6
-3.1.5.	<UC.005> “View user documentation”	6
-4.	Product Data	7
-4.1.	/LD10/ “General data of a registered device”	7
-4.2.	/LD10/ “Current position of a registered device”	7
-4.3.	/LD10/ “Current position of the PC which is using the PC-Service”	7
-5.	Other Product Characteristics	8
-5.1.	System Environment	8
-6.	Figures	9
-7.	References	10
+> - 1.	Goal
+> - 2.	Product Environment
+> - 3.	Product Usage
+> - 3.1.	Use Cases
+> - 3.1.1.	<UC.001> “Add current PC-device to the OMLOX Hub”
+> - 3.1.2.	<UC.002> “Remove current PC-Device of the OMLOX Hub”
+> - 3.1.3.	<UC.003> “Get location of current PC-Device”
+> - 3.1.4.	<UC.004> “Get location of other devices”
+> - 3.1.5.	<UC.005> “View user documentation”
+> - 4.	Product Data
+> - 4.1.	/LD10/ “General data of a registered device”
+> - 4.2.	/LD10/ “Current position of a registered device”
+> - 4.3.	/LD10/ “Current position of the PC which is using the PC-Service”
+> - 5.	Other Product Characteristics
+> - 5.1.	System Environment
+> - 6.	Figures
+> - 7.	References	
  
 # 1.	Goal
 

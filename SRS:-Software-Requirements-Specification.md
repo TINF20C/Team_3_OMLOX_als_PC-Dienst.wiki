@@ -37,10 +37,7 @@
 | Version | Date | Author | Comment |
 | ------- | ---- | ------ | ------------- |
 | V0.1  | 19.10.2021 | Julia Bai | created |
-| V0.2  | 22.10.2021 | Julia Bai | Use-Case-Diagram added |
-| V0.3  | 01.11.2021 | Julia Bai | table of contents updated |
-| V0.4  | 05.11.2021 | Julia Bai | Update after review |
-| V0.1  | 19.10.2021 | Julia Bai | created |
+| V1.0  | 05.11.2021 | Julia Bai | Update after review |
 
 ## 1. Introduction <a name="intro"></a>
 ## 1.1 Goal <a name="goal"></a>

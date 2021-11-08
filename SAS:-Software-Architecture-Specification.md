@@ -51,16 +51,16 @@ The purpose of the OMLOX PC-Service is to ease tracking technology on PC-devices
 
 ## 2. System Overview<a name="sysOver"></a>
 ## 2.1 System Environment <a name="sysEnv"></a>
-The application comes as an  standalone application and you can use it with the executeable from git. For a good user experience we use a graphical interface.
+!The application comes as an  standalone application and you can use it with the executeable from git. For a good user experience we use a graphical interface.
 
 ## 2.2 Software Environment <a name="softEnv"></a>
 The application uses the .NET Framework. For this Windows Vista a later is required to run the OMLOX-Service.
 
 ## 2.3 Quality Golas <a name="qualGoal"></a>
-A application and it is codebase needs a good quality. To achieve that we consider to follow the different criteria you see in the next sections.
+!A application and it is codebase needs a good quality. To achieve that we consider to follow the different criteria you see in the next sections.
 
 ### 2.3.1 Usability <a name="usability"></a>
-For the user the usability is very important. Cause of this we create a simple application with a simple intuitive GUI. A good simple design and easy control inside of the service is the key for a good usability. And the usability is important to integrate the service into a work process and simplify it.
+!For the user the usability is very important. Cause of this we create a simple application with a simple intuitive GUI. A good simple design and easy control inside of the service is the key for a good usability. And the usability is important to integrate the service into a work process and simplify it.
 
 ### 2.3.2 Bug fixing <a name="bugfixing"></a>
 Functions that are implemented working fine and got tested. Every bug should be fixed, so that no error appears. This is really important for a high quality code. To keep this it is important to fix bugs that cause erros in the behavior of the service. Also it is important to handle bugs or errors that are not caused by the service.
@@ -82,7 +82,7 @@ Implementation guideline:
 
 After carrying out the usability test, guidelines were developed, based on which the GUI improvements are to be made. Therefore, the GUI must meet the following guidelines:
 
-- A consistent color palette should be used where elements with the same events have the same colors for recognition.
+!- A consistent color palette should be used where elements with the same events have the same colors for recognition.
 
 - Contrasts and frames should be used to emphasize input or fields of interaction and empty areas should be avoided to create an attractive and tidy design. The layout of the GUI should also match the style of the AML editor.
 
@@ -93,7 +93,7 @@ After carrying out the usability test, guidelines were developed, based on which
 Based on the criteria just defined and the developed guidelines the graphical interface is adapted and optimized. Functionality is very important but should not negatively influence the usability. Nevertheless, compromises must be made in terms of viability.
 
 ## 3.2 Code Concept <a name="codeQuality"></a>
-Code quality is one of the most important aspects when it comes to software that is being developed further and possibly by different developers. For this reason, we have made it our mission to address the problem of code quality and improve it. In order to adhere to a certain standard, we have followed some methodologies and criteria of the book Clean Code by Robert Martin [1].
+Code quality is one of the most important aspects when it comes to software that is being developed further and possibly by different developers. For !this reason, we have made it our mission to address the problem of code quality and improve it. In order to adhere to a certain standard, we have followed some methodologies and criteria of the book Clean Code by Robert Martin [1].
 This includes, for example, commenting on sections of code that are not clearly understandable, in order to explain to others the idea that was implemented. But also the implementation of programming paradigms and programming principles that make code easy to understand are part of code quality and therefore a point that must be considered.
 
 Therefore, in order to achieve a certain code quality, an attempt will be made to simplify and modularize existing functions so that they can be reused and do not have to be written twice, if it is possible. However, the main focus is on the documentation, which thought processes were implemented how, so that the already existing functions for future developments are ladder understandable.

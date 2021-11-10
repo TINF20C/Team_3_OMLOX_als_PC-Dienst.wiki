@@ -123,10 +123,10 @@ Non-Functional Requirements are any Requirement that specifies how the system pe
 The geographical location data should be displayed in an uneditable textfield on the same page and the postal location data should be displayed in an uneditable textfield if given. 
 
 ### 3.1.2 /NF20/View Userdocumentation <a name="nfr2"></a>
-The layout shall allow users to reach the (user-)documantation from any page.
+The layout shall allow users to reach the (user-)documantation from the home page.
 
 ### 3.1.3 /NF30/Link to the Omlox Hub <a name="nfr3"></a>
-The layout shall allow users to go to the Omlox-Hub from any page.
+The layout shall allow users to go to the Omlox-Hub from the home page.
 
 ### 3.1.4 /NF40/Displaying clickable links <a name="nfr4"></a>
 Links shall allow users to navigate to the respective page the link points to by clicking on it.

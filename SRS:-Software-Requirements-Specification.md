@@ -84,7 +84,7 @@ _Figure 1 Use Case Diagram_
 | **Triggering Event** | **When user has the need to get the location data of their current used PC-device** |
 
 ### 2.1.4 <UC.004> "Get location of other devices" <a name="uc4"></a>
-| **Use Case's Objective** | **Getting the data of the location of a device from the Omlox Hub** |
+| **Use Case's Objective** | **Getting the data of the location of a device from the Omlox Hub and/or Google Maps** |
 | :--- | :--- |
 | **System Boundary** | **Omlox PC-Service, [Omlox Hub](https://docs.deephub.io/deep_hub/api_reference/restApi/index.html), [Google Maps](https://www.google.de/maps)** |
 | **Precondition** | **User needs to see the current location of other devices registered in the Omlox Hub** |

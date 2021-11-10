@@ -17,9 +17,7 @@
 >       - [3.1.1 /NF10/Display Location Data](#nfr1)
 >       - [3.1.2 /NF20/View Userdocumentation](#nfr2)
 >       - [3.1.3 /NF30/Link to the Omlox Hub](#nfr3)
->       - [3.1.4 /NF40/Navigation through buttons](#nfr4)
->       - [3.1.5 /NF50/Back button](#nfr5)
->       - [3.1.6 /NF60/Forward Button](#nfr6)
+>       - [3.1.4 /NF40/Displaying clickable links](#nfr4)
 >     - [3.2 Functional Requirements](#fr)
 >       - [3.2.1 /F10/Load Application Home](#fr1)
 >       - [3.2.2 /F20/Get Location of current device](#fr2)
@@ -130,10 +128,7 @@ The layout shall allow users to reach the (user-)documantation from any page.
 ### 3.1.3 /NF30/Link to the Omlox Hub <a name="nfr3"></a>
 The layout shall allow users to go to the Omlox-Hub from any page.
 
-### 3.1.4 /NF40/Navigation through buttons <a name="nfr4"></a>
-The layout shall allow users to navigate through different pages by back and forward buttons.
-
-### 3.1.5 /NF50/Displaying clickable links <a name="nfr5"></a>
+### 3.1.4 /NF40/Displaying clickable links <a name="nfr4"></a>
 Links shall allow users to navigate to the respective page the link points to by clicking on it.
 
 ## 3.2 Functional Requirements <a name="fr"></a>

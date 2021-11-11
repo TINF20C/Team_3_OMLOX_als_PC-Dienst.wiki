@@ -129,7 +129,7 @@ The layout shall allow users to reach the (user-)documantation from the home pag
 The layout shall allow users to go to the Omlox-Hub from the home page.
 
 ### 3.1.4 /NF40/Displaying clickable links <a name="nfr4"></a>
-Links shall allow users to navigate to the respective page the link points to by clicking on it.
+Clickable Links shall be marked in color.
 
 ## 3.2 Functional Requirements <a name="fr"></a>
 A functional requirement will describe a particular behavior of function of the system when certain conditions are met.

@@ -66,7 +66,7 @@ _Figure 1 Use Case Diagram_
 | **Involved Users** | **Each user of Omlox Hub that uses the PC-Service** |
 | **Triggering Event** | **When user has not added their PC-device to the OMLOX Hub yet** |
 
-### 2.1.2 <UC.002> "Remove current PC-device to the OMLOX Hub" <a name="uc2"></a>
+### 2.1.2 <UC.002> "Remove current PC-device from the OMLOX Hub" <a name="uc2"></a>
 | **Use Case's Objective** | **A trackable gets deleted from the OMLOX Hub. The deleted trackable is the used PC-device** |
 | :--- | :--- |
 | **System Boundary** | **Omlox PC-Service, [Omlox Hub](https://docs.deephub.io/deep_hub/api_reference/restApi/index.html)** |

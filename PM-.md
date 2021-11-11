@@ -1,0 +1,1 @@
+[Projektplan](https://github.com/TINF20C/Team_3_OMLOX_als_PC-Dienst/blob/main/PROJECTS/TINF20C_PM_Team3.docx)

@@ -120,7 +120,7 @@ Soon to be illustrated with figures.
 Non-Functional Requirements are any Requirement that specifies how the system performs a certain function.
 
 ### 3.1.1 /NF10/Display Location Data <a name="nfr1"></a>
-The geographical location data should be displayed in an uneditable textfield on the same page and the postal location data should be displayed in an uneditable textfield if adress given, otherwise in the Google Maps card.
+The geographical location data should be displayed in an uneditable textfield on the same page and the postal location data should be displayed in an uneditable textfield if adress given, otherwise in Google Maps.
 
 ### 3.1.2 /NF20/View Userdocumentation <a name="nfr2"></a>
 The layout shall allow users to reach the (user-)documantation from the home page.

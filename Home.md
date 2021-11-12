@@ -17,4 +17,5 @@ TINF20C DHBW Stuttgart:
 ## Access and support by
 - Dr. Matthias Jöst
 - Markus Rentschler
+- Christian Holder
  

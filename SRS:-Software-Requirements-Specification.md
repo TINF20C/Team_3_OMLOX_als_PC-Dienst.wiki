@@ -119,11 +119,9 @@ The final product will be inserted when done.
 This section shows in which direction the product will be developed.
 
 ![login](https://user-images.githubusercontent.com/75852544/143033183-4ec95bb7-67ce-4dca-83a3-f5c7a490de7a.jpg)
-
 _Figure 2 Login-page_
 
 ![home](https://user-images.githubusercontent.com/75852544/143033167-11fa73af-bae7-4d97-aeb6-cc64a103e790.jpg)
-
 _Figure 3 Home-page_
 
 ## 3. Specific Requirements <a name="specificreq"></a>

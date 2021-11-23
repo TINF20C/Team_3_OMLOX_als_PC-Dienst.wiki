@@ -14,6 +14,8 @@
 >    - [3.2 Code Quality](#codeQuality)
 > - [4. Architectural Concept](#archConc)
 >    - [4.1 Architectural Model](#archModel)
+>    - [4.2 OMLOX HUB](#OMLOXHub)
+>    - [4.3 Map Service](#MapService)
 > - [5. System Design](#sysDesign)
 > - [6. Subsystem sepcification](#subSysSpec)
 > - [7. Technical Concepts](#techConc)
@@ -34,6 +36,7 @@
 | V0.1  | 05.11.2021 | Eric Höfert | created |
 | v0.2 | 05.11.2021 | Eric Höfert | first final draft |
 | v0.2 | 08.11.2021 | Eric Höfert | add System Design |
+| v0.2 | 23.11.2021 | Eric Höfert | architecture and API describtions |
 
 ## 1. Introduction <a name="intro"></a>
 ## 1.1 Goal <a name="goal"></a>
@@ -101,21 +104,24 @@ Therefore, in order to achieve a certain code quality, an attempt will be made t
 
 ## 4. Architectural Concept <a name="archConc"></a>
 ## 4.1 Architectural Model <a name="archModel"></a>
-A standalone application is created which is divided into two parts. On the one hand the GUI for displaying and navigating the data. And on the other hand the communication to the server which takes place with REST. These parts should be developed as separately as possible. 
+A standalone application is created which is divided into two parts. On the one hand the Graphical User Interface (GUI) for displaying and navigating the data. And on the other hand the communication to the server which takes place with REST. These parts should be developed as separately as possible. 
 
-The GUI is responsible for displaying all data correctly and providing navigation. It fetches the data from the underlying software.
+<img width="950" alt="Usecasediagram1" src="https://user-images.githubusercontent.com/75840437/143032892-7d0be8b9-df6c-4e4c-81da-18e1173b7abb.png">
 
-The part responsible for the communication to the server uses REST to get the data from the OMLOX API.
+The GUI is responsible for displaying all data correctly and providing navigation. It fetches the data from the underlying Controller. The Controller is a big part of the application and may be splittet. In the controller, data are requested, processed and stored. In the first way the Controller get it data from the OMLOX HUB via the OMLOX API, this is part of the Interface for OMLOX. In some cases it is absolutely necessary to have a postal code or a location displayed on the map. For this purpose, the interface for maps is used. This receives the data either from Google-Maps or from Open-Street-Maps.
+
+## 4.2 OMLOX HUB <a name="OMLOXHub"></a>
+OMLOX is an open standard for accurate real-time indoor location systems. The focus of OMLOX is to define open interfaces for an interoperable location system. It facilitates integration into software solutions, this unifying software and hardware. In summary, omlox manages devices and their locations in the hub. The OMLOX-API provides an interface to access the OMLOX-Hub. This means that the OMLOX-Service, which displays devices and their locations, uses the OMLOX-API as an interface to the OMLOX-Hub, which manages the corresponding data.
+
+## 4.3 Map Service <a name="MapService"></a>
+In some cases, it is necessary to display the corresponding postal code or the direct location of a device. For this purpose, one of the known map services is used. Since Google Maps is not free of charge, a public alternative is used. With Open-Street-Map (OSM), all actions can be performed free of charge. 
 
 ## 5. System Design <a name="sysDesign"></a>
 The service use multiple classes. This helps to keep the code structured and to be able to apply functions and solve bugs faster.
 
-![System Design](https://i.ibb.co/0M88qDv/ERM-Model-drawio.png")
-
 The visible part of the application consists of three classes. One class is responsible for the creation of the GUI. Behind this class is another class that forms the interface between the GUI and the data. This class fetches data and brings them into the GUI. Before they can be displayed in the GUI, the data must first be converted into the correct format. For this the third class is used.
 
 The data for the application is processed in the background in the second software part. For this purpose, a class is used that fetches all data from the OMLOX API via REST. 
-- hier war noch was?! die Daten sollen auch irgentwo hin gesendet werden
 
 ## 6. Subsystem specification <a name="subSysSpec"></a>
 | MOD.01 | Graphical User Interface |

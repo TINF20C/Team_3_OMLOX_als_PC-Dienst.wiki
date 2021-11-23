@@ -12,6 +12,7 @@
 >       - [2.1.5 <UC.005> "View userdocumentation"](#uc5)
 >    - [2.2 Case Distinction](#casedist)
 >    - [2.3 Target Audience](#targetA)
+>    - [2.4 GUI-design](#gui)
 > - [3. Specific requirements](#specificreq)
 >    - [3.1 Non-functional Requirements](#nfr)
 >       - [3.1.1 /NF10/Display Location Data](#nfr1)
@@ -111,6 +112,10 @@ _Figure 1 Use Case Diagram_
 ## 2.3 Target Audience<a name="targetA"></a>
 The target audience of the project consists of people who need an unified interface for different geographic localization systems. Especially companies are interested in that.
 Companies would also benefit from the Omlox Hub PC-Service by the simplicity of networking applications, such as production control systems, asset tracking or navigation across different locating zones.
+
+## 2.4 GUI-Design<a name="gui"></a>
+![login](https://user-images.githubusercontent.com/75852544/143033183-4ec95bb7-67ce-4dca-83a3-f5c7a490de7a.jpg)
+![home](https://user-images.githubusercontent.com/75852544/143033167-11fa73af-bae7-4d97-aeb6-cc64a103e790.jpg)
 
 ## 3. Specific Requirements <a name="specificreq"></a>
 In this chapter, the specific requirements are described.

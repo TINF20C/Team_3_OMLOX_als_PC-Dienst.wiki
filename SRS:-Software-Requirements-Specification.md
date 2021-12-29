@@ -35,7 +35,7 @@
 ## Changelog
 | Version | Date | Author | Comment |
 | ------- | ---- | ------ | ------------- |
-| V0.1  | 19.10.2021 | Julia Bai | created |
+| V0.1  | 19.10.2021 | Julia Bai | Created |
 | V1.0  | 05.11.2021 | Julia Bai | Update after review |
 
 ## 1. Introduction <a name="intro"></a>

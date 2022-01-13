@@ -37,6 +37,7 @@
 | ------- | ---- | ------ | ------------- |
 | V0.1  | 19.10.2021 | Julia Bai | Created |
 | V1.0  | 05.11.2021 | Julia Bai | Update after review |
+| V2.0  | ---- | Julia Bai | Update after meeting |
 
 ## 1. Introduction <a name="intro"></a>
 ## 1.1 Goal <a name="goal"></a>

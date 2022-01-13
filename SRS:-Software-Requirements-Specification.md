@@ -116,13 +116,10 @@ Companies would also benefit from the Omlox Hub PC-Service by the simplicity of 
 ## 2.4 GUI-Design<a name="gui"></a>
 The GUI-Design is not final. 
 The final product will be inserted when done.
-This section shows in which direction the product will be developed.
-
-![login](https://user-images.githubusercontent.com/75852544/143033183-4ec95bb7-67ce-4dca-83a3-f5c7a490de7a.jpg)
-_Figure 2 Login-page_
+This section shows in which direction the product will be developed design-wise.
 
 ![home](https://user-images.githubusercontent.com/75852544/143033167-11fa73af-bae7-4d97-aeb6-cc64a103e790.jpg)
-_Figure 3 Home-page_
+_Figure 2 Home-page_
 
 ## 3. Specific Requirements <a name="specificreq"></a>
 In this chapter, the specific requirements are described.
@@ -146,11 +143,9 @@ Clickable Links shall be marked in color.
 ## 3.2 Functional Requirements <a name="fr"></a>
 A functional requirement will describe a particular behavior of function of the system when certain conditions are met.
 
-### 3.2.1 /F10/Load Application Login <a name="fr1"></a>
-When you open the application the login page should be displayed. 
-
-### 3.2.2 /F20/Login with existing account <a name="fr2"></a>
-If you login with your current PC-device the Application Home loads. You can choose from 4 different options:
+### 3.2.1 /F10/Load Application Home <a name="fr1"></a>
+When you open the application the homepage should be displayed. 
+You can choose from 4 different options:
 <ol>
 <li>Get current location</li>
 <li>Get location of another device</li>
@@ -158,17 +153,17 @@ If you login with your current PC-device the Application Home loads. You can cho
 <li>Remove current device</li>
 </ol>
 
-### 3.2.3 /F30/Get current location <a name="fr3"></a>
+### 3.2.2 /F20/Get current location <a name="fr3"></a>
 The user clicks on the button "Get current location " of the current PC-device and the geographical as well as the postal location will be shown.
-### 3.2.4 /F40/Get location of another device <a name="fr4"></a>
+### 3.2.3 /F30/Get location of another device <a name="fr4"></a>
 The user clicks on the button "Get location of another device" and a list of available trackables will be shown from which the user can choose from. Depending on the chosen trackable, the respective geographical as well as postal location will be shown.
-### 3.2.5 /F50/View userdocumentation <a name="fr5"></a>
+### 3.2.4 /F40/View userdocumentation <a name="fr5"></a>
 The user clicks on "View userdocumentation" and a link to the Omlox userdocumentation will be shown.
-### 3.2.6 /F60/Remove current PC-device from the Omlox Hub<a name="fr6"></a>
+### 3.2.5 /F50/Remove current PC-device from the Omlox Hub<a name="fr6"></a>
 The user clicks on “Remove current PC-device from the Omlox Hub” and a window will be opened asking for a delete confirmation. The device will be removed from the Omlox Hub and the account will be deleted from the PC-Service, if the delete was confirmed.
-### 3.2.7 /F70/Create a new Trackable<a name="fr7"></a>
+### 3.2.6 /F60/Create a new Trackable<a name="fr7"></a>
 Users clicks on “Add current PC-device to the Omlox Hub” and the registration page will be loaded, asking for a username and password as well as if the PC is location fixed or not. 
-### 3.2.8 /F80/Enter Postal Adress<a name="fr8"></a>
+### 3.2.7 /F70/Enter Postal Adress<a name="fr8"></a>
 The user registrates a new PC-device to the Omlox Hub and the PC-device is location fixed, then an input of the postal address is expected.
  
 

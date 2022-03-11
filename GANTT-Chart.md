@@ -1,0 +1,1 @@
+Here is the link: [GANNT-Chart](https://github.com/TINF20C/Team_3_OMLOX_als_PC-Dienst/blob/main/PROJECTS/Project%20Planning/GANTT-Chart_TINF20C_OMLOX_Team3.xlsx)

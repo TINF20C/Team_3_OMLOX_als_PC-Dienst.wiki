@@ -1,0 +1,1 @@
+Here is the link: [Link](https://github.com/TINF20C/Team_3_OMLOX_als_PC-Dienst/blob/main/PROJECTS/Project%20Planning/TINF20C_PM_Team3.docx)

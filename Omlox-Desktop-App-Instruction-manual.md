@@ -1,4 +1,3 @@
-# Omlox Desktop App Instruction manual
 Our Omlox Desktop application for windows i used for tracking and managing the location your own Devices.
  
 ## Graphical User interface

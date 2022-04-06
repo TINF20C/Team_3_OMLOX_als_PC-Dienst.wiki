@@ -1,4 +1,4 @@
-Our Omlox Desktop application for windows i used for tracking and managing the location your own Devices.
+Our Omlox Desktop application for windows is used for tracking and managing the location your own Devices.
  
 ## Graphical User interface
 This sections will descripe all areas of the grpahical user interface provided by the Omlox Desktop application

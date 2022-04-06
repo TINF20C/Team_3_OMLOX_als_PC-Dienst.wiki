@@ -9,7 +9,7 @@ This sections will descripe all areas of the grpahical user interface provided b
 | remove device | removes a device including all Geolocation binded to that device |
 | show on map| shows the last uploaded geolocation to the map ||
 |update list | update all devices |
-| show user doc | shows the documentation your readin already || 
+| show user doc | shows the documentation your already reading || 
 
 ## Table of Devices  
 In the lower section of the GUI shows all Devieces linked with your account.

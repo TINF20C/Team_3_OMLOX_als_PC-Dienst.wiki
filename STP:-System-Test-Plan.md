@@ -8,3 +8,7 @@
 > - [7. Test Planning](#planning)
 > - [8. Test Cases](#cases)
 
+## Changelog
+| Version | Date | Author | Comment |
+| -- | -- | -- | -- |
+| V0.1  | 27.04.2022 | Aaron Kupries | created |

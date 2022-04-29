@@ -20,10 +20,12 @@ In the System Test Plan is the analytical and strategic way of the system testin
 
 ## 2. Test Objects <a name="testobj"></a>
 | Ref.ID. | Product Number | Product Name | Product Description |
+| -- | -- | -- | -- |
 | 1 | Version | Omlox-service | Communicate with Omlox-Hub and show location of devices |
 
 ## 3. Features <a name="features"></a>
 | ID | Functionality | Priority | Testsuite ID|
+| -- | -- | -- | -- |
 | LF10 | Add/Remove device and show user-documentation | A | TS.FEATURE.001 |
 | LF20 | Update location manually | A | TS.FEATURE.002 |
 | LF30 | Update location automatically | A | TS.FEATURE.003 |
@@ -54,6 +56,7 @@ For the testing required is:
 
 ## 7. Test Planning <a name="planning"></a>
 | Testsuite | Test Objective | Testplan Creator | Testplan Reviewer | Tester |
+| -- | -- | -- | -- | -- |
 | TS.FEATURE.001 | Device and user-doc | Aaron Kupries | Samir Ahmetovic | Aaron Kupries |
 | TS.FEATURE.002 | Add location  | Aaron Kupries | Samir Ahmetovic | Aaron Kupries |
 | TS.FEATURE.003 | Add location | Aaron Kupries | Samir Ahmetovic | Aaron Kupries |

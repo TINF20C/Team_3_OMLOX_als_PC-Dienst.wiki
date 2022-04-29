@@ -2,7 +2,7 @@
 > - [1. Introduction](#intro)
 > - [2. Test Objects](#testobj)
 > - [3. Features](#features)
-> - [4. Test Preparation Strategy](#bugfixes)
+> - [4. Test Preparation Strategy](#prepstr)
 > - [5. Test Execution Strategy](#exestr)
 > - [6. Test Equipment](#equip)
 > - [7. Test Planning](#planning)
@@ -12,23 +12,53 @@
 | Version | Date | Author | Comment |
 | -- | -- | -- | -- |
 | V0.1  | 27.04.2022 | Aaron Kupries | created |
-| V0.2  | 27.04.2022 | Aaron Kupries | first draft|
+| V0.2  | 29.04.2022 | Aaron Kupries | first draft|
 
 ## 1. Introduction <a name="intro"></a>
 In the System Test Plan is the analytical and strategic way of the system testing described.
 
 
 ## 2. Test Objects <a name="testobj"></a>
-The test object is the Omlox-Service and it's communication to the Omlox-hub.
+| Ref.ID. | Product Number | Product Name | Product Description |
+| 1 | Version | Omlox-service | Communicate with Omlox-Hub and show location of devices |
 
 ## 3. Features <a name="features"></a>
+| ID | Functionality | Priority | Testsuite ID|
+| LF10 | Add/Remove device and show user-documentation | A | TS.FEATURE.001 |
+| LF20 | Update location manually | A | TS.FEATURE.002 |
+| LF30 | Update location automatically | A | TS.FEATURE.003 |
+| LF40 | Shown location and its accuracy | A | TS.FEATURE.004 |
+| LF50 | Default settings and limitations | A | TS.FEATURE.005 |
 
-## 4. Test Preparation Strategy <a name="bugfixes"></a>
+## 4. Test Preparation Strategy <a name="prepstr"></a>
+The four basic functionalities of the Omlox-service are separately tested. Only the "view user-documentation" is tested together with the device because of the simplicity of its testing (one button click).
+1. Adding and Removing of a device and view documentation
+2. Creating a trackable and updating it to a device
+3. Show location of trackable in Google Maps
+
+The Case of creating a trackable is separated between the cases of manually or automatically creation of a trackable.
+
+Additionally is the default handling and limitation of the inputs tested.
 
 ## 5. Test Execution Strategy <a name="exestr"></a>
+The required functionalities stated in the SRS of the application. Every implementation of those different functionalities and their different cases were tested.
+Additionally were all failed tests after the bug fixes again tested.
 
-## 6. Test Equipment] <a name="equip"></a>
+
+## 6. Test Equipment <a name="equip"></a>
+For the testing required is:
+
+* A Laptop with GPS
+* Installed Omlox PC-service
+* Internet Connection
 
 ## 7. Test Planning <a name="planning"></a>
+| Testsuite | Test Objective | Testplan Creator | Testplan Reviewer | Tester |
+| TS.FEATURE.001 | Device and user-doc | Aaron Kupries | Samir Ahmetovic | Aaron Kupries |
+| TS.FEATURE.002 | Add location  | Aaron Kupries | Samir Ahmetovic | Aaron Kupries |
+| TS.FEATURE.003 | Add location | Aaron Kupries | Samir Ahmetovic | Aaron Kupries |
+| TS.FEATURE.004 | Location accuracy | Aaron Kupries | Samir Ahmetovic | Aaron Kupries |
+| TS.FEATURE.005 | Edge cases | Aaron Kupries | Samir Ahmetovic | Aaron Kupries |
 
 ## 8. Test Cases <a name="cases"></a>
+

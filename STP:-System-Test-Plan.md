@@ -35,16 +35,16 @@ In the System Test Plan is the analytical and strategic way of the system testin
 ## 4. Test Preparation Strategy <a name="prepstr"></a>
 The four basic functionalities of the Omlox-service are separately tested. Only the "view user-documentation" is tested together with the device because of the simplicity of its testing (one button click).
 1. Adding and Removing of a device and view documentation
-2. Creating a trackable and updating it to a device
-3. Show location of trackable in Google Maps
+2. Getting a location of a device and updating it to this device location list
+3. Show location of device in Google Maps
 
-The Case of creating a trackable is separated between the cases of manually or automatically creation of a trackable.
+The two different cases of getting a location of a device are separated between of manually or automatically getting.
 
 Additionally is the default handling and limitation of the inputs tested.
 
 ## 5. Test Execution Strategy <a name="exestr"></a>
 The required functionalities stated in the SRS of the application. Every implementation of those different functionalities and their different cases were tested.
-Additionally were all failed tests after the bug fixes again tested.
+After the bug fixes of all failed Test Cases those Test Cases were tested again.
 
 
 ## 6. Test Equipment <a name="equip"></a>

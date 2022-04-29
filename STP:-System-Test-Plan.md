@@ -8,8 +8,11 @@
 > - [7. Test Planning](#planning)
 > - [8. Test Cases](#cases)
 
-## Changelog
+## Change log
 | Version | Date | Author | Comment |
 | -- | -- | -- | -- |
 | V0.1  | 27.04.2022 | Aaron Kupries | created |
+| V0.2  | 27.04.2022 | Aaron Kupries | first draft|
 
+## 1. Introduction <a name="intro"></a>
+In the System Test Plan is the analytical and strategic way of the testing of the omlox system described

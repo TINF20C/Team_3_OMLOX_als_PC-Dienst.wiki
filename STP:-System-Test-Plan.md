@@ -78,12 +78,12 @@ For the testing required is:
 | 2 | Click on the text field behind the label name, fill in dataset from TD.001 and click on "Get Coordinates" | Data in text field latitude and longitude are automatically filed in. |
 | 3 | With the valid parameters a new device is added to the device list. If device list reaches maximum no device can be added. |
 
-| Testdata | TD.001 |
-| -- | -- |
-|Data set | Device-name |
-| 1 |  |
-| 2 | my test device |
-| 3 | "a!{"j# |
+| Testdata | TD.001 ||
+| -- | -- | -- |
+| Data set | Device-name | Expected Result |
+| 1 |  | FAIL |
+| 2 | my test device | PASS |
+| 3 | "a!{"j# | PASS |
 
 
 

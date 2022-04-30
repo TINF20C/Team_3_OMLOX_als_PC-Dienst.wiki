@@ -88,17 +88,16 @@ For the testing required is:
 | -- | -- | -- |
 | Step | Action | Expected Result |
 | 1 | Click on button "Add Device" | Window opens with Text fields for data needed to Add a new device |
-| 2 | Click on the text field behind the label name, fill in dataset from TD.001 and click on "Get Coordinates" | Data in text field latitude and longitude are automatically filled in. |
-| 3 | Click on button "Add Device" | With the valid parameters a new device is added to the device list. If device list reaches maximum no device can be added. |
-| 4 | Click on the check box of the used Name from the Testdata TD.001 | Device is selected. |
-| 5 | Click on the button "Remove Device" | Device is removed from the device list. |
+| 2 | Fill in the dataset from TD.001. Click on button "Add Device" | With the valid parameters a new device is added to the device list. If device list reaches maximum no device can be added. |
+| 3 | Click on the check box of the used Name from the Testdata TD.001 | Device is selected. |
+| 4 | Click on the button "Remove Device" | Device is removed from the device list. |
 
 Testdata TD.001
-| Data set | Name | Expected Result |
+| Data set | Name | Latitude | Longitude | Expected Result |
 | -- | -- | -- |
-| 1 |  | FAIL |
-| 2 | my test device | PASS |
-| 3 | "a!{"j# | PASS |
+| 1 |  | 0 | 0 | FAIL |
+| 2 | my test device | 0 | 0 | PASS |
+| 3 | "a!{"j# | 0 | 0 | PASS |
 
 
 ## Test suit: TS.002 <a name="TS.002"></a>

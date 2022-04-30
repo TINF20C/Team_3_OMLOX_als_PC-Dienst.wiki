@@ -26,21 +26,21 @@ In the System Test Plan is the analytical and strategic way of the system testin
 ## 3. Features <a name="features"></a>
 | ID | Functionality | Priority | Testsuite ID|
 | -- | -- | -- | -- |
-| LF10 | Add/Remove device and show user-documentation | A | TS.FEATURE.001 |
+| LF10 | Adding/Removal of a device | A | TS.FEATURE.001 |
 | LF20 | Update location manually | A | TS.FEATURE.002 |
 | LF30 | Update location automatically | A | TS.FEATURE.003 |
 | LF40 | Shown location and its accuracy | A | TS.FEATURE.004 |
-| LF50 | Default settings and limitations | A | TS.FEATURE.005 |
+| LF50 | show user-documentation | A | TS.FEATURE.005 |
 
 ## 4. Test Preparation Strategy <a name="prepstr"></a>
-The four basic functionalities of the Omlox-service are separately tested. Only the "view user-documentation" is tested together with the device because of the simplicity of its testing (one button click).
+The four basic functionalities of the Omlox-service are separately tested.
 1. Adding and Removing of a device and view documentation
 2. Getting a location of a device and updating it to this device location list
 3. Show location of device in Google Maps
+4. View user-documentation
 
 The two different cases of getting a location of a device are separated between of manually or automatically getting.
 
-Additionally is the default handling and limitation of the inputs tested.
 
 ## 5. Test Execution Strategy <a name="exestr"></a>
 The required functionalities stated in the SRS of the application. Every implementation of those different functionalities and their different cases were tested.
@@ -57,11 +57,11 @@ For the testing required is:
 ## 7. Test Planning <a name="planning"></a>
 | Testsuite | Test Objective | Testplan Creator | Testplan Reviewer | Tester |
 | -- | -- | -- | -- | -- |
-| TS.FEATURE.001 | Device and user-doc | Aaron Kupries | -- | Aaron Kupries |
+| TS.FEATURE.001 | Handling of devices | Aaron Kupries | -- | Aaron Kupries |
 | TS.FEATURE.002 | Add location  | Aaron Kupries | -- | Aaron Kupries |
 | TS.FEATURE.003 | Add location | Aaron Kupries | -- | Aaron Kupries |
 | TS.FEATURE.004 | Location accuracy | Aaron Kupries | -- | Aaron Kupries |
-| TS.FEATURE.005 | Edge cases | Aaron Kupries | -- | Aaron Kupries |
+| TS.FEATURE.005 | user-documentation | Aaron Kupries | -- | Aaron Kupries |
 
 ## 8. Test Cases <a name="cases"></a>
 | Test case ||
@@ -69,7 +69,7 @@ For the testing required is:
 | ID: | TS.FEATURE.001 |
 | Name: | Add/Remove device and show user-documentation |
 | Req.-ID: | 1 |
-| Description: | The test case verifies the correct functionality of the adding and removing of a device in the Omlox-service. It verifies that after the adding of a device when the list of devices reaches its maximum no action is happening |
+| Description: | The test case verifies the correct functionality of the adding and removing of a device in the Omlox-service. It verifies that no device can be added when list of devices reaches its defined maximum. |
 | Teststeps |
 | Step | Action | Expected Result |
 | 1 | ... | ... |

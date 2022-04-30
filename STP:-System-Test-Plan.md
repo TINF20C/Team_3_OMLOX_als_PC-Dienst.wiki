@@ -105,7 +105,7 @@ Testdata TD.001
 | Req.-ID: | 2 |
 | Description: | The test case verifies the correct functionality of the adding or updating of a location to a device when data is added manually. |
 
-Test steps
+**Test steps**
 | Step | Action | Expected Result |
 | -- | -- | -- |
 | 1 | Click on button "Add Device" | Window opens with Text fields for data needed to Add a new device |
@@ -114,7 +114,7 @@ Test steps
 | 4 | Click on the check box of the used Name from the Testdata TD.002 | Device is selected. |
 | 5 | Click on button "Show Location | List of locations of the selected device is shown. New location appears in the list. |
 
-Testdata TD.002 
+**Testdata TD.002 **
 | Data set | Name | Street | Nr | City | Postal Code | State | Country | Expected Result |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | 1 | test1 | rotebühlstraße | 41 | Stuttgart | 70178 |  | Deutschland | PASS |
@@ -130,7 +130,7 @@ Testdata TD.002
 | Req.-ID: | 3 |
 | Description: | The test case verifies the correct functionality of the adding or updating of a location to a device when data is received automatically. |
 
-Test steps
+**Test steps**
 | Step | Action | Expected Result |
 | -- | -- | -- |
 | 1 | Click on button "Add Device" | Window opens with Text fields for data needed to Add a new device |
@@ -139,7 +139,7 @@ Test steps
 | 4 | Click on the check box of the used Name from the Testdata TD.003 | Device is selected. |
 | 5 | Click on button "Show Location" | List of locations of the selected device is shown. New location appears in the list. |
 
-Testdata TD.003
+**Testdata TD.003**
 | Data set | Name | Expected Result |
 | -- | -- | -- |
 | 1 | test10 | PASS |
@@ -153,7 +153,7 @@ Testdata TD.003
 | Req.-ID: | 4 |
 | Description: | The test case verifies the correct functionality of the viewing of the position of a device-location from the list of locations in Google Maps. |
 
-Test steps
+**Test steps**
 | Step | Action | Expected Result |
 | -- | -- | -- |
 | 1 | Click on button "Add Device" | Window opens with Text fields for data needed to Add a new device |
@@ -164,7 +164,7 @@ Test steps
 | 6 | Click on the checkbox in front of the latitude and longitude from the updated location. | Location is selected. |
 | 7 | Click on the button "show on Map" | Google Maps with a location marker of the selected location opens. |
 
-Testdata TD.004
+**Testdata TD.004**
 | Data set | Name | Expected Result |
 | -- | -- | -- |
 | 1 | test10 | PASS |
@@ -178,7 +178,7 @@ Testdata TD.004
 | Req.-ID: | 5 |
 | Description: | The test case verifies the correct functionality of showing the user-documentation|
 
-Test steps
+**Test steps**
 | Step | Action | Expected Result |
 | -- | -- | -- |
 | 1 | Click on button "Show User Doc" | Browser opens with user-documentation |

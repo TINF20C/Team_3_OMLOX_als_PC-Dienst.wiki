@@ -68,7 +68,7 @@ For the testing required is:
 | TS.001 | Handling of devices | Aaron Kupries | -- | Aaron Kupries |
 | TS.002 | Add location  | Aaron Kupries | -- | Aaron Kupries |
 | TS.003 | Add location | Aaron Kupries | -- | Aaron Kupries |
-| TS.004 | Location accuracy | Aaron Kupries | -- | Aaron Kupries |
+| TS.004 | Show Map | Aaron Kupries | -- | Aaron Kupries |
 | TS.005 | user-documentation | Aaron Kupries | -- | Aaron Kupries |
 
 ## 8. Test Cases <a name="cases"></a>

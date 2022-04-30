@@ -105,9 +105,9 @@ Testdata TD.001
 | Req.-ID: | 2 |
 | Description: | The test case verifies the correct functionality of the adding or updating of a location to a device when data is added manually. |
 
-| Test steps |||
-| -- | -- | -- |
+Test steps
 | Step | Action | Expected Result |
+| -- | -- | -- |
 | 1 | Click on button "Add Device" | Window opens with Text fields for data needed to Add a new device |
 | 2 | Click on the text fields behind the labels named in the dataset and fill in dataset from TD.002. Click on the button "Get Long/Lat" | Longtidude and Latitude are filled in. |
 | 3 | Click on button "Add Device" | In the case of valid coordinates the location is added to the device |
@@ -130,9 +130,9 @@ Testdata TD.002
 | Req.-ID: | 3 |
 | Description: | The test case verifies the correct functionality of the adding or updating of a location to a device when data is received automatically. |
 
-| Test steps |||
-| -- | -- | -- |
+Test steps
 | Step | Action | Expected Result |
+| -- | -- | -- |
 | 1 | Click on button "Add Device" | Window opens with Text fields for data needed to Add a new device |
 | 2 | Click on the text field behind the label name, fill in dataset from TD.001 and click on "Get Coordinates" | Data in text field latitude and longitude are automatically filled in. |
 | 3 | Click on button "Add Device" | With the valid parameters a new device is added to the device list. If device list reaches maximum no device can be added. |
@@ -153,9 +153,9 @@ Testdata TD.003
 | Req.-ID: | 4 |
 | Description: | The test case verifies the correct functionality of the viewing of the position of a device-location from the list of locations in Google Maps. |
 
-| Test steps |||
-| -- | -- | -- |
+Test steps
 | Step | Action | Expected Result |
+| -- | -- | -- |
 | 1 | Click on button "Add Device" | Window opens with Text fields for data needed to Add a new device |
 | 2 | Click on the text field behind the label name, fill in dataset from TD.004 and click on "Get Coordinates" | Data in text field latitude and longitude are automatically filled in. |
 | 3 | Click on button "Add Device" | With the valid parameters a new device is added to the device list. If device list reaches maximum no device can be added. |
@@ -178,9 +178,9 @@ Testdata TD.004
 | Req.-ID: | 5 |
 | Description: | The test case verifies the correct functionality of showing the user-documentation|
 
-| Test steps |||
-| -- | -- | -- |
+Test steps
 | Step | Action | Expected Result |
+| -- | -- | -- |
 | 1 | Click on button "Show User Doc" | Browser opens with user-documentation |
 
 ## 9. References <a name="ref"></a>

@@ -33,9 +33,9 @@ In the System Test Plan is the analytical and strategic way of the system testin
 | LF50 | show user-documentation | A | TS.FEATURE.005 |
 
 ## 4. Test Preparation Strategy <a name="prepstr"></a>
-The four basic functionalities of the Omlox-service are separately tested.
-1. Adding and Removing of a device and view documentation
-2. Getting a location of a device and updating it to this device location list
+The four required functionalities of the Omlox-service are separately tested.
+1. Handling of devices: adding and removing of a device
+2. Getting a location of a device and updating it to the device location list
 3. Show location of device in Google Maps
 4. View user-documentation
 
@@ -64,7 +64,7 @@ For the testing required is:
 | TS.FEATURE.005 | user-documentation | Aaron Kupries | -- | Aaron Kupries |
 
 ## 8. Test Cases <a name="cases"></a>
-| Test case ||
+<th colspan=2>Test case</td>
 | -- | -- |
 | ID: | TS.FEATURE.001 |
 | Name: | Add/Remove device and show user-documentation |

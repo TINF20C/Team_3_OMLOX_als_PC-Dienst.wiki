@@ -12,6 +12,7 @@
 >    - [8.3 TS.003](#TS.003)
 >    - [8.4 TS.004](#TS.004)
 >    - [8.5 TS.005](#TS.005)
+>    - [8.6 TS.006](#TS.006)
 > - [9. References](#ref)
 ## Change log
 | Version | Date | Author | Comment |
@@ -192,7 +193,7 @@ Testdata TD.001
 | 7 | Click on the button "show on Map" | Google Maps with a location marker of the selected location opens. |
 
 
-## Test suit: TS.005 <a name="TS.006"></a>
+## Test suit: TS.006 <a name="TS.006"></a>
 | Test case ||
 | -- | -- |
 | ID: | TC.006.001 |

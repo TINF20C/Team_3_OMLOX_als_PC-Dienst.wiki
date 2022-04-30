@@ -75,12 +75,12 @@ For the testing required is:
 | -- | -- | -- |
 | Step | Action | Expected Result |
 | 1 | Click on button "Add Device" | Window opens with Text fields for data needed to Add a new device |
-| 2 | Click on the text field behind the label name, fill in dataset from TD.001 and click on "Get Coordinates" | Data in textfield latitude and longitude are automatically filed in. |
+| 2 | Click on the text field behind the label name, fill in dataset from TD.001 and click on "Get Coordinates" | Data in text field latitude and longitude are automatically filed in. |
 | 3 | With the valid parameters a new device is added to the device list. If device list reaches maximum no device can be added. |
 
 | Testdata | TD.001 |
 | -- | -- |
-|Data set |
+|Data set | Devicename |
 | 1 |  |
 | 2 | my test device |
 | 3 | "a!{"j# |

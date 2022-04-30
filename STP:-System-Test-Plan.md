@@ -39,7 +39,7 @@ The four required functionalities of the Omlox-service are separately tested.
 3. Show location of device in Google Maps
 4. View user-documentation
 
-The two different cases of getting a location of a device are separated between of manually or automatically getting.
+The two different cases of getting a location of a device are separated between of manually or automatically getting of the location.
 
 
 ## 5. Test Execution Strategy <a name="exestr"></a>
@@ -78,6 +78,8 @@ Test suit: TS.FEATURE.001
 | 1 | Click on button "Add Device" | Window opens with Text fields for data needed to Add a new device |
 | 2 | Click on the text field behind the label name, fill in dataset from TD.001 and click on "Get Coordinates" | Data in text field latitude and longitude are automatically filed in. |
 | 3 | Click on button "Add Device" | With the valid parameters a new device is added to the device list. If device list reaches maximum no device can be added. |
+| 4 | Click on the check box of the used Name from the Testdata TD.001 | Device is selected. |
+| 5 | Click on the button "Remove Device" | Device is removed from the device list. |
 
 Testdata TD.001
 | Data set | Name | Expected Result |
@@ -100,6 +102,31 @@ Test suit: TS.FEATURE.002
 | Step | Action | Expected Result |
 | 1 | Click on button "Add Device" | Window opens with Text fields for data needed to Add a new device |
 | 2 | Click on the text fields behind the labels named in the dataset and fill in dataset from TD.002. Click on the button "Get Long/Lat" | Longtidude and Latitude are filled in. |
+| 3 | Click on button "Add Device" | In the case of valid coordinates the location is added to the device |
+| 4 | Click on the check box of the used Name from the Testdata TD.002 |  |
+| 5 | Click on button "Show Location |
+
+Testdata TD.002 
+| Data set | Name | Street | Nr | City | Postal Code | State | Country | Expected Result |
+| -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| 1 | test1 | rotebühlstraße | 41 | Stuttgart | 70178 |  | Deutschland | PASS |
+| 2 | test2 | rotebühlstraße  | 41 |  |  |  |  | FAIL |
+| 3 | test3 |  |  |  |  |  |  | FAIL |
+
+
+Test suit: TS.FEATURE.003
+| Test case ||
+| -- | -- |
+| ID: | TC.003.001 |
+| Name: | Update location automatically |
+| Req.-ID: | 3 |
+| Description: | The test case verifies the correct functionality of the adding or updating of a location to a device when data is received automatically. |
+
+| Test steps |||
+| -- | -- | -- |
+| Step | Action | Expected Result |
+| 1 | Click on button "Add Device" | Window opens with Text fields for data needed to Add a new device |
+| 2 | Click on the text fields behind the labels named in the dataset and fill in dataset from TD.002. Click on the button "Get Long/Lat" | Longtidude and Latitude are filled in. |
 | 3 | Click on button "Add Device" | With the valid parameters a new device is added to the device list. If device list reaches maximum no device can be added. |
 
 Testdata TD.002 
@@ -108,5 +135,4 @@ Testdata TD.002
 | 1 | rotebühlstraße | 41 | Stuttgart | 70178 |  | Deutschland | PASS |
 | 2 | rotebühlstraße  | 41 |  |  |  |  | FAIL |
 | 3 |  |  |  |  |  |  | FAIL |
-
 

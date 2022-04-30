@@ -64,7 +64,7 @@ For the testing required is:
 | TS.FEATURE.005 | Edge cases | Aaron Kupries | -- | Aaron Kupries |
 
 ## 8. Test Cases <a name="cases"></a>
-| Test case |
+| Test case | |
 | -- | -- |
 | ID: | ... |
 | Name: | ... |

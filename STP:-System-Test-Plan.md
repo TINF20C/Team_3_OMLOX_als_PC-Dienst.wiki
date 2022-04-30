@@ -37,22 +37,24 @@ The results of the tests are summarized in the System Test Report (STR).
 | LF10 | Adding/Removal of a device | A | TS.001 |
 | LF20 | Update location manually | A | TS.002 |
 | LF30 | Update location automatically | A | TS.003 |
-| LF40 | Show location on map | A | TS.004 |
-| LF50 | Show user-documentation | A | TS.005 |
+| LF40 | Add new location to existing device | A | TS.004 |
+| LF50 | Show location on map | A | TS.005 |
+| LF60 | Show user-documentation | A | TS.006 |
 
 ## 4. Test Preparation Strategy <a name="prepstr"></a>
-The required functionalities of the Omlox-service written the SRS are splited into 4 Testsuites. That way they can easily be tested separately.
+The required functionalities of the Omlox-service written the SRS are splited into 5 Testsuites. That way they can easily be tested separately.
 1. Handling of devices: adding and removing of a device
 2. Getting a location of a device and updating it to the device location list
-3. Show location of device in Google Maps
-4. View user-documentation
+3. Adding a location of an existing device
+4. Show location of device in Google Maps
+5. View user-documentation
 
-The two different cases of getting a location of a device are separated between of manually or automatically getting of the location.
+Because of the two different cases of getting a location of a device they are separated into two Testsuites between manually or automatically getting of the location. Therefore the total number of Testsuites is 6.
+The Adding of a location can also be done automatically and manually. But because it is almost the same process as in Adding a device except there is one input less the two variations are only separated in the more complex Testsuite of adding a device.
 
 
 ## 5. Test Execution Strategy <a name="exestr"></a>
 The required functionalities stated in the SRS of the application. Every implementation of those different functionalities and their different cases were tested.
-After the bug fixes of all failed Test Cases those Test Cases were tested again.
 
 
 ## 6. Test Equipment <a name="equip"></a>
@@ -66,10 +68,11 @@ For the testing required is:
 | Testsuite | Test Objective | Testplan Creator | Testplan Reviewer | Tester |
 | -- | -- | -- | -- | -- |
 | TS.001 | Handling of devices | Aaron Kupries | -- | Aaron Kupries |
-| TS.002 | Add location  | Aaron Kupries | -- | Aaron Kupries |
-| TS.003 | Add location | Aaron Kupries | -- | Aaron Kupries |
-| TS.004 | Show Map | Aaron Kupries | -- | Aaron Kupries |
-| TS.005 | user-documentation | Aaron Kupries | -- | Aaron Kupries |
+| TS.002 | Receiving location  | Aaron Kupries | -- | Aaron Kupries |
+| TS.003 | Receiving location | Aaron Kupries | -- | Aaron Kupries |
+| TS.004 | Adding location | Aaron Kupries | -- | Aaron Kupries |
+| TS.005 | Show Map | Aaron Kupries | -- | Aaron Kupries |
+| TS.006 | User-documentation | Aaron Kupries | -- | Aaron Kupries |
 
 ## 8. Test Cases <a name="cases"></a>
 ## Test suit: TS.001 <a name="TS.001"></a>
@@ -169,13 +172,32 @@ Testdata TD.001
 | -- | -- | -- |
 | 1 | test10 | PASS |
 
-
 ## Test suit: TS.005 <a name="TS.005"></a>
 | Test case ||
 | -- | -- |
 | ID: | TC.005.001 |
 | Name: | Show location on map |
 | Req.-ID: | 5 |
+| Description: | The test case verifies the correct functionality of the viewing of the position of a device-location from the list of locations in Google Maps. |
+
+**Test steps**
+| Step | Action | Expected Result |
+| -- | -- | -- |
+| 1 | Click on button "Add Device" | Window opens with Text fields for data needed to Add a new device |
+| 2 | Click on the text field behind the label name, fill in dataset from TD.004 and click on "Get Coordinates" | Data in text field latitude and longitude are automatically filled in. |
+| 3 | Click on button "Add Device" | With the valid parameters a new device is added to the device list. If device list reaches maximum no device can be added. |
+| 4 | Click on the check box of the used Name from the Testdata TD.003 | Device is selected. |
+| 5 | Click on button "Show Location" | List of locations of the selected device is shown. New location appears in the list. |
+| 6 | Click on the checkbox in front of the latitude and longitude from the updated location. | Location is selected. |
+| 7 | Click on the button "show on Map" | Google Maps with a location marker of the selected location opens. |
+
+
+## Test suit: TS.005 <a name="TS.006"></a>
+| Test case ||
+| -- | -- |
+| ID: | TC.006.001 |
+| Name: | Show location on map |
+| Req.-ID: | 6 |
 | Description: | The test case verifies the correct functionality of showing the user-documentation|
 
 **Test steps**

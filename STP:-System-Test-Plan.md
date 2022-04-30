@@ -187,4 +187,4 @@ Testdata TD.004
 | Number | link |
 | -- | -- |
 | 1 | https://github.com/TINF20C/Team_3_OMLOX_als_PC-Dienst/wiki/SRS:-Software-Requirements-Specification |
-| 2 |  |
+| 2 | https://github.com/TINF20C/Team_3_OMLOX_als_PC-Dienst/wiki/STR:-System-Test-Report |

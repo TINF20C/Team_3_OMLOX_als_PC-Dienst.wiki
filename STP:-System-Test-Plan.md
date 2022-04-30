@@ -69,7 +69,7 @@ For the testing required is:
 | ID: | TS.FEATURE.001 |
 | Name: | Add/Remove device and show user-documentation |
 | Req.-ID: | 1 |
-| Description: | The test case verifies the correct functionality of the adding and removing of a device in the Omlox-service. <br/> It verifies that after the adding of a device when the list of devices reaches its maximum no action is happening |
+| Description: | The test case verifies the correct functionality of the adding and removing of a device in the Omlox-service. It verifies that after the adding of a device when the list of devices reaches its maximum no action is happening |
 | Teststeps |
 | Step | Action | Expected Result |
 | 1 | ... | ... |

@@ -7,7 +7,11 @@
 > - [6. Test Equipment](#equip)
 > - [7. Test Planning](#planning)
 > - [8. Test Cases](#cases)
-
+>    - [8.1 TS.001](#TS.001)
+>    - [8.2 TS.002](#TS.002)
+>    - [8.3 TS.003](#TS.003)
+>    - [8.4 TS.004](#TS.004)
+>    - [8.5 TS.005](#TS.005)
 ## Change log
 | Version | Date | Author | Comment |
 | -- | -- | -- | -- |
@@ -64,7 +68,7 @@ For the testing required is:
 | TS.005 | user-documentation | Aaron Kupries | -- | Aaron Kupries |
 
 ## 8. Test Cases <a name="cases"></a>
-Test suit: TS.001
+## Test suit: TS.001 <a name="TS.001"></a>
 | Test case ||
 | -- | -- |
 | ID: | TC.001.001 |
@@ -89,7 +93,7 @@ Testdata TD.001
 | 3 | "a!{"j# | PASS |
 
 
-Test suit: TS.002
+## Test suit: TS.002 <a name="TS.002"></a>
 | Test case ||
 | -- | -- |
 | ID: | TC.002.001 |
@@ -114,7 +118,7 @@ Testdata TD.002
 | 3 | test3 |  |  |  |  |  |  | FAIL |
 
 
-Test suit: TS.003
+## Test suit: TS.003 <a name="TS.003"></a>
 | Test case ||
 | -- | -- |
 | ID: | TC.003.001 |
@@ -137,7 +141,7 @@ Testdata TD.003
 | 1 | test10 | PASS |
 
 
-Test suit: TS.004
+## Test suit: TS.004 <a name="TS.004"></a>
 | Test case ||
 | -- | -- |
 | ID: | TC.004.001 |
@@ -162,7 +166,7 @@ Testdata TD.004
 | 1 | test10 | PASS |
 
 
-Test suit: TS.005
+## Test suit: TS.005 <a name="TS.005"></a>
 | Test case ||
 | -- | -- |
 | ID: | TC.005.001 |

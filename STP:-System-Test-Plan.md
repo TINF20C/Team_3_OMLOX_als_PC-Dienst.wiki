@@ -41,7 +41,7 @@ The results of the tests are summarized in the System Test Report (STR).
 | LF50 | Show user-documentation | A | TS.005 |
 
 ## 4. Test Preparation Strategy <a name="prepstr"></a>
-The four required functionalities of the Omlox-service are separately tested.
+The required functionalities of the Omlox-service written the SRS are splited into 4 Testsuites. That way they can easily be tested separately.
 1. Handling of devices: adding and removing of a device
 2. Getting a location of a device and updating it to the device location list
 3. Show location of device in Google Maps
@@ -183,7 +183,7 @@ Testdata TD.004
 | Step | Action | Expected Result |
 | 1 | Click on button "Show User Doc" | Browser opens with user-documentation |
 
-## References <a name="ref"></a>
+## 9. References <a name="ref"></a>
 | Number | link |
 | -- | -- |
 | 1 | https://github.com/TINF20C/Team_3_OMLOX_als_PC-Dienst/wiki/SRS:-Software-Requirements-Specification |

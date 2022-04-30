@@ -65,6 +65,7 @@ For the testing required is:
 
 ## 8. Test Cases <a name="cases"></a>
 Test case
+|  |  |
 | -- | -- |
 | ID: | TS.FEATURE.001 |
 | Name: | Add/Remove device and show user-documentation |

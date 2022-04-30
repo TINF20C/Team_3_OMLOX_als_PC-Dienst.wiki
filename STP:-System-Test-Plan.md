@@ -80,7 +80,7 @@ For the testing required is:
 
 | Testdata | TD.001 |
 | -- | -- |
-|Data set | Devicename |
+|Data set | Device-name |
 | 1 |  |
 | 2 | my test device |
 | 3 | "a!{"j# |

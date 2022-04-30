@@ -33,7 +33,7 @@ For the testing required is:
 * Installed Omlox PC-service
 * Internet Connection
 
-## References <a name="ref"></a>
+## 5. References <a name="ref"></a>
 | Number | link |
 | -- | -- |
 | 1 | https://github.com/TINF20C/Team_3_OMLOX_als_PC-Dienst/wiki/STP:-System-Test-Plan |

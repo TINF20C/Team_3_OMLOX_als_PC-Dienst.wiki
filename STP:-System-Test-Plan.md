@@ -57,11 +57,11 @@ For the testing required is:
 ## 7. Test Planning <a name="planning"></a>
 | Testsuite | Test Objective | Testplan Creator | Testplan Reviewer | Tester |
 | -- | -- | -- | -- | -- |
-| TS.FEATURE.001 | Device and user-doc | Aaron Kupries | Samir Ahmetovic | Aaron Kupries |
-| TS.FEATURE.002 | Add location  | Aaron Kupries | Samir Ahmetovic | Aaron Kupries |
-| TS.FEATURE.003 | Add location | Aaron Kupries | Samir Ahmetovic | Aaron Kupries |
-| TS.FEATURE.004 | Location accuracy | Aaron Kupries | Samir Ahmetovic | Aaron Kupries |
-| TS.FEATURE.005 | Edge cases | Aaron Kupries | Samir Ahmetovic | Aaron Kupries |
+| TS.FEATURE.001 | Device and user-doc | Aaron Kupries | -- | Aaron Kupries |
+| TS.FEATURE.002 | Add location  | Aaron Kupries | -- | Aaron Kupries |
+| TS.FEATURE.003 | Add location | Aaron Kupries | -- | Aaron Kupries |
+| TS.FEATURE.004 | Location accuracy | Aaron Kupries | -- | Aaron Kupries |
+| TS.FEATURE.005 | Edge cases | Aaron Kupries | -- | Aaron Kupries |
 
 ## 8. Test Cases <a name="cases"></a>
 

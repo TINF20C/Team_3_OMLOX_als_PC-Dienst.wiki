@@ -12,14 +12,18 @@
 >    - [8.3 TS.003](#TS.003)
 >    - [8.4 TS.004](#TS.004)
 >    - [8.5 TS.005](#TS.005)
+> - [9. References](#ref)
 ## Change log
 | Version | Date | Author | Comment |
 | -- | -- | -- | -- |
 | V0.1  | 27.04.2022 | Aaron Kupries | created |
 | V0.2  | 29.04.2022 | Aaron Kupries | first draft|
+| V0.2  | 30.04.2022 | Aaron Kupries | final draft|
 
 ## 1. Introduction <a name="intro"></a>
-In the System Test Plan is the analytical and strategic way of the system testing described.
+In the System Test Plan (STP) is the analytical and strategic testing of the system described.
+The tests are planned to verify the correct implementation of the functionalities named in the System Requirements Specification (SRS) or to show the deficiency of the tested system compared to the expected results.
+The results of the tests are summarized in the System Test Report (STR).
 
 
 ## 2. Test Objects <a name="testobj"></a>
@@ -178,3 +182,9 @@ Testdata TD.004
 | -- | -- | -- |
 | Step | Action | Expected Result |
 | 1 | Click on button "Show User Doc" | Browser opens with user-documentation |
+
+## References <a name="ref"></a>
+| Number | link |
+| -- | -- |
+| 1 | |
+| 2 | |

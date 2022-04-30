@@ -64,8 +64,7 @@ For the testing required is:
 | TS.FEATURE.005 | user-documentation | Aaron Kupries | -- | Aaron Kupries |
 
 ## 8. Test Cases <a name="cases"></a>
-Test case
-|  |  |
+| Test case ||
 | -- | -- |
 | ID: | TS.FEATURE.001 |
 | Name: | Add/Remove device and show user-documentation |

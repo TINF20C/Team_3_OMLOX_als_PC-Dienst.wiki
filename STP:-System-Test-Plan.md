@@ -115,7 +115,7 @@ Testdata TD.001
 | 2 | Click on the text fields behind the labels named in the dataset and fill in dataset from TD.002. Click on the button "Get Long/Lat" | Longtidude and Latitude are filled in. |
 | 3 | Click on button "Add Device" | In the case of valid coordinates the location is added to the device |
 | 4 | Click on the check box of the used Name from the Testdata TD.002 | Device is selected. |
-| 5 | Click on button "Show Location | List of locations of the selected device is shown. New location appears in the list. |
+| 5 | Click on button "Show Location" | List of locations of the selected device is shown. New location appears in the list. |
 
 **Testdata TD.002 **
 | Data set | Name | Street | Nr | City | Postal Code | State | Country | Expected Result |
@@ -137,7 +137,7 @@ Testdata TD.001
 | Step | Action | Expected Result |
 | -- | -- | -- |
 | 1 | Click on button "Add Device" | Window opens with Text fields for data needed to Add a new device |
-| 2 | Click on the text field behind the label name, fill in dataset from TD.001 and click on "Get Coordinates" | Data in text field latitude and longitude are automatically filled in. |
+| 2 | Click on the text field behind the label name, fill in dataset from TD.003 and click on "Get Coordinates" | Data in text field latitude and longitude are automatically filled in. |
 | 3 | Click on button "Add Device" | With the valid parameters a new device is added to the device list. If device list reaches maximum no device can be added. |
 | 4 | Click on the check box of the used Name from the Testdata TD.003 | Device is selected. |
 | 5 | Click on button "Show Location" | List of locations of the selected device is shown. New location appears in the list. |
@@ -145,7 +145,7 @@ Testdata TD.001
 **Testdata TD.003**
 | Data set | Name | Expected Result |
 | -- | -- | -- |
-| 1 | test10 | PASS |
+| 1 | test30 | PASS |
 
 
 ## Test suit: TS.004 <a name="TS.004"></a>
@@ -209,7 +209,7 @@ Testdata TD.001
 **Test steps**
 | Step | Action | Expected Result |
 | -- | -- | -- |
-| 1 | Click on button "Show User Doc" | Browser opens with user-documentation |
+| 1 | Click on button "Show User Doc" | Browser opens with user-documentation. |
 
 ## 9. References <a name="ref"></a>
 | Number | link |

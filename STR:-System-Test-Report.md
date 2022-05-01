@@ -10,6 +10,7 @@ STR: System Test Report
 >    - [4.3 TS.003](#TS.003)
 >    - [4.4 TS.004](#TS.004)
 >    - [4.5 TS.005](#TS.005)
+>    - [4.6 TS.006](#TS.006)
 > - [5. References](#ref)
 ## Change log
 | Version | Date | Author | Comment |

@@ -76,7 +76,7 @@ For the testing required is:
 | TS.006 | User-documentation | Aaron Kupries | -- | Aaron Kupries |
 
 ## 8. Test Cases <a name="cases"></a>
-## Test suit: TS.001 <a name="TS.001"></a>
+## 8.1 Test suit: TS.001 <a name="TS.001"></a>
 | Test case ||
 | -- | -- |
 | ID: | TC.001.001 |
@@ -100,7 +100,7 @@ For the testing required is:
 | 3 | "a!{"j# | 0 | 0 | PASS |
 
 
-## Test suit: TS.002 <a name="TS.002"></a>
+## 8.2 Test suit: TS.002 <a name="TS.002"></a>
 | Test case ||
 | -- | -- |
 | ID: | TC.002.001 |
@@ -125,7 +125,7 @@ For the testing required is:
 | 3 | test3 |  |  |  |  |  |  | FAIL |
 
 
-## Test suit: TS.003 <a name="TS.003"></a>
+## 8.3 Test suit: TS.003 <a name="TS.003"></a>
 | Test case ||
 | -- | -- |
 | ID: | TC.003.001 |
@@ -148,7 +148,7 @@ For the testing required is:
 | 1 | test30 | PASS |
 
 
-## Test suit: TS.004 <a name="TS.004"></a>
+## 8.4 Test suit: TS.004 <a name="TS.004"></a>
 | Test case ||
 | -- | -- |
 | ID: | TC.004.001 |
@@ -174,7 +174,7 @@ For the testing required is:
 | -- | -- | -- |
 | 1 | test40 | PASS |
 
-## Test suit: TS.005 <a name="TS.005"></a>
+## 8.5 Test suit: TS.005 <a name="TS.005"></a>
 | Test case ||
 | -- | -- |
 | ID: | TC.005.001 |
@@ -198,7 +198,7 @@ For the testing required is:
 | -- | -- | -- |
 | 1 | test50 | PASS |
 
-## Test suit: TS.006 <a name="TS.006"></a>
+## 8.6 Test suit: TS.006 <a name="TS.006"></a>
 | Test case ||
 | -- | -- |
 | ID: | TC.006.001 |

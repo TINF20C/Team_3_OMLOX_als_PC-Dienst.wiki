@@ -96,7 +96,7 @@ For the testing required is:
 | Data set | Name | Latitude | Longitude | Expected Result |
 | -- | -- | -- | -- | -- |
 | 1 |  | 0 | 0 | FAIL |
-| 2 | my test device | 0 | 0 | PASS |
+| 2 | test10 | 0 | 0 | PASS |
 | 3 | "a!{"j# | 0 | 0 | PASS |
 
 

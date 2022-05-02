@@ -46,12 +46,11 @@ For the testing required is:
 | Name: | Add/Remove device |
 | Req.-ID: | LF10 |
 | Description: | The Test Case verifies the correct functionality of the adding and removing of a device in the Omlox-service. It verifies that no device can be added when list of devices reaches its defined maximum. |
-| Tester | Aaron Kupries |
-| Date | 02.05.2022 | Pass |
-| Testdata 1 Result: | Pass |
-| Testdata 2 Result: | Pass |
-| Testdata 3 Result: | Pass |
-| Testdata 4 Result: | Pass |
+| Tester: | Aaron Kupries |
+| Date: | 02.05.2022 | Pass |
+| Testdata 1: | Pass |
+| Testdata 2: | Pass |
+| Testdata 3: | Pass |
 
 
 **Test steps**
@@ -64,14 +63,6 @@ For the testing required is:
 | 3 | Click on the check box of the used Name from the Test Data TD.001 | Device is selected. | Click on the check box of the used Name from the Test Data TD.001 | Device is selected. |
 | 4 | Click on the button "Remove Device" | Device is removed from the device list. | Click on the button "Remove Device" | Device is removed from the device list. |
 
-**Testdata TD.001**
-| Data set | Name | Latitude | Longitude | Validation |
-| -- | -- | -- | -- | -- |
-| 1 |  | 0 | 0 | invalid |
-| 2 | test10 | 0 | 0 | valid |
-| 3 | "a!{"j# | 0 | 0 | valid |
-
-
 ## 5.2 Test Suite: TS.002 <a name="TS.002"></a>
 ## 5.2.1 Test Case: TC.002.001 <a name="TC.002.001"></a>
 | Test Case ||
@@ -80,12 +71,12 @@ For the testing required is:
 | Name: | Update location manually |
 | Req.-ID: | LF20  |
 | Description: | The Test Case verifies the correct functionality of the adding or updating of a location to a device when data is added manually. |
-| Tester | Aaron Kupries |
-| Date | 02.05.2022 | Pass |
-| Testdata 1 Result: | Pass |
-| Testdata 2 Result: | Pass |
-| Testdata 3 Result: | Pass |
-| Testdata 4 Result: | Pass |
+| Tester: | Aaron Kupries |
+| Date: | 02.05.2022 | Pass |
+| Testdata 1: | Pass |
+| Testdata 2: | Pass |
+| Testdata 3: | Pass |
+| Testdata 4: | Pass |
 
 **Test steps**
 | Step | Action | Expected Result|
@@ -111,12 +102,12 @@ For the testing required is:
 | Name: | Update location automatically |
 | Req.-ID: | LF20 |
 | Description: | The Test Case verifies the correct functionality of the adding or updating of a location to a device when data is received automatically. |
-| Tester | Aaron Kupries |
-| Date | 02.05.2022 | Pass |
-| Testdata 1 Result: | Pass |
-| Testdata 2 Result: | Pass |
-| Testdata 3 Result: | Pass |
-| Testdata 4 Result: | Pass |
+| Tester: | Aaron Kupries |
+| Date: | 02.05.2022 | Pass |
+| Testdata 1: | Pass |
+| Testdata 2: | Pass |
+| Testdata 3: | Pass |
+| Testdata 4: | Pass |
 
 **Test steps**
 | Step | Action | Expected Result |
@@ -140,12 +131,12 @@ For the testing required is:
 | Name: | Show location on map |
 | Req.-ID: | LF30 |
 | Description: | The Test Case verifies the correct functionality of the viewing of the position of a device-location from the list of locations in Google Maps. |
-| Tester | Aaron Kupries |
-| Date | 02.05.2022 | Pass |
-| Testdata 1 Result: | Pass |
-| Testdata 2 Result: | Pass |
-| Testdata 3 Result: | Pass |
-| Testdata 4 Result: | Pass |
+| Tester: | Aaron Kupries |
+| Date: | 02.05.2022 | Pass |
+| Testdata 1: | Pass |
+| Testdata 2: | Pass |
+| Testdata 3: | Pass |
+| Testdata 4: | Pass |
 
 **Test steps**
 | Step | Action | Expected Result|
@@ -172,12 +163,12 @@ For the testing required is:
 | Name: | Show location on map |
 | Req.-ID: | LF40 |
 | Description: | The Test Case verifies the correct functionality of the viewing of the position of a device-location from the list of locations in Google Maps. |
-| Tester | Aaron Kupries |
-| Date | 02.05.2022 | Pass |
-| Testdata 1 Result: | Pass |
-| Testdata 2 Result: | Pass |
-| Testdata 3 Result: | Pass |
-| Testdata 4 Result: | Pass |
+| Tester: | Aaron Kupries |
+| Date: | 02.05.2022 | Pass |
+| Testdata 1: | Pass |
+| Testdata 2: | Pass |
+| Testdata 3: | Pass |
+| Testdata 4: | Pass |
 
 **Test steps**
 | Step | Action | Expected Result |
@@ -202,12 +193,12 @@ For the testing required is:
 | Name: | Show location on map |
 | Req.-ID: | LF50 |
 | Description: | The Test Case verifies the correct functionality of showing the user-documentation |
-| Tester | Aaron Kupries |
-| Date | 02.05.2022 | Pass |
-| Testdata 1 Result: | Pass |
-| Testdata 2 Result: | Pass |
-| Testdata 3 Result: | Pass |
-| Testdata 4 Result: | Pass |
+| Tester: | Aaron Kupries |
+| Date: | 02.05.2022 | Pass |
+| Testdata 1: | Pass |
+| Testdata 2: | Pass |
+| Testdata 3: | Pass |
+| Testdata 4: | Pass |
 
 **Test steps**
 | Step | Action | Expected Result |

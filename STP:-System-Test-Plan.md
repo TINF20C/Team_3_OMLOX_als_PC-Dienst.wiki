@@ -37,8 +37,8 @@ The results of the tests are summarized in the System Test Report (STR).
 | ID | Functionality | Priority | Testsuite ID|
 | -- | -- | -- | -- |
 | LF10 | Adding/Removal of a device | A | TS.001 |
-| LF20 | Update location manually | A | TS.002 |
-| LF30 | Add new location to existing device | A | TS.003 |
+| LF20 | Adding location | A | TS.002 |
+| LF30 | Updating new location to existing device | A | TS.003 |
 | LF40 | Show location on map | A | TS.004 |
 | LF50 | Show user-documentation | A | TS.005 |
 
@@ -46,12 +46,12 @@ The results of the tests are summarized in the System Test Report (STR).
 The required functionalities of the Omlox-service written the SRS are splited into 5 Testsuites. That way they can easily be tested separately.
 1. Handling of devices: adding and removing of a device
 2. Getting a location of a device and updating it to the device location list
-3. Adding a location of an existing device
+3. Updating a location of an existing device
 4. Show location of device in Google Maps
 5. View user-documentation
 
 Because of the two different cases of getting a location of a device they are separated into two Testcases between manually or automatically getting of the location.
-The Adding of a location can also be done automatically and manually. But because it is almost the same process as in Adding a device except there is one input less the two variations are only separated in two Testcases in the more complex Testsuite of adding a device.
+The Updatingof a location can also be done automatically and manually. But because it is almost the same process as in "adding a device" except there is one input less the two variations are only separated in two Testcases in the more complex Testsuite of adding a device.
 
 
 ## 5. Test Execution Strategy <a name="exestr"></a>
@@ -68,11 +68,11 @@ For the testing required is:
 ## 7. Test Planning <a name="planning"></a>
 | Testsuite | Test Objective | Testplan Creator | Testplan Reviewer | Tester |
 | -- | -- | -- | -- | -- |
-| TS.001 | Handling of devices | Aaron Kupries | -- | Aaron Kupries |
-| TS.002 | Receiving location  | Aaron Kupries | -- | Aaron Kupries |
-| TS.003 | Adding location | Aaron Kupries | -- | Aaron Kupries |
-| TS.004 | Show Map | Aaron Kupries | -- | Aaron Kupries |
-| TS.005 | User-documentation | Aaron Kupries | -- | Aaron Kupries |
+| TS.001 | Handling of devices | Aaron Kupries | Samir Ahmetovic | Aaron Kupries |
+| TS.002 | Adding location  | Aaron Kupries | Samir Ahmetovic | Aaron Kupries |
+| TS.003 | Updating location | Aaron Kupries | Samir Ahmetovic | Aaron Kupries |
+| TS.004 | Show Map | Aaron Kupries | Samir Ahmetovic | Aaron Kupries |
+| TS.005 | User-documentation | Aaron Kupries | Samir Ahmetovic | Aaron Kupries |
 
 ## 8. Test Cases <a name="cases"></a>
 ## 8.1 Test suit: TS.001 <a name="TS.001"></a>

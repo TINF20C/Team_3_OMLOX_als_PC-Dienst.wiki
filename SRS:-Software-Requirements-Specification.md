@@ -167,4 +167,4 @@ The user registrates a new PC-device to the Omlox Hub and the PC-device is locat
 
 
 ## 6. References <a name="references"></a>
-
+[Omlox-Desktop-App-Instruction-manual](https://github.com/TINF20C/Team_3_OMLOX_als_PC-Dienst/wiki/Omlox-Desktop-App-Instruction-manual)

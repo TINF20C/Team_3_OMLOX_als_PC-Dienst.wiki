@@ -97,24 +97,15 @@ For the testing required is:
 | Tester: | Aaron Kupries |
 | Date: | 02.05.2022 |
 | Testdata 1: | Pass |
-| Testdata 2: | Pass |
-| Testdata 3: | Pass |
-| Testdata 4: | Pass |
 
 **Test steps**
-| Step | Action | Expected Result |
-| -- | -- | -- |
-| 1 | Click on button "Add Device" | Window opens with Text fields for data needed to Add a new device |
-| 2 | Click on the text field behind the label name, fill in dataset from TD.003 and click on "Get Coordinates" | Data in text field latitude and longitude are automatically filled in. |
-| 3 | Click on button "Add Device" | With the valid parameters a new device is added to the device list. If device list reaches maximum no device can be added. |
+| Step | Action | Expected Result | Actual Result |
+| -- | -- | -- | -- |
+| 1 | Click on button "Add Device" | Window opens with Text fields for data needed to Add a new device | Window opens with Text fields for data needed to Add a new device |
+| 2 | Click on the text field behind the label name, fill in dataset from TD.003 and click on "Get Coordinates" | Data in text field latitude and longitude are automatically filled in. | Data in text field latitude and longitude are automatically filled in. |
+| 3 | Click on button "Add Device" | With the valid parameters a new device is added to the device list. |
 | 4 | Click on the check box of the used Name from the Testdata TD.002.002 | Device is selected. |
 | 5 | Click on button "Show Location" | List of locations of the selected device is shown. New location appears in the list. |
-
-**Testdata TD.002.002**
-| Data set | Name | Validation |
-| -- | -- | -- |
-| 1 | test25 | valid |
-
 
 ## 5.3 Test Suite: TS.003 <a name="TS.003"></a>
 | Test Case ||
@@ -126,9 +117,6 @@ For the testing required is:
 | Tester: | Aaron Kupries |
 | Date: | 02.05.2022 |
 | Testdata 1: | Pass |
-| Testdata 2: | Pass |
-| Testdata 3: | Pass |
-| Testdata 4: | Pass |
 
 **Test steps**
 | Step | Action | Expected Result|
@@ -143,11 +131,6 @@ For the testing required is:
 | 8 | Click on the check box of the used Name from the Testdata TD.003 | Device is selected. |
 | 9 | Click on button "Show Location" | List of locations of the selected device is shown. New location appears in the list. If list of locations reaches maximum no location can be added. |
 
-**Testdata TD.003**
-| Data set | Name | Validation |
-| -- | -- | -- |
-| 1 | test40 | valid |
-
 ## 5.4 Test Suite: TS.004 <a name="TS.004"></a>
 | Test Case ||
 | -- | -- |
@@ -158,25 +141,17 @@ For the testing required is:
 | Tester: | Aaron Kupries |
 | Date: | 02.05.2022 |
 | Testdata 1: | Pass |
-| Testdata 2: | Pass |
-| Testdata 3: | Pass |
-| Testdata 4: | Pass |
 
 **Test steps**
 | Step | Action | Expected Result |
 | -- | -- | -- |
 | 1 | Click on button "Add Device" | Window opens with Text fields for data needed to Add a new device |
 | 2 | Click on the text field behind the label name, fill in dataset from TD.004 and click on "Get Coordinates" | Data in text field latitude and longitude are automatically filled in. |
-| 3 | Click on button "Add Device" | With the valid parameters a new device is added to the device list. If device list reaches maximum no device can be added. |
+| 3 | Click on button "Add Device" | With the valid parameters a new device is added to the device list. |
 | 4 | Click on the check box of the used Name from the Testdata TD.004 | Device is selected. |
 | 5 | Click on button "Show Location" | List of locations of the selected device is shown. New location appears in the list. |
 | 6 | Click on the checkbox in front of the latitude and longitude from the updated location. | Location is selected. |
 | 7 | Click on the button "show on Map" | Google Maps with a location marker of the selected location opens. |
-
-**Testdata TD.004**
-| Data set | Name | Validation |
-| -- | -- | -- |
-| 1 | test40 | valid  |
 
 ## 5.5 Test Suite: TS.005 <a name="TS.005"></a>
 | Test Case ||
@@ -187,15 +162,12 @@ For the testing required is:
 | Description: | The Test Case verifies the correct functionality of showing the user-documentation |
 | Tester: | Aaron Kupries |
 | Date: | 02.05.2022 |
-| Testdata 1: | Pass |
-| Testdata 2: | Pass |
-| Testdata 3: | Pass |
-| Testdata 4: | Pass |
+| Test: | Pass |
 
 **Test steps**
-| Step | Action | Expected Result |
-| -- | -- | -- |
-| 1 | Click on button "Show User Doc" | Browser opens with user-documentation. |
+| Step | Action | Expected Result | Actual Result |
+| -- | -- | -- | -- |
+| 1 | Click on button "Show User Doc" | Browser opens with user-documentation. | Browser opens with user-documentation. |
 
 ## 6. References <a name="ref"></a>
 | Number | link |

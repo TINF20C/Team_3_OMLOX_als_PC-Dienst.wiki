@@ -100,7 +100,7 @@ For the testing required is:
 
 
 ## 8.2 Test suit: TS.002 <a name="TS.002"></a>
-## 8.2.1 Test case: TS.002.001 <a name="TC.002.001"></a>
+## 8.2.1 Test case: TC.002.001 <a name="TC.002.001"></a>
 | Test case ||
 | -- | -- |
 | ID: | TC.002.001 |
@@ -125,7 +125,7 @@ For the testing required is:
 | 3 | test22 |  |  |  |  |  |  | invalid |
 
 
-## 8.2.2 Test case: TS.002 <a name="TC.002.002"></a>
+## 8.2.2 Test case: TC.002.002 <a name="TC.002.002"></a>
 | Test case ||
 | -- | -- |
 | ID: | TC.002.002 |

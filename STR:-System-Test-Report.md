@@ -76,24 +76,16 @@ For the testing required is:
 | Testdata 1: | Pass |
 | Testdata 2: | Pass |
 | Testdata 3: | Pass |
-| Testdata 4: | Pass |
 
 **Test steps**
-| Step | Action | Expected Result|
-| -- | -- | -- |
-| 1 | Click on button "Add Device" | Window opens with Text fields for data needed to Add a new device |
-| 2 | Click on the text fields behind the labels named in the dataset and fill in dataset from TD.002. Click on the button "Get Long/Lat" | Longitude and Latitude are filled in. |
-| 3 | Click on button "Add Device" | In the case of valid coordinates the location is added to the device |
-| 4 | Click on the check box of the used Name from the Test Data TD.002.001 | Device is selected. |
-| 5 | Click on button "Show Location" | List of locations of the selected device is shown. New location appears in the list. |
-
-**Testdata TD.002.001**
-| Data set | Name | Street | Nr | City | Postal Code | State | Country | Validation |
-| -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| 1 | test20 | rotebühlstraße | 41 | Stuttgart | 70178 |  | Deutschland | valid |
-| 2 | test21 | rotebühlstraße  | 41 |  |  |  |  | invalid |
-| 3 | test22 |  |  |  |  |  |  | invalid |
-
+| Step | Action | Expected Result | Actual Result |
+| -- | -- | -- | -- |
+| 1 | Click on button "Add Device" | Window opens with Text fields for data needed to Add a new device. | Window opens with Text fields for data needed to Add a new device. |
+| 2 | Click on the text fields behind the labels named in the dataset and fill in dataset from TD.002. Click on the button "Get Long/Lat" | Longitude and Latitude are filled in. | Longitude and Latitude are filled in. |
+||| If no data filled in button is not clickable. | If no data filled in button is not clickable. |
+| 3 | Click on button "Add Device" | In the case of valid coordinates the location is added to the device | In the case of valid coordinates the location is added to the device |
+| 4 | Click on the check box of the used Name from the Test Data TD.002.001 | Device is selected. | Device is selected. |
+| 5 | Click on button "Show Location" | List of locations of the selected device is shown. New location appears in the list. | List of locations of the selected device is shown. New location appears in the list. |
 
 ## 5.2.2 Test Case: TC.002.002 <a name="TC.002.002"></a>
 | Test Case ||

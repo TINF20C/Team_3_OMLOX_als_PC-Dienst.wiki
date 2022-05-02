@@ -107,7 +107,7 @@ For the testing required is:
 | -- | -- | -- | -- |
 | 1 | Click on button "Add Device" | Window opens with Text fields for data needed to Add a new device | Window opens with Text fields for data needed to Add a new device |
 ||| If this device already added error message pops up. | If this device already added error message pops up. |
-| 2 | Click on the text field behind the label name, fill in dataset from TD.003 and click on "Get Coordinates" | Data in text field latitude and longitude are automatically filled in. | Data in text field latitude and longitude are automatically filled in. |
+| 2 | Click on the text field behind the label name, fill in dataset from TD.003 and click on "Get Coordinates" | Data in text fields latitude and longitude are automatically filled in. | Data in text field latitude and longitude are automatically filled in. |
 | 3 | Click on button "Add Device" | A new device is added to the device list. | A new device is added to the device list. |
 ||| If device list reaches maximum no device can be added. | If device list reaches maximum no device can be added. |
 ||| If no device name filled in button not clickable. | If no device name filled in button not clickable. |
@@ -126,18 +126,21 @@ For the testing required is:
 | Testdata 1: | Pass |
 
 **Test steps**
-| Step | Action | Expected Result|
-| -- | -- | -- |
+| Step | Action | Expected Result | Actual Result |
+| -- | -- | -- | -- |
 | 1 | Click on button "Add Device" | Window opens with Text fields for data needed to Add a new device | Window opens with Text fields for data needed to Add a new device |
 ||| If this device already added error message pops up. | If this device already added error message pops up. |
-| 2 | Click on the text field behind the label name, fill in dataset from TD.003 and click on "Get Coordinates" | Data in text field latitude and longitude are automatically filled in. |
-| 3 | Click on button "Add Device" | With the valid parameters a new device is added to the device list. If device list reaches maximum no device can be added. |
-| 4 | Click on the check box of the used Name from the Testdata TD.003 | Device is selected. |
-| 5 | Click on button "Update Location" | Window opens with Text fields for data needed to Update a new location. |
-| 6 | Click on "Get Coordinates" | Data in text field latitude and longitude are automatically filled in. |
-| 7 | Click on button "Update Device" | Window closes and location is added to device. |
-| 8 | Click on the check box of the used Name from the Testdata TD.003 | Device is selected. |
-| 9 | Click on button "Show Location" | List of locations of the selected device is shown. New location appears in the list. If list of locations reaches maximum no location can be added. |
+| 2 | Click on the text field behind the label name, fill in dataset from TD.003 and click on "Get Coordinates" | Data in text field latitude and longitude are automatically filled in. | Data in text fields latitude and longitude are automatically filled in. |
+| 3 | Click on button "Add Device" | A new device is added to the device list. | A new device is added to the device list. |
+||| If device list reaches maximum no device can be added. | If device list reaches maximum no device can be added. |
+||| If no device name filled in button not clickable. | If no device name filled in button not clickable. |
+| 4 | Click on the check box of the used Name from the Testdata TD.003 | Device is selected. | Device is selected. |
+| 5 | Click on button "Update Location" | Window opens with Text fields for data needed to Update a new location. | Window opens with Text fields for data needed to Update a new location. |
+| 6 | Click on "Get Coordinates" | Data in text fields latitude and longitude are automatically filled in. | Data in text fields latitude and longitude are automatically filled in. |
+| 7 | Click on button "Update Device" | Window closes and location is added to device. | Window closes and location is added to device. |
+| 8 | Click on the check box of the used Name from the Testdata TD.003 | Device is selected. | Device is selected. |
+| 9 | Click on button "Show Location" | List of locations of the selected device is shown. New location appears in the list.| List of locations of the selected device is shown. New location appears in the list. |
+||| If list of locations reaches maximum no location can be added. | If list of locations reaches maximum no location can be added. |
 
 ## 5.4 Test Suite: TS.004 <a name="TS.004"></a>
 | Test Case ||
@@ -151,15 +154,18 @@ For the testing required is:
 | Testdata 1: | Pass |
 
 **Test steps**
-| Step | Action | Expected Result |
-| -- | -- | -- |
-| 1 | Click on button "Add Device" | Window opens with Text fields for data needed to Add a new device |
-| 2 | Click on the text field behind the label name, fill in dataset from TD.004 and click on "Get Coordinates" | Data in text field latitude and longitude are automatically filled in. |
-| 3 | Click on button "Add Device" | With the valid parameters a new device is added to the device list. |
-| 4 | Click on the check box of the used Name from the Testdata TD.004 | Device is selected. |
-| 5 | Click on button "Show Location" | List of locations of the selected device is shown. New location appears in the list. |
-| 6 | Click on the checkbox in front of the latitude and longitude from the updated location. | Location is selected. |
-| 7 | Click on the button "show on Map" | Google Maps with a location marker of the selected location opens. |
+| Step | Action | Expected Result | Actual Result |
+| -- | -- | -- | -- |
+| 1 | Click on button "Add Device" | Window opens with Text fields for data needed to Add a new device | Window opens with Text fields for data needed to Add a new device |
+||| If this device already added error message pops up. | If this device already added error message pops up. |
+| 2 | Click on the text field behind the label name, fill in dataset from TD.004 and click on "Get Coordinates" | Data in text fields latitude and longitude are automatically filled in. |
+| 3 | Click on button "Add Device" | A new device is added to the device list. | A new device is added to the device list. |
+||| If device list reaches maximum no device can be added. | If device list reaches maximum no device can be added. |
+||| If no device name filled in button not clickable. | If no device name filled in button not clickable. |
+| 4 | Click on the check box of the used Name from the Testdata TD.004 | Device is selected. | Device is selected. |
+| 5 | Click on button "Show Location" | List of locations of the selected device is shown. New location appears in the list. | List of locations of the selected device is shown. New location appears in the list. |
+| 6 | Click on the checkbox in front of the latitude and longitude from the updated location. | Location is selected. | Location is selected. |
+| 7 | Click on the button "show on Map" | Google Maps with a location marker of the selected location opens. | Google Maps with a location marker of the selected location opens. |
 
 ## 5.5 Test Suite: TS.005 <a name="TS.005"></a>
 | Test Case ||

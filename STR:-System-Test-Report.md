@@ -45,9 +45,9 @@ For the testing required is:
 | ID: | TC.001.001 |
 | Name: | Add/Remove device |
 | Req.-ID: | LF10 |
-| Description: | The Test Case verifies the correct functionality of the adding and removing of a device in the Omlox-service. It verifies that no device can be added when list of devices reaches its defined maximum. |
+| Description: | The Test Case verifies the correct functionality of the adding and removing of a device in the Omlox-service. |
 | Tester: | Aaron Kupries |
-| Date: | 02.05.2022 | Pass |
+| Date: | 02.05.2022 |
 | Testdata 1: | Pass |
 | Testdata 2: | Pass |
 | Testdata 3: | Pass |
@@ -72,7 +72,7 @@ For the testing required is:
 | Req.-ID: | LF20  |
 | Description: | The Test Case verifies the correct functionality of the adding or updating of a location to a device when data is added manually. |
 | Tester: | Aaron Kupries |
-| Date: | 02.05.2022 | Pass |
+| Date: | 02.05.2022 |
 | Testdata 1: | Pass |
 | Testdata 2: | Pass |
 | Testdata 3: | Pass |
@@ -103,7 +103,7 @@ For the testing required is:
 | Req.-ID: | LF20 |
 | Description: | The Test Case verifies the correct functionality of the adding or updating of a location to a device when data is received automatically. |
 | Tester: | Aaron Kupries |
-| Date: | 02.05.2022 | Pass |
+| Date: | 02.05.2022 |
 | Testdata 1: | Pass |
 | Testdata 2: | Pass |
 | Testdata 3: | Pass |
@@ -132,7 +132,7 @@ For the testing required is:
 | Req.-ID: | LF30 |
 | Description: | The Test Case verifies the correct functionality of the viewing of the position of a device-location from the list of locations in Google Maps. |
 | Tester: | Aaron Kupries |
-| Date: | 02.05.2022 | Pass |
+| Date: | 02.05.2022 |
 | Testdata 1: | Pass |
 | Testdata 2: | Pass |
 | Testdata 3: | Pass |
@@ -164,7 +164,7 @@ For the testing required is:
 | Req.-ID: | LF40 |
 | Description: | The Test Case verifies the correct functionality of the viewing of the position of a device-location from the list of locations in Google Maps. |
 | Tester: | Aaron Kupries |
-| Date: | 02.05.2022 | Pass |
+| Date: | 02.05.2022 |
 | Testdata 1: | Pass |
 | Testdata 2: | Pass |
 | Testdata 3: | Pass |
@@ -194,7 +194,7 @@ For the testing required is:
 | Req.-ID: | LF50 |
 | Description: | The Test Case verifies the correct functionality of showing the user-documentation |
 | Tester: | Aaron Kupries |
-| Date: | 02.05.2022 | Pass |
+| Date: | 02.05.2022 |
 | Testdata 1: | Pass |
 | Testdata 2: | Pass |
 | Testdata 3: | Pass |

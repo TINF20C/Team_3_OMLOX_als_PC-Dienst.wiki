@@ -115,9 +115,7 @@ The target audience of the project consists of people who need an unified interf
 Companies would also benefit from the Omlox Hub PC-Service by the simplicity of networking applications, such as production control systems, asset tracking or navigation across different locating zones.
 
 ## 2.4 GUI-Design<a name="gui"></a>
-The GUI-Design is not final. 
-The final product will be inserted when done.
-This section shows in which direction the product will be developed design-wise.
+This section shows the GUI-Design of the Software.
 
 ![omloxpcservice_prototype](https://user-images.githubusercontent.com/75852544/166236816-e93c838e-dc64-4dbf-82f2-db5f3deeb631.png)
 

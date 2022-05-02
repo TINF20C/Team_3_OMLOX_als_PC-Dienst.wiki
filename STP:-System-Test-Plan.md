@@ -9,8 +9,8 @@
 > - [8. Test Cases](#cases)
 >    - [8.1 TS.001](#TS.001)
 >    - [8.2 TS.002](#TS.002)
->      - [8.2.1 TS.002.001](#TS.002.001)
->      - [8.2.2 TS.002.002](#TS.002.002)
+>      - [8.2.1 TC.002.001](#TC.002.001)
+>      - [8.2.2 TC.002.002](#TC.002.002)
 >    - [8.3 TS.003](#TS.003)
 >    - [8.4 TS.004](#TS.004)
 >    - [8.5 TS.005](#TS.005)
@@ -100,7 +100,7 @@ For the testing required is:
 
 
 ## 8.2 Test suit: TS.002 <a name="TS.002"></a>
-## 8.2.1 Test case: TS.002.001 <a name="TS.002.001"></a>
+## 8.2.1 Test case: TS.002.001 <a name="TC.002.001"></a>
 | Test case ||
 | -- | -- |
 | ID: | TC.002.001 |
@@ -125,7 +125,7 @@ For the testing required is:
 | 3 | test22 |  |  |  |  |  |  | invalid |
 
 
-## 8.2.2 Test case: TS.002 <a name="TS.002.002"></a>
+## 8.2.2 Test case: TS.002 <a name="TC.002.002"></a>
 | Test case ||
 | -- | -- |
 | ID: | TC.002.002 |

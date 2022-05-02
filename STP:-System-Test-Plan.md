@@ -6,7 +6,7 @@
 > - [5. Test Execution Strategy](#exestr)
 > - [6. Test Equipment](#equip)
 > - [7. Test Planning](#planning)
-> - [8. Test Cases](#cases)
+> - [8. Test Suites](#cases)
 >    - [8.1 TS.001](#TS.001)
 >    - [8.2 TS.002](#TS.002)
 >    - [8.3 TS.003](#TS.003)

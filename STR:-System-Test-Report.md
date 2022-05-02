@@ -73,13 +73,14 @@ For the testing required is:
 | Description: | The Test Case verifies the correct functionality of the adding or updating of a location to a device when data is added manually. |
 
 **Test steps**
-| Step | Action | Expected Result|
-| -- | -- | -- |
-| 1 | Click on button "Add Device" | Window opens with Text fields for data needed to Add a new device |
-| 2 | Click on the text fields behind the labels named in the dataset and fill in dataset from TD.002. Click on the button "Get Long/Lat" | Longitude and Latitude are filled in. |
-| 3 | Click on button "Add Device" | In the case of valid coordinates the location is added to the device |
-| 4 | Click on the check box of the used Name from the Test Data TD.002.001 | Device is selected. |
-| 5 | Click on button "Show Location" | List of locations of the selected device is shown. New location appears in the list. |
+| Step | Action | Expected Result | Actual Result |
+| -- | -- | -- | -- |
+| 1 | Click on button "Add Device" | Window opens with Text fields for data needed to Add a new device | Window opens with Text fields for data needed to Add a new device |
+| 2 | Fill in the dataset from TD.001. Click on button "Add Device" | With the valid parameters a new device is added to the device list. | With the valid parameters a new device is added to the device list. |
+||| If device list reaches maximum no device can be added. |If device list reaches maximum no device can be added. |
+||| If no device name filled in button not clickable. | If no device name filled in button not clickable. |
+| 3 | Click on the check box of the used Name from the Test Data TD.001 | Device is selected. | Device is selected. |
+| 4 | Click on the button "Remove Device" | Device is removed from the device list. | Device is removed from the device list. |
 
 **Testdata TD.002.001**
 | Data set | Name | Street | Nr | City | Postal Code | State | Country | Validation |

@@ -77,7 +77,7 @@ For the testing required is:
 * Internet Connection
 
 ## 8. Test Planning <a name="planning"></a>
-| Testsuite | Test Objective | Testplan Creator | Testplan Reviewer | Tester |
+| Test Suite | Test Objective | Testplan Creator | Testplan Reviewer | Tester |
 | -- | -- | -- | -- | -- |
 | TS.001 | Handling of devices | Aaron Kupries | Samir Ahmetovic | Aaron Kupries |
 | TS.002 | Adding location  | Aaron Kupries | Samir Ahmetovic | Aaron Kupries |

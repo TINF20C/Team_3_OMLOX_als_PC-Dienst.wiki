@@ -29,6 +29,12 @@ The tests are planned to verify the correct implementation of the functionalitie
 The results of the tests are summarized in the System Test Report (STR).
 
 ## 2. Definitions <a name="def"></a>
+| expression | definition |
+| -- | -- |
+| TS | Test Suite |
+| TC | Test Case |
+| TD | Testdata |
+| Req | Requirement |
 
 ## 3. Test Objects <a name="testobj"></a>
 | Ref.ID. | Product Number | Product Name | Product Description |

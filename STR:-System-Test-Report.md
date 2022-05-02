@@ -158,7 +158,7 @@ For the testing required is:
 | -- | -- | -- | -- |
 | 1 | Click on button "Add Device" | Window opens with Text fields for data needed to Add a new device | Window opens with Text fields for data needed to Add a new device |
 ||| If this device already added error message pops up. | If this device already added error message pops up. |
-| 2 | Click on the text field behind the label name, fill in dataset from TD.004 and click on "Get Coordinates" | Data in text fields latitude and longitude are automatically filled in. |
+| 2 | Click on the text field behind the label name, fill in dataset from TD.004 and click on "Get Coordinates" | Data in text fields latitude and longitude are automatically filled in. | Data in text fields latitude and longitude are automatically filled in. |
 | 3 | Click on button "Add Device" | A new device is added to the device list. | A new device is added to the device list. |
 ||| If device list reaches maximum no device can be added. | If device list reaches maximum no device can be added. |
 ||| If no device name filled in button not clickable. | If no device name filled in button not clickable. |

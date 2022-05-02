@@ -92,13 +92,14 @@ For the testing required is:
 | ID: | TC.001.001 |
 | Name: | Add/Remove device |
 | Req.-ID: | LF10 |
-| Description: | The Test Case verifies the correct functionality of the adding and removing of a device in the Omlox-service. It verifies that no device can be added when list of devices reaches its defined maximum. |
+| Description: | The Test Case verifies the correct functionality of the adding and removing of a device in the Omlox-service. |
 
 **Test steps**
 | Step | Action | Expected Result |
 | -- | -- | -- |
 | 1 | Click on button "Add Device" | Window opens with Text fields for data needed to Add a new device |
-| 2 | Fill in the dataset from TD.001. Click on button "Add Device" | With the valid parameters a new device is added to the device list. If device list reaches maximum no device can be added. |
+| 2 | Fill in the dataset from TD.001. Click on button "Add Device" | With the valid parameters a new device is added to the device list.
+If device list reaches maximum no device can be added. |
 | 3 | Click on the check box of the used Name from the Test Data TD.001 | Device is selected. |
 | 4 | Click on the button "Remove Device" | Device is removed from the device list. |
 

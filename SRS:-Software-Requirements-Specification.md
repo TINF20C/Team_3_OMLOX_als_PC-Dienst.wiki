@@ -28,8 +28,6 @@
 >       - [3.2.6 /F60/Get postal location of another deivce](#fr6)
 >       - [3.2.7 /F70/Get geographical location of another device](#fr7)
 >       - [3.2.8 /F80/View userdocumenation](#fr8)
->  - [4. Bug Fixes](#bugfixes)
->  - [5. Enhancements](#enhancements)
 >  - [6. References](#references)
 
 ## Changelog
@@ -37,7 +35,7 @@
 | ------- | ---- | ------ | ------------- |
 | V0.1  | 19.10.2021 | Julia Bai | Created |
 | V1.0  | 05.11.2021 | Julia Bai | Update after review |
-| V2.0  | ---- | Julia Bai | Update after meeting |
+| V2.0  | 02.04.2022 | Julia Bai | Update after meeting |
 
 ## 1. Introduction <a name="intro"></a>
 ## 1.1 Goal <a name="goal"></a>
@@ -167,11 +165,6 @@ Users clicks on “Add current PC-device to the Omlox Hub” and the registratio
 The user registrates a new PC-device to the Omlox Hub and the PC-device is location fixed, then an input of the postal address is expected.
  
 
-## 5. Bug Fixes <a name="bugfixes"></a>
-Some introduction text, formatted in heading 2 style
 
-## 6. Enhancements <a name="enhancements"></a>
-Some introduction text, formatted in heading 2 style
+## 6. References <a name="references"></a>
 
-## 7. References <a name="references"></a>
-Some introduction text, formatted in heading 2 style

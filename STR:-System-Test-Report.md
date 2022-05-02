@@ -46,14 +46,23 @@ For the testing required is:
 | Name: | Add/Remove device |
 | Req.-ID: | LF10 |
 | Description: | The Test Case verifies the correct functionality of the adding and removing of a device in the Omlox-service. It verifies that no device can be added when list of devices reaches its defined maximum. |
+| Tester | Aaron Kupries |
+| Date | 02.05.2022 | Pass |
+| Testdata 1 Result: | Pass |
+| Testdata 2 Result: | Pass |
+| Testdata 3 Result: | Pass |
+| Testdata 4 Result: | Pass |
+
 
 **Test steps**
-| Step | Action | Expected Result |
-| -- | -- | -- |
-| 1 | Click on button "Add Device" | Window opens with Text fields for data needed to Add a new device | Window opens with Text fields for data needed to Add a new device |0
-| 2 | Fill in the dataset from TD.001. Click on button "Add Device" | With the valid parameters a new device is added to the device list. If device list reaches maximum no device can be added. |
-| 3 | Click on the check box of the used Name from the Test Data TD.001 | Device is selected. |
-| 4 | Click on the button "Remove Device" | Device is removed from the device list. |
+| Step | Action | Expected Result | Actual Result |
+| -- | -- | -- | -- |
+| 1 | Click on button "Add Device" | Window opens with Text fields for data needed to Add a new device | Window opens with Text fields for data needed to Add a new device |
+| 2 | Fill in the dataset from TD.001. Click on button "Add Device" | With the valid parameters a new device is added to the device list. | With the valid parameters a new device is added to the device list. |
+||| If device list reaches maximum no device can be added. | If device list reaches maximum no device can be added. |
+||| If no device name filled in button not clickable. | If no device name filled in button not clickable. |
+| 3 | Click on the check box of the used Name from the Test Data TD.001 | Device is selected. | Click on the check box of the used Name from the Test Data TD.001 | Device is selected. |
+| 4 | Click on the button "Remove Device" | Device is removed from the device list. | Click on the button "Remove Device" | Device is removed from the device list. |
 
 **Testdata TD.001**
 | Data set | Name | Latitude | Longitude | Validation |
@@ -71,16 +80,21 @@ For the testing required is:
 | Name: | Update location manually |
 | Req.-ID: | LF20  |
 | Description: | The Test Case verifies the correct functionality of the adding or updating of a location to a device when data is added manually. |
+| Tester | Aaron Kupries |
+| Date | 02.05.2022 | Pass |
+| Testdata 1 Result: | Pass |
+| Testdata 2 Result: | Pass |
+| Testdata 3 Result: | Pass |
+| Testdata 4 Result: | Pass |
 
 **Test steps**
-| Step | Action | Expected Result | Actual Result |
-| -- | -- | -- | -- |
-| 1 | Click on button "Add Device" | Window opens with Text fields for data needed to Add a new device | Window opens with Text fields for data needed to Add a new device |
-| 2 | Fill in the dataset from TD.001. Click on button "Add Device" | With the valid parameters a new device is added to the device list. | With the valid parameters a new device is added to the device list. |
-||| If device list reaches maximum no device can be added. |If device list reaches maximum no device can be added. |
-||| If no device name filled in button not clickable. | If no device name filled in button not clickable. |
-| 3 | Click on the check box of the used Name from the Test Data TD.001 | Device is selected. | Device is selected. |
-| 4 | Click on the button "Remove Device" | Device is removed from the device list. | Device is removed from the device list. |
+| Step | Action | Expected Result|
+| -- | -- | -- |
+| 1 | Click on button "Add Device" | Window opens with Text fields for data needed to Add a new device |
+| 2 | Click on the text fields behind the labels named in the dataset and fill in dataset from TD.002. Click on the button "Get Long/Lat" | Longitude and Latitude are filled in. |
+| 3 | Click on button "Add Device" | In the case of valid coordinates the location is added to the device |
+| 4 | Click on the check box of the used Name from the Test Data TD.002.001 | Device is selected. |
+| 5 | Click on button "Show Location" | List of locations of the selected device is shown. New location appears in the list. |
 
 **Testdata TD.002.001**
 | Data set | Name | Street | Nr | City | Postal Code | State | Country | Validation |
@@ -97,6 +111,12 @@ For the testing required is:
 | Name: | Update location automatically |
 | Req.-ID: | LF20 |
 | Description: | The Test Case verifies the correct functionality of the adding or updating of a location to a device when data is received automatically. |
+| Tester | Aaron Kupries |
+| Date | 02.05.2022 | Pass |
+| Testdata 1 Result: | Pass |
+| Testdata 2 Result: | Pass |
+| Testdata 3 Result: | Pass |
+| Testdata 4 Result: | Pass |
 
 **Test steps**
 | Step | Action | Expected Result |
@@ -120,6 +140,12 @@ For the testing required is:
 | Name: | Show location on map |
 | Req.-ID: | LF30 |
 | Description: | The Test Case verifies the correct functionality of the viewing of the position of a device-location from the list of locations in Google Maps. |
+| Tester | Aaron Kupries |
+| Date | 02.05.2022 | Pass |
+| Testdata 1 Result: | Pass |
+| Testdata 2 Result: | Pass |
+| Testdata 3 Result: | Pass |
+| Testdata 4 Result: | Pass |
 
 **Test steps**
 | Step | Action | Expected Result|
@@ -146,6 +172,12 @@ For the testing required is:
 | Name: | Show location on map |
 | Req.-ID: | LF40 |
 | Description: | The Test Case verifies the correct functionality of the viewing of the position of a device-location from the list of locations in Google Maps. |
+| Tester | Aaron Kupries |
+| Date | 02.05.2022 | Pass |
+| Testdata 1 Result: | Pass |
+| Testdata 2 Result: | Pass |
+| Testdata 3 Result: | Pass |
+| Testdata 4 Result: | Pass |
 
 **Test steps**
 | Step | Action | Expected Result |
@@ -169,7 +201,13 @@ For the testing required is:
 | ID: | TC.005.001 |
 | Name: | Show location on map |
 | Req.-ID: | LF50 |
-| Description: | The Test Case verifies the correct functionality of showing the user-documentation|
+| Description: | The Test Case verifies the correct functionality of showing the user-documentation |
+| Tester | Aaron Kupries |
+| Date | 02.05.2022 | Pass |
+| Testdata 1 Result: | Pass |
+| Testdata 2 Result: | Pass |
+| Testdata 3 Result: | Pass |
+| Testdata 4 Result: | Pass |
 
 **Test steps**
 | Step | Action | Expected Result |

@@ -235,8 +235,8 @@ For the testing required is:
 | Description: | The Test Case verifies the correct functionality of showing the user-documentation|
 
 **Test steps**
-| Step | Action | Expected Result | Actual Result |
-| -- | -- | -- | -- |
+| Step | Action | Expected Result |
+| -- | -- | -- |
 | 1 | Click on button "Show User Doc" | Browser opens with user-documentation. |
 
 ## 10. References <a name="ref"></a>

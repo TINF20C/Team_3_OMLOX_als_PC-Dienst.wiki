@@ -61,8 +61,8 @@ For the testing required is:
 | 2 | Fill in the dataset from TD.001. Click on button "Add Device" | A new device is added to the device list. | A new device is added to the device list. |
 ||| If device list reaches maximum no device can be added. | If device list reaches maximum no device can be added. |
 ||| If no device name filled in button not clickable. | If no device name filled in button not clickable. |
-| 3 | Click on the check box of the used Name from the Test Data TD.001 | Device is selected. | Click on the check box of the used Name from the Test Data TD.001 | Device is selected. |
-| 4 | Click on the button "Remove Device" | Device is removed from the device list. | Click on the button "Remove Device" | Device is removed from the device list. |
+| 3 | Click on the check box of the used Name from the Test Data TD.001 | Device is selected. | Device is selected. |
+| 4 | Click on the button "Remove Device" | Device is removed from the device list. | Device is removed from the device list. |
 
 ## 5.2 Test Suite: TS.002 <a name="TS.002"></a>
 ## 5.2.1 Test Case: TC.002.001 <a name="TC.002.001"></a>

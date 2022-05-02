@@ -9,10 +9,11 @@
 > - [8. Test Cases](#cases)
 >    - [8.1 TS.001](#TS.001)
 >    - [8.2 TS.002](#TS.002)
+>      - [8.2.1 TS.002.001](#TS.002.001)
+>      - [8.2.2 TS.002.002](#TS.002.002)
 >    - [8.3 TS.003](#TS.003)
 >    - [8.4 TS.004](#TS.004)
 >    - [8.5 TS.005](#TS.005)
->    - [8.6 TS.006](#TS.006)
 > - [9. References](#ref)
 ## Change log
 | Version | Date | Author | Comment |
@@ -37,10 +38,9 @@ The results of the tests are summarized in the System Test Report (STR).
 | -- | -- | -- | -- |
 | LF10 | Adding/Removal of a device | A | TS.001 |
 | LF20 | Update location manually | A | TS.002 |
-| LF30 | Update location automatically | A | TS.003 |
-| LF40 | Add new location to existing device | A | TS.004 |
-| LF50 | Show location on map | A | TS.005 |
-| LF60 | Show user-documentation | A | TS.006 |
+| LF30 | Add new location to existing device | A | TS.003 |
+| LF40 | Show location on map | A | TS.004 |
+| LF50 | Show user-documentation | A | TS.005 |
 
 ## 4. Test Preparation Strategy <a name="prepstr"></a>
 The required functionalities of the Omlox-service written the SRS are splited into 5 Testsuites. That way they can easily be tested separately.
@@ -50,8 +50,8 @@ The required functionalities of the Omlox-service written the SRS are splited in
 4. Show location of device in Google Maps
 5. View user-documentation
 
-Because of the two different cases of getting a location of a device they are separated into two Testsuites between manually or automatically getting of the location. Therefore the total number of Testsuites is 6.
-The Adding of a location can also be done automatically and manually. But because it is almost the same process as in Adding a device except there is one input less the two variations are only separated in the more complex Testsuite of adding a device.
+Because of the two different cases of getting a location of a device they are separated into two Testcases between manually or automatically getting of the location.
+The Adding of a location can also be done automatically and manually. But because it is almost the same process as in Adding a device except there is one input less the two variations are only separated in two Testcases in the more complex Testsuite of adding a device.
 
 
 ## 5. Test Execution Strategy <a name="exestr"></a>
@@ -70,10 +70,9 @@ For the testing required is:
 | -- | -- | -- | -- | -- |
 | TS.001 | Handling of devices | Aaron Kupries | -- | Aaron Kupries |
 | TS.002 | Receiving location  | Aaron Kupries | -- | Aaron Kupries |
-| TS.003 | Receiving location | Aaron Kupries | -- | Aaron Kupries |
-| TS.004 | Adding location | Aaron Kupries | -- | Aaron Kupries |
-| TS.005 | Show Map | Aaron Kupries | -- | Aaron Kupries |
-| TS.006 | User-documentation | Aaron Kupries | -- | Aaron Kupries |
+| TS.003 | Adding location | Aaron Kupries | -- | Aaron Kupries |
+| TS.004 | Show Map | Aaron Kupries | -- | Aaron Kupries |
+| TS.005 | User-documentation | Aaron Kupries | -- | Aaron Kupries |
 
 ## 8. Test Cases <a name="cases"></a>
 ## 8.1 Test suit: TS.001 <a name="TS.001"></a>
@@ -101,6 +100,7 @@ For the testing required is:
 
 
 ## 8.2 Test suit: TS.002 <a name="TS.002"></a>
+## 8.2.1 Test case: TS.002.001 <a name="TS.002.001"></a>
 | Test case ||
 | -- | -- |
 | ID: | TC.002.001 |
@@ -114,10 +114,10 @@ For the testing required is:
 | 1 | Click on button "Add Device" | Window opens with Text fields for data needed to Add a new device |
 | 2 | Click on the text fields behind the labels named in the dataset and fill in dataset from TD.002. Click on the button "Get Long/Lat" | Longtidude and Latitude are filled in. |
 | 3 | Click on button "Add Device" | In the case of valid coordinates the location is added to the device |
-| 4 | Click on the check box of the used Name from the Testdata TD.002 | Device is selected. |
+| 4 | Click on the check box of the used Name from the Testdata TD.002.001 | Device is selected. |
 | 5 | Click on button "Show Location" | List of locations of the selected device is shown. New location appears in the list. |
 
-**Testdata TD.002**
+**Testdata TD.002.001**
 | Data set | Name | Street | Nr | City | Postal Code | State | Country | Validation |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | 1 | test20 | rotebühlstraße | 41 | Stuttgart | 70178 |  | Deutschland | valid |
@@ -125,12 +125,12 @@ For the testing required is:
 | 3 | test22 |  |  |  |  |  |  | invalid |
 
 
-## 8.3 Test suit: TS.003 <a name="TS.003"></a>
+## 8.2.2 Test case: TS.002 <a name="TS.002.002"></a>
 | Test case ||
 | -- | -- |
-| ID: | TC.003.001 |
+| ID: | TC.002.002 |
 | Name: | Update location automatically |
-| Req.-ID: | LF30 |
+| Req.-ID: | LF20 |
 | Description: | The test case verifies the correct functionality of the adding or updating of a location to a device when data is received automatically. |
 
 **Test steps**
@@ -139,14 +139,40 @@ For the testing required is:
 | 1 | Click on button "Add Device" | Window opens with Text fields for data needed to Add a new device |
 | 2 | Click on the text field behind the label name, fill in dataset from TD.003 and click on "Get Coordinates" | Data in text field latitude and longitude are automatically filled in. |
 | 3 | Click on button "Add Device" | With the valid parameters a new device is added to the device list. If device list reaches maximum no device can be added. |
-| 4 | Click on the check box of the used Name from the Testdata TD.003 | Device is selected. |
+| 4 | Click on the check box of the used Name from the Testdata TD.002.002 | Device is selected. |
 | 5 | Click on button "Show Location" | List of locations of the selected device is shown. New location appears in the list. |
+
+**Testdata TD.002.002**
+| Data set | Name | Validation |
+| -- | -- | -- |
+| 1 | test25 | valid |
+
+
+## 8.3 Test suit: TS.003 <a name="TS.003"></a>
+| Test case ||
+| -- | -- |
+| ID: | TC.003.001 |
+| Name: | Show location on map |
+| Req.-ID: | LF30 |
+| Description: | The test case verifies the correct functionality of the viewing of the position of a device-location from the list of locations in Google Maps. |
+
+**Test steps**
+| Step | Action | Expected Result|
+| -- | -- | -- |
+| 1 | Click on button "Add Device" | Window opens with Text fields for data needed to Add a new device |
+| 2 | Click on the text field behind the label name, fill in dataset from TD.003 and click on "Get Coordinates" | Data in text field latitude and longitude are automatically filled in. |
+| 3 | Click on button "Add Device" | With the valid parameters a new device is added to the device list. If device list reaches maximum no device can be added. |
+| 4 | Click on the check box of the used Name from the Testdata TD.003 | Device is selected. |
+| 5 | Click on button "Update Location" | Window opens with Text fields for data needed to Update a new location. |
+| 6 | Click on "Get Coordinates" | Data in text field latitude and longitude are automatically filled in. |
+| 7 | Click on button "Update Device" | Window closes and location is added to device. |
+| 8 | Click on the check box of the used Name from the Testdata TD.003 | Device is selected. |
+| 9 | Click on button "Show Location" | List of locations of the selected device is shown. New location appears in the list. If list of locations reaches maximum no location can be added. |
 
 **Testdata TD.003**
 | Data set | Name | Validation |
 | -- | -- | -- |
-| 1 | test30 | valid |
-
+| 1 | test40 | valid |
 
 ## 8.4 Test suit: TS.004 <a name="TS.004"></a>
 | Test case ||
@@ -157,22 +183,20 @@ For the testing required is:
 | Description: | The test case verifies the correct functionality of the viewing of the position of a device-location from the list of locations in Google Maps. |
 
 **Test steps**
-| Step | Action | Expected Result|
+| Step | Action | Expected Result |
 | -- | -- | -- |
 | 1 | Click on button "Add Device" | Window opens with Text fields for data needed to Add a new device |
 | 2 | Click on the text field behind the label name, fill in dataset from TD.004 and click on "Get Coordinates" | Data in text field latitude and longitude are automatically filled in. |
 | 3 | Click on button "Add Device" | With the valid parameters a new device is added to the device list. If device list reaches maximum no device can be added. |
 | 4 | Click on the check box of the used Name from the Testdata TD.004 | Device is selected. |
-| 5 | Click on button "Update Location" | Window opens with Text fields for data needed to Update a new location. |
-| 6 | Click on "Get Coordinates" | Data in text field latitude and longitude are automatically filled in. |
-| 7 | Click on button "Update Device" | Window closes and location is added to device. |
-| 8 | Click on the check box of the used Name from the Testdata TD.004 | Device is selected. |
-| 9 | Click on button "Show Location" | List of locations of the selected device is shown. New location appears in the list. If list of locations reaches maximum no location can be added. |
+| 5 | Click on button "Show Location" | List of locations of the selected device is shown. New location appears in the list. |
+| 6 | Click on the checkbox in front of the latitude and longitude from the updated location. | Location is selected. |
+| 7 | Click on the button "show on Map" | Google Maps with a location marker of the selected location opens. |
 
 **Testdata TD.004**
 | Data set | Name | Validation |
 | -- | -- | -- |
-| 1 | test40 | valid |
+| 1 | test40 | valid  |
 
 ## 8.5 Test suit: TS.005 <a name="TS.005"></a>
 | Test case ||
@@ -180,30 +204,6 @@ For the testing required is:
 | ID: | TC.005.001 |
 | Name: | Show location on map |
 | Req.-ID: | LF50 |
-| Description: | The test case verifies the correct functionality of the viewing of the position of a device-location from the list of locations in Google Maps. |
-
-**Test steps**
-| Step | Action | Expected Result |
-| -- | -- | -- |
-| 1 | Click on button "Add Device" | Window opens with Text fields for data needed to Add a new device |
-| 2 | Click on the text field behind the label name, fill in dataset from TD.005 and click on "Get Coordinates" | Data in text field latitude and longitude are automatically filled in. |
-| 3 | Click on button "Add Device" | With the valid parameters a new device is added to the device list. If device list reaches maximum no device can be added. |
-| 4 | Click on the check box of the used Name from the Testdata TD.005 | Device is selected. |
-| 5 | Click on button "Show Location" | List of locations of the selected device is shown. New location appears in the list. |
-| 6 | Click on the checkbox in front of the latitude and longitude from the updated location. | Location is selected. |
-| 7 | Click on the button "show on Map" | Google Maps with a location marker of the selected location opens. |
-
-**Testdata TD.005**
-| Data set | Name | Validation |
-| -- | -- | -- |
-| 1 | test50 | valid  |
-
-## 8.6 Test suit: TS.006 <a name="TS.006"></a>
-| Test case ||
-| -- | -- |
-| ID: | TC.006.001 |
-| Name: | Show location on map |
-| Req.-ID: | LF60 |
 | Description: | The test case verifies the correct functionality of showing the user-documentation|
 
 **Test steps**

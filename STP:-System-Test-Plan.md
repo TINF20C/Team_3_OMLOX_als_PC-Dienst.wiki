@@ -93,11 +93,11 @@ For the testing required is:
 | 4 | Click on the button "Remove Device" | Device is removed from the device list. |
 
 **Testdata TD.001**
-| Data set | Name | Latitude | Longitude | Expected Result |
+| Data set | Name | Latitude | Longitude | Validation |
 | -- | -- | -- | -- | -- |
-| 1 |  | 0 | 0 | FAIL |
-| 2 | test10 | 0 | 0 | PASS |
-| 3 | "a!{"j# | 0 | 0 | PASS |
+| 1 |  | 0 | 0 | invalid |
+| 2 | test10 | 0 | 0 | valid |
+| 3 | "a!{"j# | 0 | 0 | valid |
 
 
 ## 8.2 Test suit: TS.002 <a name="TS.002"></a>
@@ -109,7 +109,7 @@ For the testing required is:
 | Description: | The test case verifies the correct functionality of the adding or updating of a location to a device when data is added manually. |
 
 **Test steps**
-| Step | Action | Expected Result |
+| Step | Action | Expected Result|
 | -- | -- | -- |
 | 1 | Click on button "Add Device" | Window opens with Text fields for data needed to Add a new device |
 | 2 | Click on the text fields behind the labels named in the dataset and fill in dataset from TD.002. Click on the button "Get Long/Lat" | Longtidude and Latitude are filled in. |
@@ -118,11 +118,11 @@ For the testing required is:
 | 5 | Click on button "Show Location" | List of locations of the selected device is shown. New location appears in the list. |
 
 **Testdata TD.002**
-| Data set | Name | Street | Nr | City | Postal Code | State | Country | Expected Result |
+| Data set | Name | Street | Nr | City | Postal Code | State | Country | Validation |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| 1 | test20 | rotebühlstraße | 41 | Stuttgart | 70178 |  | Deutschland | PASS |
-| 2 | test21 | rotebühlstraße  | 41 |  |  |  |  | FAIL |
-| 3 | test22 |  |  |  |  |  |  | FAIL |
+| 1 | test20 | rotebühlstraße | 41 | Stuttgart | 70178 |  | Deutschland | valid |
+| 2 | test21 | rotebühlstraße  | 41 |  |  |  |  | invalid |
+| 3 | test22 |  |  |  |  |  |  | invalid |
 
 
 ## 8.3 Test suit: TS.003 <a name="TS.003"></a>
@@ -143,9 +143,9 @@ For the testing required is:
 | 5 | Click on button "Show Location" | List of locations of the selected device is shown. New location appears in the list. |
 
 **Testdata TD.003**
-| Data set | Name | Expected Result |
+| Data set | Name | Validation |
 | -- | -- | -- |
-| 1 | test30 | PASS |
+| 1 | test30 | valid |
 
 
 ## 8.4 Test suit: TS.004 <a name="TS.004"></a>
@@ -157,7 +157,7 @@ For the testing required is:
 | Description: | The test case verifies the correct functionality of the viewing of the position of a device-location from the list of locations in Google Maps. |
 
 **Test steps**
-| Step | Action | Expected Result |
+| Step | Action | Expected Result|
 | -- | -- | -- |
 | 1 | Click on button "Add Device" | Window opens with Text fields for data needed to Add a new device |
 | 2 | Click on the text field behind the label name, fill in dataset from TD.004 and click on "Get Coordinates" | Data in text field latitude and longitude are automatically filled in. |
@@ -170,9 +170,9 @@ For the testing required is:
 | 9 | Click on button "Show Location" | List of locations of the selected device is shown. New location appears in the list. If list of locations reaches maximum no location can be added. |
 
 **Testdata TD.004**
-| Data set | Name | Expected Result |
+| Data set | Name | Validation |
 | -- | -- | -- |
-| 1 | test40 | PASS |
+| 1 | test40 | valid |
 
 ## 8.5 Test suit: TS.005 <a name="TS.005"></a>
 | Test case ||
@@ -194,9 +194,9 @@ For the testing required is:
 | 7 | Click on the button "show on Map" | Google Maps with a location marker of the selected location opens. |
 
 **Testdata TD.005**
-| Data set | Name | Expected Result |
+| Data set | Name | Validation |
 | -- | -- | -- |
-| 1 | test50 | PASS |
+| 1 | test50 | valid  |
 
 ## 8.6 Test suit: TS.006 <a name="TS.006"></a>
 | Test case ||

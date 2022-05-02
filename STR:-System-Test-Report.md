@@ -57,7 +57,7 @@ For the testing required is:
 | Step | Action | Expected Result | Actual Result |
 | -- | -- | -- | -- |
 | 1 | Click on button "Add Device" | Window opens with Text fields for data needed to Add a new device | Window opens with Text fields for data needed to Add a new device |
-| 2 | Fill in the dataset from TD.001. Click on button "Add Device" | With the valid parameters a new device is added to the device list. | With the valid parameters a new device is added to the device list. |
+| 2 | Fill in the dataset from TD.001. Click on button "Add Device" | A new device is added to the device list. | A new device is added to the device list. |
 ||| If device list reaches maximum no device can be added. | If device list reaches maximum no device can be added. |
 ||| If no device name filled in button not clickable. | If no device name filled in button not clickable. |
 | 3 | Click on the check box of the used Name from the Test Data TD.001 | Device is selected. | Click on the check box of the used Name from the Test Data TD.001 | Device is selected. |
@@ -83,7 +83,9 @@ For the testing required is:
 | 1 | Click on button "Add Device" | Window opens with Text fields for data needed to Add a new device. | Window opens with Text fields for data needed to Add a new device. |
 | 2 | Click on the text fields behind the labels named in the dataset and fill in dataset from TD.002. Click on the button "Get Long/Lat" | Longitude and Latitude are filled in. | Longitude and Latitude are filled in. |
 ||| If no data filled in button is not clickable. | If no data filled in button is not clickable. |
-| 3 | Click on button "Add Device" | In the case of valid coordinates the location is added to the device | In the case of valid coordinates the location is added to the device |
+| 3 | Click on button "Add Device" | A new device is added to the device list. | A new device is added to the device list. |
+||| If device list reaches maximum no device can be added. | If device list reaches maximum no device can be added. |
+||| If no device name filled in button not clickable. | If no device name filled in button not clickable. |
 | 4 | Click on the check box of the used Name from the Test Data TD.002.001 | Device is selected. | Device is selected. |
 | 5 | Click on button "Show Location" | List of locations of the selected device is shown. New location appears in the list. | List of locations of the selected device is shown. New location appears in the list. |
 
@@ -103,9 +105,11 @@ For the testing required is:
 | -- | -- | -- | -- |
 | 1 | Click on button "Add Device" | Window opens with Text fields for data needed to Add a new device | Window opens with Text fields for data needed to Add a new device |
 | 2 | Click on the text field behind the label name, fill in dataset from TD.003 and click on "Get Coordinates" | Data in text field latitude and longitude are automatically filled in. | Data in text field latitude and longitude are automatically filled in. |
-| 3 | Click on button "Add Device" | With the valid parameters a new device is added to the device list. |
-| 4 | Click on the check box of the used Name from the Testdata TD.002.002 | Device is selected. |
-| 5 | Click on button "Show Location" | List of locations of the selected device is shown. New location appears in the list. |
+| 3 | Click on button "Add Device" | A new device is added to the device list. | A new device is added to the device list. |
+||| If device list reaches maximum no device can be added. | If device list reaches maximum no device can be added. |
+||| If no device name filled in button not clickable. | If no device name filled in button not clickable. |
+| 4 | Click on the check box of the used Name from the Testdata TD.002.002 | Device is selected. | Device is selected. |
+| 5 | Click on button "Show Location" | List of locations of the selected device is shown. New location appears in the list. | List of locations of the selected device is shown. New location appears in the list. |
 
 ## 5.3 Test Suite: TS.003 <a name="TS.003"></a>
 | Test Case ||

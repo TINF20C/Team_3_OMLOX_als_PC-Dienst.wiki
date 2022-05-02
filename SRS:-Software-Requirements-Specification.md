@@ -119,7 +119,8 @@ The GUI-Design is not final.
 The final product will be inserted when done.
 This section shows in which direction the product will be developed design-wise.
 
-![home](https://user-images.githubusercontent.com/75852544/143033167-11fa73af-bae7-4d97-aeb6-cc64a103e790.jpg)
+![omloxpcservice_prototype](https://user-images.githubusercontent.com/75852544/166236816-e93c838e-dc64-4dbf-82f2-db5f3deeb631.png)
+
 _Figure 2 Home-page_
 
 ## 3. Specific Requirements <a name="specificreq"></a>

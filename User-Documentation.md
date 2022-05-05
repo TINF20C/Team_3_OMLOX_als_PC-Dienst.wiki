@@ -3,6 +3,8 @@
 ## The Mainscreen
 
 On the main screen there are the list of the devices and several buttons. The function of the list and each button is described down below.
+
+
 ![Mainscreen](https://user-images.githubusercontent.com/76060074/166926762-fd05cf51-a16b-42a8-8a9c-bb9c5e08787f.png)
 
 

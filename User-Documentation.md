@@ -47,6 +47,6 @@ Clicking the "Show User Doc"-Button opens the user documentation in your browser
 
 ### The "Show Location"-Button
 
-![Show](https://user-images.githubusercontent.com/76060074/166931243-90e1ce6e-79de-40eb-b6f7-dd9d07daaae2.png)
+![image](https://user-images.githubusercontent.com/75882491/167100271-ea1b4c8b-c6bf-418a-91c9-8a4696264cfa.png)
 
 Before pressing this button, a device should be selected. This button opens a popup window with a list of all previous locations of the selected device. The elements of this list are also selectable. Clicking the "Show on Map"-Button will open a Google Maps browser window showing this location.

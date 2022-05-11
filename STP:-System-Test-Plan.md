@@ -72,7 +72,6 @@ The required functionalities stated in the SRS of the application. Every impleme
 ## 7. Test Equipment <a name="equip"></a>
 For the testing required is:
 
-* A Laptop with GPS
 * Installed Omlox PC-service
 * Internet Connection
 

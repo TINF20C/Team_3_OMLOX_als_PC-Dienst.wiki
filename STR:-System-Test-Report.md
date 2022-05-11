@@ -34,7 +34,6 @@ The planning of those tests and its considerations are included in the System Te
 ## 4. Test Equipment <a name="equip"></a>
 For the testing required is:
 
-* A Laptop with GPS
 * Installed Omlox PC-service
 * Internet Connection
 

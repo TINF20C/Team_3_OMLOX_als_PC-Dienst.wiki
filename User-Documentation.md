@@ -2,7 +2,7 @@
 
 ## Installation
 
-Once you have downloaded the git repository, you just need to run Setup.exe. Make sure you have everything in the executable folder as in the github.
+Once you have downloaded the git repository, you just need to run Setup.exe. Make sure you have everything in the executable folder as in github.
 
 ## The Mainscreen
 
